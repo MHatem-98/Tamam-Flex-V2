@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Tamam Flex connects skilled Saudi professionals with flexible work opportunities, enhancing employment efficiency and individual income. Join our platform to leverage experience, grow careers, and support economic development.">
+  <meta name="keywords"
+    content="Tamam Flex, flexible work Saudi Arabia, job opportunities, employment solutions, freelance jobs, workforce development, Saudi professionals, gig economy, career growth, remote work Saudi, income growth">
+  <meta name="author" content="Tamam Flex">
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="shortcut icon" href="assets/images/favicon.ico">
+  <title>Dashboard | Tamam Flex</title>
+  <!-- Google font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+  <!-- Bootstrap css-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- App css-->
+  <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
+  <!-- Responsive css-->
+  <!--   -->
+</head>
+
+<body class="flex-app">
+  <div class="page-wrapper compact-wrapper" id="pageWrapper">
+    <!-- Page Header Start-->
+    <div class="page-header">
+      <div class="header-wrapper row m-0">
+        <form class="form-inline search-full col" action="#" method="get">
+          <div class="form-group w-100">
+            <div class="Typeahead Typeahead--twitterUsers">
+              <div class="u-posRelative">
+                <input class="demo-input Typeahead-input form-control-plaintext w-100" type="text"
+                  placeholder="Search ..." name="q" title="" autofocus>
+                <div class="spinner-border Typeahead-spinner" role="status"><span class="visually-hidden">Loading...
+                  </span></div><i class="fa-solid fa-xmark close-search" aria-hidden="true"></i>
+              </div>
+              <div class="Typeahead-menu"></div>
+            </div>
+          </div>
+        </form>
+        <div class="header-logo-wrapper col-auto p-0">
+          <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                src="assets/images/logo/logo_dark.png" alt="logo-light"><img class="img-fluid for-dark"
+                src="assets/images/logo/logo.png" alt="logo-dark"></a></div>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+          <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"
+                aria-hidden="true"></i></a>
+            <div class="d-flex align-items-center gap-2 ">
+              <h4 class="f-w-600">Welcome back!</h4>
+            </div>
+          </div>
+          <div class="welcome-content d-xl-block d-none"><span class="text-truncate col-12">Here’s what’s happening with
+              your store today.</span></div>
+        </div>
+        <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+          <ul class="nav-menus">
+            <li class="d-md-block d-none">
+              <div class="form search-form mb-0">
+                <div class="input-group"><span class="input-icon">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input class="w-100" type="search" placeholder="Search"></span></div>
+              </div>
+            </li>
+            <li class="d-md-none d-block">
+              <div class="form search-form mb-0">
+                <div class="input-group"><span class="input-show">
+                    <i class="fa-solid fa-magnifying-glass" id="searchIcon" aria-hidden="true"></i>
+                    <div id="searchInput">
+                      <input type="search" placeholder="Search">
+                    </div>
+                  </span></div>
+              </div>
+            </li>
+            <li class="onhover-dropdown">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <div class="onhover-show-div bookmark-flip">
+                <div class="flip-card">
+                  <div class="flip-card-inner">
+                    <div class="front">
+                      <h6 class="f-18 mb-0 dropdown-title">Bookmark</h6>
+                      <ul class="bookmark-dropdown">
+                        <li>
+                          <div class="row">
+                            <div class="col-4 text-center">
+                              <div class="bookmark-content">
+                                <div class="bookmark-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                                </div><span>Forms</span>
+                              </div>
+                            </div>
+                            <div class="col-4 text-center">
+                              <div class="bookmark-content">
+                                <div class="bookmark-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></div>
+                                <span>Profile</span>
+                              </div>
+                            </div>
+                            <div class="col-4 text-center">
+                              <div class="bookmark-content">
+                                <div class="bookmark-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+                                <span>Tables</span>
+                              </div>
+                            </div>
+                          </div>
+                        </li>
+                        <li class="text-center"><a class="flip-btn f-w-700" id="flip-btn" href="javascript:void(0)">Add
+                            New Bookmark</a></li>
+                      </ul>
+                    </div>
+                    <div class="back">
+                      <ul>
+                        <li>
+                          <div class="bookmark-dropdown flip-back-content">
+                            <input type="text" placeholder="search...">
+                          </div>
+                        </li>
+                        <li><a class="f-w-700 d-block flip-back" id="flip-back" href="javascript:void(0)">Back</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="mode"><i class="fa-solid fa-moon moon" aria-hidden="true"></i></div>
+            </li>
+            <li class="onhover-dropdown notification-down">
+              <div class="notification-box">
+                <i class="fa-solid fa-bell" aria-hidden="true"></i><span class="badge rounded-pill badge-secondary">4
+                </span>
+              </div>
+              <div class="onhover-show-div notification-dropdown">
+                <div class="card mb-0">
+                  <div class="card-header">
+                    <div class="common-space">
+                      <h4 class="text-start f-w-600">Notitications</h4>
+                      <div><span>4 New</span></div>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <div class="notitications-bar">
+                      <ul class="nav nav-pills nav-primary p-0" id="pills-tab" role="tablist">
+                        <li class="nav-item p-0"><a class="nav-link active" id="pills-aboutus-tab" data-bs-toggle="pill"
+                            href="#pills-aboutus" role="tab" aria-controls="pills-aboutus"
+                            aria-selected="true">All(3)</a></li>
+                        <li class="nav-item p-0"><a class="nav-link" id="pills-blog-tab" data-bs-toggle="pill"
+                            href="#pills-blog" role="tab" aria-controls="pills-blog" aria-selected="false">Messages</a>
+                        </li>
+                        <li class="nav-item p-0"><a class="nav-link" id="pills-contactus-tab" data-bs-toggle="pill"
+                            href="#pills-contactus" role="tab" aria-controls="pills-contactus"
+                            aria-selected="false">Cart</a></li>
+                      </ul>
+                      <div class="tab-content" id="pills-tabContent">
+                        <div class="tab-pane fade show active" id="pills-aboutus" role="tabpanel"
+                          aria-labelledby="pills-aboutus-tab">
+                          <div class="user-message">
+                            <div class="cart-dropdown notification-all">
+                              <ul>
+                                <li class="pe-0 ps-0 pb-3 pt-3">
+                                  <div class="media">
+                                    <div class="media-body"><a class="f-light f-w-500" href="index.html">Men Blue
+                                        T-Shirt</a>
+                                      <div class="qty-box">
+                                        <div class="input-group"><span class="input-group-prepend">
+                                            <button class="btn quantity-left-minus" type="button" data-type="minus"
+                                              data-field="">- </button></span>
+                                          <input class="form-control input-number" type="text" name="quantity"
+                                            value="1"><span class="input-group-prepend">
+                                            <button class="btn quantity-right-plus" type="button" data-type="plus"
+                                              data-field="">+</button></span>
+                                        </div>
+                                      </div>
+                                      <h6 class="font-primary">$695.00</h6>
+                                    </div>
+                                    <div class="close-circle"><a class="bg-danger" href="#"><i class="fa-solid fa-xmark"
+                                          aria-hidden="true"></i></a></div>
+                                  </div>
+                                </li>
+                              </ul>
+                            </div>
+                            <ul>
+                              <li>
+                                <div class="user-alerts">
+                                  <div class="user-name">
+                                    <div>
+                                      <h6><a class="f-w-500 f-14" href="index.html">Floyd Miles</a></h6><span
+                                        class="f-light f-w-500 f-12">Sir, Can i remove part in des...</span>
+                                    </div>
+                                    <div>
+                                      <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
+                                    </div>
+                                  </div>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="user-alerts">
+                                  <div class="user-name">
+                                    <div>
+                                      <h6><a class="f-w-500 f-14" href="index.html">Dianne Russell</a></h6><span
+                                        class="f-light f-w-500 f-12">So, what is my next work ?</span>
+                                    </div>
+                                    <div>
+                                      <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
+                                    </div>
+                                  </div>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="tab-pane fade" id="pills-blog" role="tabpanel" aria-labelledby="pills-blog-tab">
+                          <div class="notification-card">
+                            <ul>
+                              <li class="notification d-flex w-100 justify-content-between align-items-center">
+                                <div
+                                  class="d-flex w-100 notification-data justify-content-center align-items-center gap-2">
+                                  <div class="user-alerts flex-shrink-0"></div>
+                                  <div class="flex-grow-1">
+                                    <div class="common-space user-id w-100">
+                                      <div class="common-space w-100"> <a class="f-w-500 f-12" href="index.html">Robert
+                                          D. Hambly</a></div>
+                                    </div>
+                                    <div><span class="f-w-500 f-light f-12">Hello Miss...😊</span></div>
+                                  </div><span class="f-light f-w-500 f-12">44 sec</span>
+                                </div>
+                              </li>
+                              <li class="notification d-flex w-100 justify-content-between align-items-center">
+                                <div
+                                  class="d-flex w-100 notification-data justify-content-center align-items-center gap-2">
+                                  <div class="user-alerts flex-shrink-0"></div>
+                                  <div class="flex-grow-1">
+                                    <div class="common-space user-id w-100">
+                                      <div class="common-space w-100"> <a class="f-w-500 f-12"
+                                          href="index.html">Courtney C. Strang</a></div>
+                                    </div>
+                                    <div><span class="f-w-500 f-light f-12">Wishing You a Happy Birthday Dear..
+                                        🥳🎊</span></div>
+                                  </div><span class="f-light f-w-500 f-12">52 min</span>
+                                </div>
+                              </li>
+                              <li class="notification d-flex w-100 justify-content-between align-items-center">
+                                <div
+                                  class="d-flex w-100 notification-data justify-content-center align-items-center gap-2">
+                                  <div class="user-alerts flex-shrink-0"></div>
+                                  <div class="flex-grow-1">
+                                    <div class="common-space user-id w-100">
+                                      <div class="common-space w-100"> <a class="f-w-500 f-12" href="index.html">Raye T.
+                                          Sipes</a></div>
+                                    </div>
+                                    <div><span class="f-w-500 f-light f-12">Hello Dear!! This Theme Is Very
+                                        beautiful</span></div>
+                                  </div><span class="f-light f-w-500 f-12">48 min</span>
+                                </div>
+                              </li>
+                              <li class="notification d-flex w-100 justify-content-between align-items-center">
+                                <div
+                                  class="d-flex w-100 notification-data justify-content-center align-items-center gap-2">
+                                  <div class="user-alerts flex-shrink-0"></div>
+                                  <div class="flex-grow-1">
+                                    <div class="common-space user-id w-100">
+                                      <div class="common-space w-100"> <a class="f-w-500 f-12" href="index.html">Henry
+                                          S. Miller</a></div>
+                                    </div>
+                                    <div><span class="f-w-500 f-light f-12">You’re older today than yesterday, happy
+                                        birthday!</span></div>
+                                  </div><span class="f-light f-w-500 f-12">3 min</span>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="tab-pane fade" id="pills-contactus" role="tabpanel"
+                          aria-labelledby="pills-contactus-tab">
+                          <div class="cart-dropdown mt-4">
+                            <ul>
+                              <li class="pe-0 ps-0 pb-3">
+                                <div class="media">
+                                  <div class="media-body"><a class="f-light f-w-500" href="index.html">Furniture Chair
+                                      for Home</a>
+                                    <div class="qty-box">
+                                      <div class="input-group"><span class="input-group-prepend">
+                                          <button class="btn quantity-left-minus" type="button" data-type="minus"
+                                            data-field="">-</button></span>
+                                        <input class="form-control input-number" type="text" name="quantity"
+                                          value="1"><span class="input-group-prepend">
+                                          <button class="btn quantity-right-plus" type="button" data-type="plus"
+                                            data-field="">+</button></span>
+                                      </div>
+                                    </div>
+                                    <h6 class="font-primary">$500</h6>
+                                  </div>
+                                  <div class="close-circle"><a class="bg-danger" href="#"><i class="fa-solid fa-xmark"
+                                        aria-hidden="true"></i></a></div>
+                                </div>
+                              </li>
+                              <li class="pe-0 ps-0 pb-3 pt-3">
+                                <div class="media">
+                                  <div class="media-body"><a class="f-light f-w-500" href="index.html">Men Cotton Blend
+                                      Blue T-Shirt</a>
+                                    <div class="qty-box">
+                                      <div class="input-group"><span class="input-group-prepend">
+                                          <button class="btn quantity-left-minus" type="button" data-type="minus"
+                                            data-field="">- </button></span>
+                                        <input class="form-control input-number" type="text" name="quantity"
+                                          value="1"><span class="input-group-prepend">
+                                          <button class="btn quantity-right-plus" type="button" data-type="plus"
+                                            data-field="">+</button></span>
+                                      </div>
+                                    </div>
+                                    <h6 class="font-primary">$695.00</h6>
+                                  </div>
+                                  <div class="close-circle"><a class="bg-danger" href="#"><i class="fa-solid fa-xmark"
+                                        aria-hidden="true"></i></a></div>
+                                </div>
+                              </li>
+                              <li class="mb-3 total"><a href="index.html">
+                                  <h6 class="mb-0">Order Total :<span class="f-right">$1195.00 </span></h6>
+                                </a></li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="card-footer pb-0 pe-0 ps-0">
+                          <div class="text-center"><a class="f-w-700" href="index.html">
+                              <button class="btn btn-primary" type="button" title="btn btn-primary">Check
+                                all</button></a></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="profile-nav onhover-dropdown">
+              <div class="media profile-media">
+                <div class="media-body d-xxl-block d-none box-col-none">
+                  <div class="d-flex align-items-center gap-2"><span>Alex Mora </span><i
+                      class="middle fa-solid fa-angle-down"></i></div>
+                  <p class="mb-0 font-roboto">Admin</p>
+                </div>
+              </div>
+              <ul class="profile-dropdown onhover-show-div">
+                <li><a href="index.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span>My Profile</span></a>
+                </li>
+                <li><a href="index.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Inbox</span></a>
+                </li>
+                <li><a href="index.html"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Settings</span></a>
+                </li>
+                <li><a class="btn btn-pill btn-outline-primary btn-sm" href="index.html">Log Out</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <script class="result-template" type="text/x-handlebars-template">
+            <div class="ProfileCard u-cf">
+            <div class="ProfileCard-avatar"><i class="fa-solid fa-display m-0" aria-hidden="true"></i></div>
+            <div class="ProfileCard-details">
+            <div class="ProfileCard-realName">{{name}}</div>
+            </div>
+            </div>
+          </script>
+        <script class="empty-template"
+          type="text/x-handlebars-template"><div class="EmptyMessage">Your search turned up 0 results. This most likely means the backend is down, yikes!</div></script>
+      </div>
+    </div>
+    <!-- Page Header Ends                              -->
+    <!-- Page Body Start-->
+    <div class="page-body-wrapper">
+      <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+      <main class="page-body groups-page">
+        <div class="container-fluid py-4">
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 mb-4">
+            <div>
+              <h1 class="mb-1">Work Groups</h1>
+              <p class="text-muted mb-0">Manage teams, assignments, members, and default work settings.</p>
+            </div><a class="btn btn-primary px-4" href="add-group.html"><i class="fa-solid fa-plus me-2"></i>Add
+              Group</a>
+          </div>
+          <section class="card mb-4">
+            <div class="card-body">
+              <div class="row g-3 align-items-end">
+                <div class="col-lg-5"><label class="form-label" for="groupSearch">Search</label>
+                  <div class="input-group"><span class="input-group-text bg-white"><i
+                        class="fa-solid fa-magnifying-glass text-muted"></i></span><input
+                      class="form-control border-start-0" id="groupSearch" type="search"
+                      placeholder="Search by group, supervisor, or location"></div>
+                </div>
+                <div class="col-md"><label class="form-label" for="groupStatusFilter">Status</label><select
+                    class="form-select" id="groupStatusFilter">
+                    <option value="">All statuses</option>
+                    <option>Active</option>
+                    <option>Starting soon</option>
+                    <option>Draft</option>
+                  </select></div>
+                <div class="col-md"><label class="form-label" for="locationFilter">Location</label><select
+                    class="form-select" id="locationFilter">
+                    <option value="">All locations</option>
+                    <option>Riyadh</option>
+                    <option>Jeddah</option>
+                    <option>Dammam</option>
+                  </select></div>
+              </div>
+            </div>
+          </section>
+          <section class="card mb-4 group-list-card">
+            <div class="table-responsive">
+              <table class="table align-middle mb-0 group-table">
+                <thead>
+                  <tr>
+                    <th>Group</th>
+                    <th>Supervisor</th>
+                    <th>Location</th>
+                    <th>Start date</th>
+                    <th>End date</th>
+                    <th>Workers</th>
+                    <th>Status</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="groupsTableBody"></tbody>
+              </table>
+            </div>
+            <div class="card-footer bg-white d-flex justify-content-between align-items-center"><small
+                class="text-muted" id="groupCount"></small><small class="text-muted"><i
+                  class="fa-regular fa-hand-pointer me-1"></i>Select a row to view details</small></div>
+          </section>
+          <section class="card group-details-card">
+            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-3">
+              <div><span class="text-uppercase text-muted detail-eyebrow">Group details</span>
+                <h4 class="mb-0 mt-1" id="detailGroupName"></h4>
+              </div>
+              <div class="d-flex gap-2"><button class="btn btn-outline-secondary btn-sm" id="addGroupWorker"
+                  type="button"><i class="fa-solid fa-user-plus me-2"></i>Add worker</button><a
+                  class="btn btn-outline-primary btn-sm" href="add-group.html"><i
+                    class="fa-regular fa-pen-to-square me-2"></i>Edit</a></div>
+            </div>
+            <div class="card-body">
+              <div class="group-summary mb-4">
+                <div><span>Group ID</span><strong id="detailGroupId"></strong></div>
+                <div><span>Status</span><strong id="detailGroupStatus"></strong></div>
+                <div><span>Group period</span><strong id="detailGroupPeriod"></strong></div>
+                <div><span>Assigned workers</span><strong id="detailWorkers"></strong></div>
+              </div>
+              <nav class="group-detail-tabs" aria-label="Group detail sections"><button class="is-active" type="button"
+                  data-group-tab="overview"><i
+                    class="fa-regular fa-rectangle-list"></i><span>Overview</span></button><button type="button"
+                  data-group-tab="workers"><i class="fa-solid fa-users"></i><span>Workers</span><b
+                    id="workersTabCount">0</b></button><button type="button" data-group-tab="periods"><i
+                    class="fa-regular fa-calendar-days"></i><span>Attendance periods</span><b
+                    id="periodsTabCount">0</b></button><button type="button" data-group-tab="payroll"><i
+                    class="fa-solid fa-money-check-dollar"></i><span>Payroll rules</span></button></nav>
+              <div class="group-tab-content">
+                <div class="group-tab-pane is-active" data-group-pane="overview">
+                  <div class="row g-4">
+                    <div class="col-xl-6">
+                      <div class="detail-section h-100">
+                        <h5><i class="fa-solid fa-people-group"></i>Group information</h5>
+                        <dl class="detail-list">
+                          <div>
+                            <dt>Description</dt>
+                            <dd id="detailDescription"></dd>
+                          </div>
+                          <div>
+                            <dt>Supervisor</dt>
+                            <dd id="detailSupervisor"></dd>
+                          </div>
+                          <div>
+                            <dt>Location</dt>
+                            <dd id="detailLocation"></dd>
+                          </div>
+                          <div>
+                            <dt>Work site</dt>
+                            <dd id="detailSite"></dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="col-xl-6">
+                      <div class="detail-section h-100">
+                        <h5><i class="fa-regular fa-calendar"></i>Schedule & policies</h5>
+                        <dl class="detail-list">
+                          <div>
+                            <dt>Work schedule</dt>
+                            <dd id="detailSchedule"></dd>
+                          </div>
+                          <div>
+                            <dt>Attendance policy</dt>
+                            <dd id="detailAttendance"></dd>
+                          </div>
+                          <div>
+                            <dt>Payroll policy</dt>
+                            <dd id="detailPayroll"></dd>
+                          </div>
+                          <div>
+                            <dt>Default contract</dt>
+                            <dd id="detailContract"></dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="group-tab-pane" data-group-pane="workers" hidden>
+                  <div class="detail-section group-workers-section">
+                    <h5><i class="fa-solid fa-users"></i>Group workers <span class="badge badge-light-primary ms-auto"
+                        id="detailWorkerCount"></span></h5>
+                    <div class="table-responsive">
+                      <table class="table group-detail-table group-workers-table align-middle mb-0">
+                        <thead>
+                          <tr>
+                            <th>#</th>
+                            <th>Worker</th>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Payment method</th>
+                            <th>Last rate</th>
+                            <th>Payroll cycle</th>
+                            <th>Cycle source</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                          </tr>
+                        </thead>
+                        <tbody id="detailGroupWorkersBody"></tbody>
+                      </table>
+                    </div><button class="btn btn-light-primary w-100 mt-3" id="exportGroupWorkers" type="button"><i
+                        class="fa-solid fa-download me-2"></i>Export workers list</button>
+                  </div>
+                </div>
+                <div class="group-tab-pane" data-group-pane="periods" hidden>
+                  <div class="detail-section group-periods-section">
+                    <h5><i class="fa-regular fa-calendar-days"></i>Attendance periods <span
+                        class="badge badge-light-primary ms-auto" id="detailPeriodCount"></span></h5>
+                    <div class="table-responsive">
+                      <table class="table group-detail-table align-middle mb-0">
+                        <thead>
+                          <tr>
+                            <th>#</th>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Days</th>
+                            <th>Attendance closing</th>
+                            <th>Payroll closure</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                          </tr>
+                        </thead>
+                        <tbody id="detailAttendancePeriodsBody"></tbody>
+                      </table>
+                    </div>
+                    <div class="group-table-note"><i class="fa-solid fa-circle-info"></i><span>Attendance periods and
+                        their closing dates are generated automatically from the group's attendance cycle.</span></div>
+                  </div>
+                </div>
+                <div class="group-tab-pane" id="groupPayrollRulesPane" data-group-pane="payroll" hidden></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="assets/js/payroll-policy-store.js"></script>
+  <script src="assets/js/jquery.min.js"></script>
+  <!-- Bootstrap js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <!-- feather icon js-->
+
+  <!-- scrollbar js-->
+  <script src="assets/js/scrollbar/simplebar.js"></script>
+  <script src="assets/js/scrollbar/custom.js"></script>
+  <!-- Sidebar jquery-->
+  <script src="assets/js/config.js"></script>
+  <!-- Plugins JS start-->
+  <script src="assets/js/sidebar-menu.js"></script>
+  <script src="assets/js/slick/slick.min.js"></script>
+  <script src="assets/js/slick/slick.js"></script>
+  <script src="assets/js/header-slick.js"></script>
+  <script src="assets/js/chart/apex-chart/apex-chart.js"></script>
+  <script src="assets/js/chart/apex-chart/moment.min.js"></script>
+  <script src="assets/js/chart/echart/esl.js"></script>
+  <script src="assets/js/chart/echart/config.js"></script>
+  <!-- calendar js-->
+  <script src="assets/js/dashboard/dashboard_3.js"></script>
+  <!-- Plugins JS Ends-->
+  <!-- Theme js-->
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/groups-page.js"></script>
+  <script src="assets/js/groups-payroll-page.js"></script>
+
+</body>
+
+</html>

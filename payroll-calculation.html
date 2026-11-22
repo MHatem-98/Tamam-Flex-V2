@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Payroll Calculation | Tamam Flex</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/flex-pages.css">
+</head>
+
+<body class="flex-app contract-form-page payroll-calculation-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="Tamam Flex"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="Tamam Flex"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid py-4 px-lg-4">
+                    <div class="mb-4">
+                        <h1 class="mb-1">Payroll Calculation</h1>
+                        <p class="text-muted mb-0">Review attendance and calculate payroll for an open period.</p>
+                    </div>
+                    <section class="card mb-4">
+                        <div class="card-body">
+                            <div class="row g-3 align-items-end">
+                                <div class="col-lg-4"><label class="form-label" for="calcGroup">Work
+                                        group</label><select class="form-select" id="calcGroup">
+                                        <option value="riyadh">Riyadh Exhibition Team</option>
+                                        <option value="operations">Operations</option>
+                                        <option value="events">Events Team</option>
+                                    </select></div>
+                                <div class="col-lg-5"><label class="form-label" for="calcPeriod">Payroll
+                                        period</label><select class="form-select" id="calcPeriod">
+                                        <option value="p1">10 Aug 2026 — 19 Aug 2026 · Period 1</option>
+                                        <option value="p2">20 Aug 2026 — 29 Aug 2026 · Period 2</option>
+                                    </select></div>
+                                <div class="col-lg-3"><button class="btn btn-primary w-100" id="calculatePayroll"
+                                        type="button"><i class="fa-solid fa-calculator me-2"></i>Calculate
+                                        Payroll</button></div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="card payroll-calculation-card">
+                        <div
+                            class="card-header bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <div>
+                                <h4 class="mb-1">Calculation Summary</h4>
+                                <p class="text-muted mb-0" id="calculationSubtitle">Riyadh Exhibition Team · Period 1
+                                </p>
+                            </div><span class="badge bg-success-subtle text-success px-3 py-2" id="calculationState"><i
+                                    class="fa-regular fa-circle-check me-1"></i>Ready</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="calculation-summary">
+                                <div><span>Workers</span><strong id="workerTotal">20</strong><small>employees</small>
+                                </div>
+                                <div><span>Total deductions</span><strong id="deductionTotal">SAR
+                                        12,230.00</strong><small>attendance & adjustments</small></div>
+                                <div><span>Net payroll</span><strong id="netTotal">SAR 120,450.00</strong><small>payable
+                                        amount</small></div>
+                                <div><span>Total allowances</span><strong id="allowanceTotal">SAR
+                                        18,230.00</strong><small>approved additions</small></div>
+                            </div>
+                            <div class="calculation-alert" id="calculationAlert"><i
+                                    class="fa-regular fa-circle-check"></i><span>Attendance for the selected period is
+                                    closed and all data is ready for calculation.</span></div>
+                            <div class="row g-4">
+                                <div class="col-xl-5">
+                                    <section class="calculation-panel h-100">
+                                        <div class="panel-heading">
+                                            <div>
+                                                <h5>Payroll Breakdown</h5>
+                                                <p>Distribution of gross payroll</p>
+                                            </div><button class="panel-action" id="breakdownInfo" type="button"
+                                                title="Breakdown information"><i
+                                                    class="fa-solid fa-circle-info"></i></button>
+                                        </div>
+                                        <div class="payroll-breakdown">
+                                            <div class="payroll-donut" id="payrollDonut">
+                                                <div><strong id="grossTotal">SAR 114K</strong><span>Gross payroll</span>
+                                                </div>
+                                            </div>
+                                            <ul class="breakdown-legend">
+                                                <li><i class="base"></i><span>Base wages</span><strong
+                                                        id="baseWages">SAR 70,000</strong></li>
+                                                <li><i class="allowance"></i><span>Allowances</span><strong
+                                                        id="legendAllowances">SAR 18,230</strong></li>
+                                                <li><i class="overtime"></i><span>Overtime</span><strong
+                                                        id="overtimeTotal">SAR 26,000</strong></li>
+                                            </ul>
+                                        </div>
+                                    </section>
+                                </div>
+                                <div class="col-xl-7">
+                                    <section class="calculation-panel h-100">
+                                        <div class="panel-heading">
+                                            <div>
+                                                <h5>Quick Details</h5>
+                                                <p>Highest payable worker totals</p>
+                                            </div><button class="btn btn-outline-primary btn-sm" id="viewAllPayroll"
+                                                type="button">View all</button>
+                                        </div>
+                                        <div class="table-responsive">
+                                            <table class="table calculation-details-table mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Worker</th>
+                                                        <th>Gross pay</th>
+                                                        <th>Net pay</th>
+                                                        <th>Status</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="calculationRows">
+                                                    <tr>
+                                                        <td><strong>Mohammed Ali Mohammed</strong></td>
+                                                        <td>SAR 9,120.00</td>
+                                                        <td>SAR 8,650.00</td>
+                                                        <td><span
+                                                                class="badge bg-success-subtle text-success">Ready</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Yasser Mahmoud</strong></td>
+                                                        <td>SAR 8,340.00</td>
+                                                        <td>SAR 7,950.00</td>
+                                                        <td><span
+                                                                class="badge bg-success-subtle text-success">Ready</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Khaled Ahmed</strong></td>
+                                                        <td>SAR 7,860.00</td>
+                                                        <td>SAR 7,420.00</td>
+                                                        <td><span
+                                                                class="badge bg-warning-subtle text-warning">Review</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Saad Abdullah</strong></td>
+                                                        <td>SAR 7,450.00</td>
+                                                        <td>SAR 7,120.00</td>
+                                                        <td><span
+                                                                class="badge bg-success-subtle text-success">Ready</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Ahmed Saeed</strong></td>
+                                                        <td>SAR 7,100.00</td>
+                                                        <td>SAR 6,800.00</td>
+                                                        <td><span
+                                                                class="badge bg-success-subtle text-success">Ready</span>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </section>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="modal fade" id="payrollWorkersModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div><small class="text-uppercase text-muted fw-semibold">Selected period</small>
+                        <h4 class="modal-title">Worker Payroll Details</h4>
+                    </div><button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead>
+                                <tr>
+                                    <th>Worker</th>
+                                    <th>Gross pay</th>
+                                    <th>Deductions</th>
+                                    <th>Net pay</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Mohammed Ali Mohammed</td>
+                                    <td>SAR 9,120</td>
+                                    <td>SAR 470</td>
+                                    <td><strong>SAR 8,650</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>Yasser Mahmoud</td>
+                                    <td>SAR 8,340</td>
+                                    <td>SAR 390</td>
+                                    <td><strong>SAR 7,950</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>Khaled Ahmed</td>
+                                    <td>SAR 7,860</td>
+                                    <td>SAR 440</td>
+                                    <td><strong>SAR 7,420</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast text-bg-success border-0" id="calculationToast">
+            <div class="d-flex">
+                <div class="toast-body">Payroll calculated successfully.</div><button
+                    class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>const datasets = { riyadh: { workers: 20, deductions: 'SAR 12,230.00', net: 'SAR 120,450.00', allowances: 'SAR 18,230.00', base: 'SAR 70,000', overtime: 'SAR 26,000' }, operations: { workers: 14, deductions: 'SAR 8,410.00', net: 'SAR 84,920.00', allowances: 'SAR 11,780.00', base: 'SAR 52,000', overtime: 'SAR 18,550' }, events: { workers: 8, deductions: 'SAR 4,260.00', net: 'SAR 46,880.00', allowances: 'SAR 7,420.00', base: 'SAR 29,000', overtime: 'SAR 10,300' } }, group = document.querySelector('#calcGroup'), period = document.querySelector('#calcPeriod'), button = document.querySelector('#calculatePayroll'), toast = new bootstrap.Toast('#calculationToast'), modal = new bootstrap.Modal('#payrollWorkersModal'); function selectedText(select) { return select.options[select.selectedIndex].text } function calculate() { button.disabled = true; button.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Calculating...'; document.querySelector('#calculationState').className = 'badge bg-warning-subtle text-warning px-3 py-2'; document.querySelector('#calculationState').innerHTML = '<i class="fa-regular fa-clock me-1"></i>Calculating'; setTimeout(() => { let d = datasets[group.value]; document.querySelector('#workerTotal').textContent = d.workers; document.querySelector('#deductionTotal').textContent = d.deductions; document.querySelector('#netTotal').textContent = d.net; document.querySelector('#allowanceTotal').textContent = d.allowances; document.querySelector('#baseWages').textContent = d.base; document.querySelector('#legendAllowances').textContent = d.allowances.replace('.00', ''); document.querySelector('#overtimeTotal').textContent = d.overtime; document.querySelector('#calculationSubtitle').textContent = `${selectedText(group)} · ${selectedText(period).split(' · ')[1]}`; document.querySelector('#calculationState').className = 'badge bg-success-subtle text-success px-3 py-2'; document.querySelector('#calculationState').innerHTML = '<i class="fa-regular fa-circle-check me-1"></i>Calculated'; button.disabled = false; button.innerHTML = '<i class="fa-solid fa-calculator me-2"></i>Recalculate Payroll'; toast.show() }, 700) } button.addEventListener('click', calculate); document.querySelector('#viewAllPayroll').addEventListener('click', () => modal.show()); document.querySelector('#breakdownInfo').addEventListener('click', () => alert('Gross payroll is divided into base wages, approved allowances, and overtime compensation.')); group.addEventListener('change', () => { document.querySelector('#calculationState').className = 'badge bg-secondary-subtle text-secondary px-3 py-2'; document.querySelector('#calculationState').textContent = 'Needs calculation'; button.innerHTML = '<i class="fa-solid fa-calculator me-2"></i>Calculate Payroll' }); period.addEventListener('change', () => group.dispatchEvent(new Event('change')));</script>
+    <script src="assets/js/backend-charts.js"></script>
+    <script>
+      const payrollBreakdowns = {
+        riyadh: { baseWages: 70000, allowances: 18230, overtime: 26000 },
+        operations: { baseWages: 52000, allowances: 11780, overtime: 18550 },
+        events: { baseWages: 29000, allowances: 7420, overtime: 10300 }
+      };
+      function renderSelectedPayrollChart() {
+        TamamCharts.renderPayrollBreakdown(payrollBreakdowns[group.value]);
+      }
+      renderSelectedPayrollChart();
+      button.addEventListener('click', () => setTimeout(renderSelectedPayrollChart, 710));
+    </script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

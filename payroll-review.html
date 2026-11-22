@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Payroll Review | Tamam Flex</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/flex-pages.css">
+</head>
+
+<body class="flex-app contract-form-page payroll-review-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+       <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="Tamam Flex"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="Tamam Flex"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="card card-title-line">
+                                <div class="card-header">
+                                    <h5>Final Review</h5>
+                                    <span class="d-flex">Payroll / Final Review</span>
+                                </div>
+                                <div class="card-body">
+                                    <p class="mb-0">Review payroll summary and verify data before approval.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Content -->
+                    <div class="row">
+                        <!-- Verification Checklist Card -->
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">Verification Before Approval</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="payroll-review-checklist">
+                                        <!-- Item 1: Salary Calculation -->
+                                        <div class="review-check-item">
+                                            <div class="d-flex align-items-center justify-content-between w-100">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <div class="check-icon is-complete">
+                                                        <i class="fa-solid fa-check"></i>
+                                                    </div>
+                                                    <span class="check-label">Salary calculated for all employees</span>
+                                                </div>
+                                                <span class="check-value text-success fw-600">20/20</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item 2: Unconfirmed Deductions -->
+                                        <div class="review-check-item">
+                                            <div class="d-flex align-items-center justify-content-between w-100">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <div class="check-icon">
+                                                        <i class="fa-solid fa-circle-exclamation"></i>
+                                                    </div>
+                                                    <span class="check-label">Unconfirmed deduction resources</span>
+                                                </div>
+                                                <span class="check-value text-warning fw-600">0</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item 3: Unconfirmed Leave -->
+                                        <div class="review-check-item">
+                                            <div class="d-flex align-items-center justify-content-between w-100">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <div class="check-icon">
+                                                        <i class="fa-solid fa-circle-exclamation"></i>
+                                                    </div>
+                                                    <span class="check-label">Unconfirmed leave resources</span>
+                                                </div>
+                                                <span class="check-value text-warning fw-600">0</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item 4: Missing Data -->
+                                        <div class="review-check-item">
+                                            <div class="d-flex align-items-center justify-content-between w-100">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <div class="check-icon">
+                                                        <i class="fa-solid fa-circle-exclamation"></i>
+                                                    </div>
+                                                    <span class="check-label">Missing data resources</span>
+                                                </div>
+                                                <span class="check-value text-warning fw-600">0</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item 5: Budget Check -->
+                                        <div class="review-check-item">
+                                            <div class="d-flex align-items-center justify-content-between w-100">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <div class="check-icon is-complete">
+                                                        <i class="fa-solid fa-check"></i>
+                                                    </div>
+                                                    <span class="check-label">Total budget for company</span>
+                                                </div>
+                                                <span class="check-value text-success fw-600">✓</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review Summary Card -->
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">Review Summary</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="payroll-review-summary">
+                                        <!-- Total Earnings -->
+                                        <div class="summary-item">
+                                            <span class="summary-label">Total Earnings</span>
+                                            <span class="summary-value is-earning" id="reviewTotalEarnings">SAR 120,450.00</span>
+                                        </div>
+
+                                        <!-- Total Deductions -->
+                                        <div class="summary-item">
+                                            <span class="summary-label">Total Deductions</span>
+                                            <span class="summary-value is-deduction" id="reviewTotalDeductions">SAR 18,230.00</span>
+                                        </div>
+
+                                        <!-- Total Net Salary -->
+                                        <div class="summary-item">
+                                            <span class="summary-label">Total Net Salary</span>
+                                            <span class="summary-value is-net" id="reviewTotalNet">SAR 102,220.00</span>
+                                        </div>
+
+                                        <!-- Number of Employees -->
+                                        <div class="summary-item">
+                                            <span class="summary-label">Number of Employees</span>
+                                            <span class="summary-value is-count" id="reviewEmployeeCount">20</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Remarks Section -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">Remarks</h5>
+                                </div>
+                                <div class="card-body">
+                                    <p class="text-muted mb-0">Data review depends on matching of verification results.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <div class="row mt-4 mb-4">
+                        <div class="col-12">
+                            <button class="btn btn-success w-100 py-3" id="proceedApprovalBtn" type="button">
+                                <i class="fa-solid fa-check me-2"></i>Proceed to Approve Salaries
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+    <script>
+        // Initialize review data from localStorage or use sample data
+        document.addEventListener('DOMContentLoaded', function () {
+            // Load payroll period data or set sample data
+            const payrollData = {
+                totalEarnings: 120450.00,
+                totalDeductions: 18230.00,
+                totalNet: 102220.00,
+                employeeCount: 20,
+                salaryCalculated: 20,
+                unconfirmedDeductions: 0,
+                unconfirmedLeave: 0,
+                missingData: 0,
+                budgetApproved: true
+            };
+
+            // Format currency
+            function formatSar(amount) {
+                return 'SAR ' + amount.toLocaleString('en-US', {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2
+                });
+            }
+
+            // Update summary values
+            document.getElementById('reviewTotalEarnings').textContent = formatSar(payrollData.totalEarnings);
+            document.getElementById('reviewTotalDeductions').textContent = formatSar(payrollData.totalDeductions);
+            document.getElementById('reviewTotalNet').textContent = formatSar(payrollData.totalNet);
+            document.getElementById('reviewEmployeeCount').textContent = payrollData.employeeCount;
+
+            // Handle proceed to approval button
+            document.getElementById('proceedApprovalBtn').addEventListener('click', function () {
+                window.location.href = 'payroll-approval.html';
+            });
+        });
+    </script>
+</body>
+
+</html>

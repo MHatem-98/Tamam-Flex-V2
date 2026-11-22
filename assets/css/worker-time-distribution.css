@@ -1,0 +1,588 @@
+.worker-time-page {
+    min-height: 100vh;
+    direction: ltr;
+    background: #f5f8fc;
+    color: #18325b;
+}
+
+.worker-time-shell {
+    max-width: 1680px;
+    padding: 24px 30px 42px;
+}
+
+.time-page-heading,
+.time-heading-title,
+.time-table-heading,
+.time-table-title,
+.time-summary-card,
+.hours-confirmation,
+.cost-note,
+.attendance-details,
+.time-page-actions,
+.review-actions {
+    display: flex;
+    align-items: center;
+}
+
+.time-page-heading {
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 60px;
+    margin-bottom: 15px;
+    padding: 9px 13px;
+    border: 1px solid #d5e4f6;
+    border-radius: 9px;
+    background: #eaf3ff;
+}
+
+.time-heading-title {
+    min-width: 0;
+    gap: 12px;
+}
+
+.time-heading-icon,
+.table-heading-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    place-items: center;
+    border-radius: 10px;
+    background: #e5f1ff;
+    color: #176bd1;
+    font-size: 18px;
+}
+
+.time-page-heading h1 {
+    margin: 0;
+    color: #102e5d;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.time-filter-card,
+.time-summary-card,
+.time-detail-card {
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(28, 57, 93, .035);
+}
+
+.time-filter-card {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 13px;
+    padding: 14px 16px;
+}
+
+.time-filter-field label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 6px;
+    color: #28476f;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.time-filter-field label i {
+    color: #347bc6;
+}
+
+.time-filter-field .form-control,
+.time-filter-field .form-select {
+    min-height: 40px;
+    border-color: #d4dfeb;
+    border-radius: 7px;
+    color: #29466f;
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.time-filter-field .form-control:focus,
+.time-filter-field .form-select:focus {
+    border-color: #75a9e3;
+    box-shadow: 0 0 0 .16rem rgba(23, 110, 224, .12);
+}
+
+.time-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.time-summary-card {
+    min-width: 0;
+    min-height: 78px;
+    gap: 11px;
+    padding: 12px 14px;
+}
+
+.summary-icon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    place-items: center;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.summary-hours .summary-icon,
+.summary-execution .summary-icon {
+    background: #e8f2ff;
+    color: #176bd1;
+}
+
+.summary-transit .summary-icon {
+    background: #eef0ff;
+    color: #5a60c8;
+}
+
+.summary-conflicts .summary-icon {
+    background: #fff3e0;
+    color: #d58a13;
+}
+
+.time-summary-card div {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+
+.time-summary-card div > span {
+    color: #667b98;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.time-summary-card strong {
+    color: #142f57;
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+
+.summary-conflicts strong {
+    color: #16814c;
+    font-size: 13px;
+}
+
+.time-detail-card {
+    overflow: hidden;
+}
+
+.time-table-heading {
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 16px;
+    border-bottom: 1px solid #e6edf5;
+}
+
+.time-table-title {
+    min-width: 0;
+    gap: 10px;
+}
+
+.table-heading-icon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.time-table-title h2 {
+    margin: 0;
+    color: #193a66;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.time-table-title p {
+    margin: 3px 0 0;
+    color: #7788a0;
+    font-size: 10px;
+}
+
+.new-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 8px;
+    border-radius: 7px;
+    background: #e4efff;
+    color: #1768ce;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.time-table-wrap {
+    overflow-x: auto;
+}
+
+.time-distribution-table {
+    width: 100%;
+    min-width: 840px;
+    margin: 0;
+    font-size: 11px;
+    table-layout: fixed;
+}
+
+.time-distribution-table th:nth-child(1) { width: 18%; }
+.time-distribution-table th:nth-child(2) { width: 16%; }
+.time-distribution-table th:nth-child(3) { width: 20%; }
+.time-distribution-table th:nth-child(4) { width: 22%; }
+.time-distribution-table th:nth-child(5) { width: 8%; }
+.time-distribution-table th:nth-child(6) { width: 16%; }
+
+.time-distribution-table tbody td:nth-child(3),
+.time-distribution-table tbody td:nth-child(4) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.time-distribution-table thead th {
+    padding: 10px 12px;
+    border-bottom: 1px solid #dbe5f0;
+    background: #eaf2ff;
+    color: #28476f;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.column-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.time-distribution-table tbody td {
+    padding: 9px 12px;
+    border-color: #e8eef5;
+    color: #3e5778;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.time-distribution-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.period-value {
+    color: #253f64;
+    font-weight: 650;
+}
+
+.time-type {
+    display: inline-flex;
+    min-width: 94px;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-weight: 750;
+}
+
+.type-execution {
+    background: #e1f7e8;
+    color: #137b47;
+}
+
+.type-transit {
+    background: #e4eeff;
+    color: #2867b8;
+}
+
+.type-waiting {
+    background: #fff2d6;
+    color: #94620a;
+}
+
+.time-distribution-table td strong {
+    color: #203e66;
+    font-weight: 700;
+}
+
+.project-transition {
+    margin: 0 4px;
+    color: #4381c7;
+    font-size: 10px;
+}
+
+.task-value {
+    color: #3e5778;
+}
+
+.task-value b {
+    margin-right: 4px;
+    color: #1b5b9e;
+}
+
+.empty-task {
+    color: #8a9ab0 !important;
+    text-align: center;
+}
+
+.review-ok {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: #dff7e5;
+    color: #137b47;
+    font-weight: 750;
+}
+
+.time-summary-notes {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 12px;
+    margin: 13px 0 15px;
+}
+
+.hours-confirmation,
+.cost-note {
+    min-height: 48px;
+    gap: 9px;
+    padding: 10px 13px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.hours-confirmation {
+    border-color: #ccebd4;
+    background: #eaf9ed;
+    color: #177540;
+}
+
+.hours-confirmation i {
+    flex: 0 0 auto;
+    font-size: 16px;
+}
+
+.hours-confirmation strong {
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.cost-note {
+    border-color: #d6e5f7;
+    background: #edf5ff;
+    color: #4e6687;
+}
+
+.cost-note i {
+    flex: 0 0 auto;
+    color: #2678d5;
+    font-size: 15px;
+}
+
+.attendance-details,
+.time-action-feedback {
+    gap: 9px;
+    margin: 0 0 13px;
+    padding: 10px 13px;
+    border: 1px solid #d6e5f7;
+    border-radius: 8px;
+    background: #f0f6ff;
+    color: #3e5e84;
+    font-size: 11px;
+}
+
+.attendance-details i {
+    color: #2678d5;
+}
+
+.attendance-details[hidden],
+.time-action-feedback[hidden] {
+    display: none;
+}
+
+.time-action-feedback {
+    font-weight: 650;
+}
+
+.feedback-approved {
+    border-color: #ccebd4;
+    background: #eaf9ed;
+    color: #177540;
+}
+
+.feedback-returned {
+    border-color: #f0dfb8;
+    background: #fff8e9;
+    color: #91620d;
+}
+
+.time-page-actions {
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.attendance-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: #176ac4;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.review-actions {
+    gap: 10px;
+}
+
+.review-actions .btn {
+    min-height: 40px;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.review-actions .btn i {
+    margin-right: 7px;
+}
+
+.review-actions .btn-primary {
+    border-color: #176ee0;
+    background: #176ee0;
+    box-shadow: 0 4px 10px rgba(23, 110, 224, .18);
+}
+
+.worker-time-page .time-page-heading h1 { font-size:22px; }
+.worker-time-page .time-filter-field label { font-size:14px; }
+.worker-time-page .time-filter-field .form-control,.worker-time-page .time-filter-field .form-select { font-size:14px; }
+.worker-time-page .time-summary-card div > span { font-size:13px; }
+.worker-time-page .time-summary-card strong { font-size:18px; }
+.worker-time-page .summary-conflicts strong { font-size:14px; }
+.worker-time-page .time-table-title h2 { font-size:17px; }
+.worker-time-page .time-table-title p { font-size:13px; }
+.worker-time-page .new-label { font-size:11px; }
+.worker-time-page .time-distribution-table { font-size:13px; }
+.worker-time-page .time-distribution-table thead th { font-size:12px; }
+.worker-time-page .time-distribution-table tbody td { font-size:13px; }
+.worker-time-page .time-type,.worker-time-page .review-ok { font-size:13px; }
+.worker-time-page .hours-confirmation,.worker-time-page .cost-note { font-size:13px; }
+.worker-time-page .attendance-details,.worker-time-page .time-action-feedback { font-size:13px; }
+.worker-time-page .attendance-link { font-size:14px; }
+.worker-time-page .review-actions .btn { font-size:14px; }
+
+@media (max-width: 1199px) {
+    .time-summary-card {
+        padding: 11px;
+    }
+
+    .time-summary-card strong {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+    .worker-time-shell {
+        padding: 20px 20px 34px;
+    }
+
+    .time-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .worker-time-shell {
+        padding: 18px 14px 28px;
+    }
+
+    .time-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .time-page-heading h1 {
+        font-size: 17px;
+    }
+
+    .time-filter-card,
+    .time-summary-notes {
+        grid-template-columns: 1fr;
+    }
+
+    .time-summary-grid {
+        gap: 9px;
+    }
+
+    .time-summary-card {
+        min-height: 70px;
+        gap: 8px;
+        padding: 9px;
+    }
+
+    .summary-icon {
+        width: 33px;
+        height: 33px;
+        flex-basis: 33px;
+        font-size: 15px;
+    }
+
+    .time-summary-card div > span {
+        font-size: 10px;
+    }
+
+    .time-summary-card strong {
+        font-size: 14px;
+    }
+
+    .time-table-heading {
+        padding: 12px;
+    }
+
+    .time-table-title h2 {
+        font-size: 13px;
+    }
+
+    .time-table-title p {
+        display: none;
+    }
+
+    .time-distribution-table {
+        min-width: 720px;
+    }
+
+    .hours-confirmation {
+        flex-wrap: wrap;
+    }
+
+    .hours-confirmation strong {
+        white-space: normal;
+    }
+
+    .time-page-actions,
+    .review-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .attendance-link {
+        align-self: flex-start;
+    }
+
+    .review-actions .btn {
+        width: 100%;
+    }
+}

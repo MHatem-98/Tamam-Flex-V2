@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Tamam Flex connects skilled Saudi professionals with flexible work opportunities, enhancing employment efficiency and individual income. Join our platform to leverage experience, grow careers, and support economic development.">
+    <meta name="keywords"
+        content="Tamam Flex, flexible work Saudi Arabia, job opportunities, employment solutions, freelance jobs, workforce development, Saudi professionals, gig economy, career growth, remote work Saudi, income growth">
+    <meta name="author" content="Tamam Flex">
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <title>Dashboard | Tamam Flex</title>
+    <!-- Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <!-- Bootstrap css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- App css-->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
+    <!-- Responsive css-->
+    <!--   -->
+</head>
+
+
+<body class="flex-app contract-form-page group-form-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#" method="get">
+                    <div class="form-group w-100">
+                        <div class="Typeahead Typeahead--twitterUsers">
+                            <div class="u-posRelative"><input
+                                    class="demo-input Typeahead-input form-control-plaintext w-100" type="text"
+                                    placeholder="Search ..." name="q">
+                                <div class="spinner-border Typeahead-spinner" role="status"><span
+                                        class="visually-hidden">Loading...</span></div><i
+                                    class="fa-solid fa-xmark close-search" aria-hidden="true"></i>
+                            </div>
+                            <div class="Typeahead-menu"></div>
+                        </div>
+                    </div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="logo-light"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="logo-dark"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"
+                            aria-hidden="true"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"
+                                aria-hidden="true"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span class="text-truncate col-12">Here's what's
+                            happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input
+                                            class="w-100" type="search" placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li class="d-md-none d-block">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-show"><i
+                                            class="fa-solid fa-magnifying-glass" id="searchIcon" aria-hidden="true"></i>
+                                        <div id="searchInput"><input type="search" placeholder="Search"></div>
+                                    </span></div>
+                            </div>
+                        </li>
+                        <li class="onhover-dropdown"><i class="fa-solid fa-star" aria-hidden="true"></i></li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon" aria-hidden="true"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell" aria-hidden="true"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="middle fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                            <ul class="profile-dropdown onhover-show-div">
+                                <li><a href="index.html"><i class="fa-solid fa-user"></i><span>My Profile</span></a>
+                                </li>
+                                <li><a href="index.html"><i class="fa-solid fa-envelope"></i><span>Inbox</span></a></li>
+                                <li><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+                                </li>
+                                <li><a class="btn btn-pill btn-outline-primary btn-sm" href="index.html">Log Out</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid py-4 px-lg-4">
+                    <div
+                        class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 mb-4">
+                        <div><a class="text-muted text-decoration-none small" href="groups.html"><i
+                                    class="fa-solid fa-arrow-left me-2"></i>Back to work groups</a>
+                            <h1 class="mb-1 mt-2">Add Work Group</h1>
+                            <p class="text-muted mb-0">Create a team and define its assignment, schedule, policies, and
+                                members.</p>
+                        </div><span class="badge badge-light-secondary align-self-start">New draft</span>
+                    </div>
+                    <form id="addGroupForm" novalidate>
+                        <nav class="group-wizard mb-4" aria-label="Group creation progress">
+                            <button class="is-active" type="button"
+                                data-wizard-step="0"><span>1</span><strong>Information</strong></button>
+                            <button type="button" data-wizard-step="1"><span>2</span><strong>Salaries</strong></button>
+                            <button type="button" data-wizard-step="2"><span>3</span><strong>Attendance
+                                    rules</strong></button>
+                            <button type="button" data-wizard-step="3"><span>4</span><strong>Schdeual</strong></button>
+                            <button type="button" data-wizard-step="4"><span>5</span><strong>Payroll
+                                    rules</strong></button>
+                            <button type="button" data-wizard-step="5"><span>6</span><strong>Members</strong></button>
+                            <button type="button" data-wizard-step="6"><span>7</span><strong>Review</strong></button>
+                        </nav>
+                        <div class="row g-4">
+                            <div class="col-12">
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i class="fa-solid fa-people-group text-primary me-2"></i>Group
+                                            information</h4>
+                                        <p class="text-muted mb-0">Define the group, its project, work type and
+                                            operating period.</p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row g-3">
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="groupName">Group name
+                                                    <span class="text-danger">*</span></label><input
+                                                    class="form-control" id="groupName"
+                                                    placeholder="e.g. Riyadh Exhibition Team" required>
+                                                <div class="invalid-feedback">Enter a group name.</div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="groupProject">Project
+                                                    <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="groupProject" required>
+                                                    <option value="">Select a project</option>
+                                                    <option>Riyadh International Exhibition</option>
+                                                    <option>Jeddah Events Project</option>
+                                                    <option>Dammam Logistics Project</option>
+                                                </select>
+                                                <div class="invalid-feedback">Select a project.</div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="groupWorkType">Work type
+                                                    <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="groupWorkType" required>
+                                                    <option value="">Select a work type</option>
+                                                    <option>Exhibition / Event</option>
+                                                    <option>Warehouse operations</option>
+                                                    <option>Field work</option>
+                                                    <option>Office work</option>
+                                                </select>
+                                                <div class="invalid-feedback">Select a work type.</div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="description">Description</label><textarea class="form-control"
+                                                    id="description" rows="2"
+                                                    placeholder="Describe the group’s role and responsibilities"></textarea>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="startDate">Start date
+                                                    <span class="text-danger">*</span></label><input
+                                                    class="form-control" id="startDate" type="date" required></div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label" for="endDate">End
+                                                    date <span class="text-danger">*</span></label><input
+                                                    class="form-control" id="endDate" type="date" required>
+                                                <div class="invalid-feedback">Choose an end date after the start date.
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="groupEmployer">Client / employer</label><select
+                                                    class="form-select" id="groupEmployer">
+                                                    <option value="">Select a client or employer</option>
+                                                    <option>Riyadh Exhibitions Company</option>
+                                                    <option>Jeddah Events Company</option>
+                                                    <option>Dammam Logistics Company</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6"><label class="form-label"
+                                                    for="supervisor">Group supervisor
+                                                    <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="supervisor" required>
+                                                    <option value="">Select a supervisor</option>
+                                                    <option>Khalid Al Qahtani</option>
+                                                    <option>Fahad Al Dosari</option>
+                                                    <option>Noura Al Otaibi</option>
+                                                </select>
+                                                <div class="invalid-feedback">Select a supervisor.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4 group-payroll-rules-card">
+                                    <div class="card-header bg-white">
+                                        <div>
+                                            <h4 class="mb-1"><i
+                                                    class="fa-solid fa-money-check-dollar text-primary me-2"></i>Payroll
+                                                rules</h4>
+                                            <p class="text-muted mb-0">Settings defaults are assigned automatically.
+                                                Edit any value below only when this group needs an override.</p>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row g-4" id="groupPayrollRuleFields">
+                                            <!-- <div class="col-md-6"><label class="form-label"
+                                                    for="groupAbsenceDeduction">Absence</label><select
+                                                    class="form-select" id="groupAbsenceDeduction"
+                                                    name="absenceDeduction">
+                                                    <option value="full-day">Deduct Full Day for Absence</option>
+                                                    <option value="scheduled-hours">Deduct Actual Absent Hours</option>
+                                                    <option value="actual-hours">No Deduction for Permitted Absence
+                                                    </option>
+                                                </select></div> -->
+                                            <div class="col-md-6"><label class="form-label"
+                                                    for="groupLatenessCalculation">Lateness</label><select
+                                                    class="form-select" id="groupLatenessCalculation"
+                                                    name="latenessCalculation">
+                                                    <option value="actual-minutes">Deduct Actual Late Time</option>
+                                                    <option value="rounded-minutes">Apply Grace Period, Deduct Remaining
+                                                        Time</option>
+                                                    <option value="none">No Deduction for Allowed Late Time</option>
+                                                </select></div>
+                                            <div class="col-md-6"><label class="form-label"
+                                                    for="groupAmountRounding">Rounding up the amount</label><select
+                                                    class="form-select" id="groupAmountRounding" name="amountRounding">
+                                                    <option value="none">No rounding</option>
+                                                    <option value="nearest-0.05">Nearest SAR 0.05</option>
+                                                    <option value="nearest-0.50">Nearest SAR 0.50</option>
+                                                    <option value="nearest-1" selected>Nearest SAR 1.00</option>
+                                                    <option value="up-1">Always round up to SAR 1.00</option>
+                                                </select></div>
+                                            <div class="col-md-6"><label class="form-label" for="groupBudget">Group
+                                                    budget</label>
+                                                <div class="input-group"><input class="form-control" id="groupBudget"
+                                                        name="groupBudget" type="number" min="0" step="0.01"
+                                                        placeholder="250000"><select
+                                                        class="form-select flex-grow-0 payroll-currency"
+                                                        id="groupBudgetCurrency" name="groupBudgetCurrency"
+                                                        aria-label="Budget currency">
+                                                        <option value="SAR">SAR</option>
+                                                        <option value="USD">USD</option>
+                                                    </select></div><small class="text-muted">Estimated total cost for
+                                                    the group.</small>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="payment-term-option">
+                                                    <div><label class="form-check-label fw-semibold"
+                                                            for="groupOvertimeAllowed">Allow
+                                                            overtime</label><small>Enable overtime calculation for this
+                                                            group.</small></div>
+                                                    <div class="form-check form-switch mb-0"><input
+                                                            class="form-check-input" id="groupOvertimeAllowed"
+                                                            name="overtimeAllowed" type="checkbox" checked></div>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 row g-3 m-0 p-0" id="groupOvertimeFields">
+                                                <div class="col-12">
+                                                    <div class="group-payroll-divider"><strong>Overtime rate
+                                                            (OT)</strong><small>Multiplier of the worker's standard
+                                                            hourly salary.</small></div>
+                                                </div>
+                                                <div class="col-md-4"><label class="form-label"
+                                                        for="groupRegularDayOt">Regular day</label>
+                                                    <div class="input-group"><input class="form-control"
+                                                            id="groupRegularDayOt" name="regularDayOt" type="number"
+                                                            min="0" step="0.01" value="1.25"><span
+                                                            class="input-group-text">×</span></div>
+                                                </div>
+                                                <div class="col-md-4"><label class="form-label"
+                                                        for="groupRestDayOt">Rest day</label>
+                                                    <div class="input-group"><input class="form-control"
+                                                            id="groupRestDayOt" name="restDayOt" type="number" min="0"
+                                                            step="0.01" value="1.50"><span
+                                                            class="input-group-text">×</span></div>
+                                                </div>
+                                                <div class="col-md-4"><label class="form-label"
+                                                        for="groupHolidayOt">Official holiday</label>
+                                                    <div class="input-group"><input class="form-control"
+                                                            id="groupHolidayOt" name="holidayOt" type="number" min="0"
+                                                            step="0.01" value="2.00"><span
+                                                            class="input-group-text">×</span></div>
+                                                </div>
+                                                <div class="col-md-4"><label class="form-label"
+                                                        for="groupMinimumOtMinutes">Minimum OT time</label>
+                                                    <div class="input-group"><input class="form-control"
+                                                            id="groupMinimumOtMinutes" name="minimumOtMinutes"
+                                                            type="number" min="0" step="1" value="30"><span
+                                                            class="input-group-text">minutes</span></div>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="group-payroll-note"><i
+                                                        class="fa-solid fa-circle-info"></i><span>This single form shows
+                                                        the assigned defaults. Changed values will be saved as overrides
+                                                        for this group.</span></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i class="fa-solid fa-wallet text-primary me-2"></i>Salaries
+                                        </h4>
+                                        <p class="text-muted mb-0">Set the default salary values for workers assigned to
+                                            this group.</p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row g-3">
+                                            <div class="col-md-6"><label class="form-label" for="wageType">Salary type
+                                                    <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="wageType" required>
+                                                    <option value="">Select salary type</option>
+                                                    <option value="daily">Daily salary</option>
+                                                    <option value="hourly">Hourly salary</option>
+                                                    <option value="monthly">Monthly salary</option>
+                                                </select>
+                                                <div class="invalid-feedback">Select a salary type.</div>
+                                            </div>
+                                            <div class="col-md-6"><label class="form-label" for="baseWage">Base salary
+                                                    <span class="text-danger">*</span></label>
+                                                <div class="input-group"><span class="input-group-text">SAR</span><input
+                                                        class="form-control" id="baseWage" type="number" min="0"
+                                                        step="0.01" placeholder="180.00" required></div>
+                                                <div class="invalid-feedback">Enter a valid base salary.</div>
+                                            </div>
+                                            <div class="col-md-6"><label class="form-label"
+                                                    for="wageEffectiveDate">Effective from <span
+                                                        class="text-danger">*</span></label><input class="form-control"
+                                                    id="wageEffectiveDate" type="date" required>
+                                                <div class="invalid-feedback">Choose the salary effective date.</div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="wage-preview" id="wagePreview"><i
+                                                        class="fa-solid fa-circle-info"></i><span>Select a salary type
+                                                        and
+                                                        enter an amount to preview the default group salary.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i
+                                                class="fa-solid fa-location-dot text-primary me-2"></i>Attendance rules
+                                        </h4>
+                                        <p class="text-muted mb-0">Set the work location and the allowed attendance
+                                            radius.</p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="group-payroll-divider mb-4"><strong>Attendance
+                                                management</strong><small>Configure how attendance is recorded and when
+                                                daily records are processed.</small></div>
+                                        <div class="row g-3 mb-4">
+                                            <!-- <div class="col-lg-4"><label class="form-label" for="attendanceMethod">Attendance method <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="attendanceMethod" name="attendanceMethod" required>
+                                                    <option value="">Select an attendance method</option>
+                                                    <option value="mobile-gps-photo" selected>Mobile app (GPS + photo)</option>
+                                                    <option value="mobile-gps">Mobile app (GPS)</option>
+                                                    <option value="biometric">Biometric device</option>
+                                                    <option value="supervisor">Supervisor confirmation</option>
+                                                </select>
+                                                <div class="invalid-feedback">Select an attendance method.</div>
+                                            </div> -->
+                                            <div class="col-lg-4"><label class="form-label"
+                                                    for="attendanceClosingTime">Attendance closing time <span
+                                                        class="text-danger">*</span></label><input class="form-control"
+                                                    id="attendanceClosingTime" name="attendanceClosingTime" type="time"
+                                                    value="12:00" required><small class="text-muted">Attendance closes
+                                                    at this time on the day after the period ends.</small></div>
+                                            <!-- <div class="col-lg-4"><label class="form-label"
+                                                    for="payrollClosureTime">Payroll closure time <span
+                                                        class="text-danger">*</span></label><input class="form-control"
+                                                    id="payrollClosureTime" name="payrollClosureTime" type="time"
+                                                    value="08:00" required><small class="text-muted">Payroll closes on
+                                                    the day after the attendance period ends.</small></div> -->
+                                        </div>
+                                        <div class="group-payroll-divider mb-4"><strong>Attendance period
+                                                setup</strong><small>These values automatically create the group's
+                                                attendance periods.</small></div>
+                                        <div class="row g-3 mb-4">
+                                            <div class="col-lg-4"><label class="form-label"
+                                                    for="groupAttendanceCycle">Attendance cycle <span
+                                                        class="text-danger">*</span></label><select class="form-select"
+                                                    id="groupAttendanceCycle" name="attendanceCycle" required>
+                                                    <option>Daily</option>
+                                                    <option>Weekly</option>
+                                                    <option selected>Every 10 Days</option>
+                                                    <option>Mid-Month</option>
+                                                    <option>Monthly</option>
+                                                    <option>Contract End</option>
+                                                </select></div>
+                                            <div class="col-lg-4"><label class="form-label"
+                                                    for="groupFirstAttendanceDate">First attendance period date <span
+                                                        class="text-danger">*</span></label><input class="form-control"
+                                                    id="groupFirstAttendanceDate" name="firstAttendanceDate" type="date"
+                                                    required></div>
+                                            <div class="col-lg-4"><label class="form-label"
+                                                    for="groupAttendanceCycleDays">Days in period</label>
+                                                <div class="input-group"><input class="form-control"
+                                                        id="groupAttendanceCycleDays" name="attendanceCycleDays"
+                                                        type="number" min="1" value="10" readonly><span
+                                                        class="input-group-text">days</span></div>
+                                            </div>
+                                        </div>
+                                        <div class="group-payroll-divider mb-4"><strong>Work
+                                                location</strong><small>Search for the worksite and define its
+                                                attendance boundary.</small></div>
+                                        <div class="row g-4 align-items-stretch attendance-location-layout">
+                                            <div class="col-lg-4">
+                                                <div id="attendanceLocationMap" class="attendance-location-map"
+                                                    aria-label="Selected work location map"></div>
+                                            </div>
+                                            <div class="col-lg-8">
+                                                <div class="row g-3">
+                                                    <div class="col-12"><label class="form-label" for="location">Work
+                                                            address
+                                                            <span class="text-danger">*</span></label>
+                                                        <div class="input-group"><span class="input-group-text"><i
+                                                                    class="fa-solid fa-location-dot"></i></span><input
+                                                                class="form-control" id="location" type="search"
+                                                                placeholder="Search for an address or place"
+                                                                required><button class="btn btn-primary"
+                                                                id="searchWorkLocation" type="button"><i
+                                                                    class="fa-solid fa-magnifying-glass me-2"></i>Search</button>
+                                                        </div>
+                                                        <div class="invalid-feedback">Search for and select a work
+                                                            location.</div>
+                                                    </div>
+                                                    <input id="latitude" type="hidden" value="24.713600">
+                                                    <input id="longitude" type="hidden" value="46.675300">
+                                                    <div class="col-md-7">
+                                                        <div class="payment-term-option h-100">
+                                                            <div><label class="form-check-label fw-semibold"
+                                                                    for="locationCompliance">Enforce work
+                                                                    location</label><small>Workers must be inside the
+                                                                    allowed radius to record attendance.</small></div>
+                                                            <div class="form-check form-switch mb-0"><input
+                                                                    class="form-check-input" id="locationCompliance"
+                                                                    type="checkbox" checked></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-5" id="attendanceRadiusField"><label
+                                                            class="form-label" for="attendanceRadius">Allowed radius
+                                                            <span class="text-danger">*</span></label>
+                                                        <div class="input-group"><input class="form-control"
+                                                                id="attendanceRadius" type="number" min="10" max="10000"
+                                                                step="10" value="200" required><span
+                                                                class="input-group-text">meters</span></div>
+                                                    </div>
+                                                    <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                                                        <button class="btn btn-outline-primary" id="useCurrentLocation"
+                                                            type="button"><i
+                                                                class="fa-solid fa-location-crosshairs me-2"></i>Use
+                                                            current location</button>
+                                                        <small class="text-muted" id="locationFeedback">Search for a
+                                                            location or choose your current position.</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i
+                                                class="fa-regular fa-calendar text-primary me-2"></i>Schedule &
+                                            default policies</h4>
+                                        <p class="text-muted mb-0">These settings will apply to new members assigned to
+                                            the
+                                            group.</p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row g-3">
+                                            <div class="col-md-6"><label class="form-label"
+                                                    for="groupScheduleType">Schedule type <span
+                                                        class="text-danger">*</span></label><select class="form-select"
+                                                    id="groupScheduleType" name="scheduleType" required>
+                                                    <option value="fixed">Fixed</option>
+                                                    <option value="flexible">Flexible</option>
+                                                </select></div>
+                                            <div class="col-md-6"><label class="form-label" for="groupSchedule">Work
+                                                    schedule</label><select class="form-select" id="groupSchedule"
+                                                    name="scheduleId">
+                                                    <option value="">Select a work schedule</option>
+                                                </select>
+                                                <div class="form-text">Schedules created on the Work Schedules page
+                                                    appear here.</div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="group-schedule-builder">
+                                                    <div class="group-schedule-block">
+                                                        <div class="mb-3"><strong>Working days</strong><small>Select
+                                                                every day that belongs to this group schedule.</small>
+                                                        </div>
+                                                        <div class="group-schedule-days" id="groupScheduleDays">
+                                                            <label><input type="checkbox" value="Sun"
+                                                                    checked><span>Sun<small>Sunday</small></span></label><label><input
+                                                                    type="checkbox" value="Mon"
+                                                                    checked><span>Mon<small>Monday</small></span></label><label><input
+                                                                    type="checkbox" value="Tue"
+                                                                    checked><span>Tue<small>Tuesday</small></span></label><label><input
+                                                                    type="checkbox" value="Wed"
+                                                                    checked><span>Wed<small>Wednesday</small></span></label><label><input
+                                                                    type="checkbox" value="Thu"
+                                                                    checked><span>Thu<small>Thursday</small></span></label><label><input
+                                                                    type="checkbox"
+                                                                    value="Fri"><span>Fri<small>Friday</small></span></label><label><input
+                                                                    type="checkbox"
+                                                                    value="Sat"><span>Sat<small>Saturday</small></span></label>
+                                                        </div>
+                                                        <div class="text-danger small mt-2" id="groupScheduleDayError"
+                                                            hidden>Select at least one working day.</div>
+                                                    </div>
+                                                    <div class="group-schedule-block" id="fixedScheduleSessions">
+                                                        <div class="mb-3"><strong>Sessions for all working
+                                                                days</strong><small>The selected sessions will be
+                                                                assigned to every working day.</small></div>
+                                                        <div class="group-session-options" id="fixedSessionOptions">
+                                                        </div>
+                                                    </div>
+                                                    <div class="group-schedule-block" id="flexibleScheduleSessions"
+                                                        hidden>
+                                                        <div class="mb-3"><strong>Sessions by day</strong><small>Choose
+                                                                the sessions separately for each working day.</small>
+                                                        </div>
+                                                        <div class="flexible-session-days" id="flexibleSessionDays">
+                                                        </div>
+                                                    </div>
+                                                    <div class="text-danger small" id="groupScheduleSessionError"
+                                                        hidden>Select at least one session for every working day.</div>
+                                                </div>
+                                            </div>
+                                            <!-- <div class="col-md-6"><label class="form-label" for="attendance">Attendance
+                                                    policy <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="attendance" required>
+                                                    <option>TEMP-ATT-01 · Standard attendance</option>
+                                                    <option>OPS-ATT-02 · Shift attendance</option>
+                                                    <option>TEMP-ATT-03 · Event attendance</option>
+                                                </select></div>
+                                            <div class="col-md-6"><label class="form-label" for="payroll">Payroll policy
+                                                    <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="payroll" required>
+                                                    <option>PAY-POL-01 · Flexible payroll</option>
+                                                    <option>PAY-POL-02 · Monthly payroll</option>
+                                                    <option>PAY-POL-03 · Weekly payroll</option>
+                                                </select></div> -->
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h4 class="mb-1"><i class="fa-solid fa-users text-primary me-2"></i>Assign
+                                                members</h4>
+                                            <p class="text-muted mb-0">Add workers now or leave the group empty.</p>
+                                        </div><span class="badge badge-light-primary" id="selectedCount">0
+                                            selected</span>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="input-group mb-3"><span class="input-group-text bg-white"><i
+                                                    class="fa-solid fa-magnifying-glass text-muted"></i></span><input
+                                                class="form-control border-start-0" id="memberSearch" type="search"
+                                                placeholder="Search available workers"></div>
+                                        <div class="worker-picker" id="workerPicker"><label><input
+                                                    class="form-check-input" type="checkbox"><span
+                                                    class="worker-avatar">AA</span><span><strong>Ahmed
+                                                        Abdullah Mohammed</strong><small>W-0001 ·
+                                                        Available</small></span></label><label><input
+                                                    class="form-check-input" type="checkbox"><span
+                                                    class="worker-avatar">SA</span><span><strong>Salem Abdullah Al
+                                                        Harbi</strong><small>W-0002 ·
+                                                        Available</small></span></label><label><input
+                                                    class="form-check-input" type="checkbox"><span
+                                                    class="worker-avatar">MF</span><span><strong>Mohammed Fahad Al
+                                                        Otaibi</strong><small>W-0003 ·
+                                                        Available</small></span></label><label><input
+                                                    class="form-check-input" type="checkbox"><span
+                                                    class="worker-avatar">YK</span><span><strong>Yasser Khaled Al
+                                                        Mutairi</strong><small>W-0005 · Available</small></span></label>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                            <div class="col-12" hidden>
+                                <div class="card contract-save-card">
+                                    <div class="card-body">
+                                        <h4>Create this group</h4>
+                                        <p class="text-muted">Required fields are marked with an asterisk. You can save
+                                            the
+                                            setup as a draft or activate the group now.</p>
+                                        <div class="contract-checklist">
+                                            <div><i class="fa-regular fa-circle-check"></i><span>Group information and
+                                                    supervisor</span></div>
+                                            <div><i class="fa-regular fa-circle-check"></i><span>Coordinates and
+                                                    operating
+                                                    period</span></div>
+                                            <div><i class="fa-regular fa-circle-check"></i><span>Default salaries and
+                                                    overtime rate</span></div>
+                                            <div><i class="fa-regular fa-circle-check"></i><span>Schedule and default
+                                                    policies</span></div>
+                                        </div>
+                                        <hr><button class="btn btn-primary w-100 mb-2" type="submit"
+                                            data-action="active"><i class="fa-solid fa-check me-2"></i>Create &
+                                            activate</button><button class="btn btn-outline-secondary w-100"
+                                            type="submit" data-action="draft"><i
+                                                class="fa-regular fa-floppy-disk me-2"></i>Save as draft</button><a
+                                            class="btn btn-link text-muted w-100 mt-2" href="groups.html">Cancel</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group-wizard-actions">
+                            <button class="btn btn-outline-secondary" id="wizardBack" type="button"><i
+                                    class="fa-solid fa-arrow-left me-2"></i>Back</button>
+                            <div class="ms-auto d-flex align-items-center gap-3"><small class="text-muted"
+                                    id="wizardProgress">Step 1 of 7</small><button class="btn btn-primary"
+                                    id="wizardNext" type="button">Next<i
+                                        class="fa-solid fa-arrow-right ms-2"></i></button></div>
+                        </div>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast text-bg-success border-0" id="successToast">
+            <div class="d-flex">
+                <div class="toast-body"><i class="fa-solid fa-circle-check me-2"></i><span id="toastMessage"></span>
+                </div><button class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="assets/js/payroll-policy-store.js"></script>
+    <script src="assets/js/add-group-page.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

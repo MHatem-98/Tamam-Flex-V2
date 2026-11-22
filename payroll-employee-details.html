@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Employee Payroll Details | Tamam Flex</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/flex-pages.css">
+</head>
+
+<body class="flex-app contract-form-page payroll-employee-details-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="Tamam Flex"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="Tamam Flex"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid py-4 px-lg-4">
+                    <div
+                        class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 mb-4">
+                        <div><a class="text-muted text-decoration-none small" href="payroll-details.html"><i
+                                    class="fa-solid fa-arrow-left me-2"></i>Back to payroll details</a>
+                            <h1 class="mb-1 mt-2">Employee Payroll Details</h1>
+                            <p class="text-muted mb-0">Review the employee's earnings and deductions for this payroll
+                                period.</p>
+                        </div>
+                    </div>
+                    <section class="card payroll-employee-summary mb-4">
+                        <div class="card-body">
+                            <div class="employee-profile">
+                                <div class="employee-avatar"><i class="fa-solid fa-user"></i></div>
+                                <div><span class="employee-number">EMP-001</span>
+                                    <h4 class="mb-1">Ahmed Abdullah Mohammed</h4><span
+                                        class="payroll-detail-status is-paid">Paid</span>
+                                </div>
+                            </div>
+                            <div class="employee-period"><span>Payroll period</span><strong>Period 1</strong><small>10
+                                    Aug 2026 - 19 Aug 2026</small></div>
+                        </div>
+                    </section>
+                    <div class="row g-4">
+                        <div class="col-xl-6">
+                            <section class="card payroll-breakdown-card h-100">
+                                <div class="card-header bg-white">
+                                    <h4 class="mb-1">Earnings</h4>
+                                    <p class="text-muted mb-0">Amounts added to the employee's salary.</p>
+                                </div>
+                                <div class="card-body" id="payslipEarnings">
+                                    <div class="payroll-line"><span>Base salary</span><strong>SAR 5,000.00</strong>
+                                    </div>
+                                    <div class="payroll-line"><span>Work shift</span><strong>SAR 1,000.00</strong></div>
+                                    <div class="payroll-line"><span>Transport allowance</span><strong>SAR
+                                            500.00</strong></div>
+                                    <div class="payroll-line"><span>Overtime hours (1.5 x 1.5)</span><strong>SAR
+                                            2,250.00</strong></div>
+                                    <div class="payroll-line"><span>Bonus</span><strong>SAR 900.00</strong></div>
+                                        <div class="payroll-line payroll-total is-earnings"><span>Total
+                                            earnings</span><strong id="payslipEarningsTotal">SAR 9,650.00</strong></div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="col-xl-6">
+                            <section class="card payroll-breakdown-card h-100">
+                                <div class="card-header bg-white">
+                                    <h4 class="mb-1">Deductions</h4>
+                                    <p class="text-muted mb-0">Amounts deducted from the employee's salary.</p>
+                                </div>
+                                <div class="card-body" id="payslipDeductions">
+                                    <div class="payroll-line"><span>Social insurance</span><strong>SAR 600.00</strong>
+                                    </div>
+                                    <div class="payroll-line"><span>Absence deduction</span><strong>SAR 300.00</strong>
+                                    </div>
+                                    <div class="payroll-line"><span>Advance payment</span><strong>SAR 300.00</strong>
+                                    </div>
+                                    <div class="payroll-line"><span>Late arrival</span><strong>SAR 0.00</strong></div>
+                                    <div class="payroll-line"><span>Other deductions</span><strong>SAR 0.00</strong>
+                                    </div>
+                                        <div class="payroll-line payroll-total is-deductions"><span>Total
+                                            deductions</span><strong id="payslipDeductionsTotal">SAR 1,200.00</strong></div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <section class="card payroll-net-card mt-4">
+                        <div class="card-body">
+                            <div><span>Net salary</span><small>Total earnings minus total deductions</small></div>
+                            <strong id="payslipNetTotal">SAR 7,450.00</strong>
+                        </div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const savedAdjustments = JSON.parse(localStorage.getItem('contractPayrollAdjustments') || '{}');
+        const earnings = Array.isArray(savedAdjustments.earnings) ? savedAdjustments.earnings : [];
+        const deductions = Array.isArray(savedAdjustments.deductions) ? savedAdjustments.deductions : [];
+        const formatSar = amount => `SAR ${amount.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        const addPayslipRows = (containerId, items, totalId, baseTotal) => {
+            const container = document.getElementById(containerId);
+            const total = items.reduce((sum, item) => sum + (Number(item.amount) || 0), baseTotal);
+            const totalRow = document.getElementById(totalId).closest('.payroll-line');
+            items.forEach(item => {
+                const row = document.createElement('div');
+                row.className = 'payroll-line';
+                const name = document.createElement('span');
+                const amount = document.createElement('strong');
+                name.textContent = item.name || 'Payroll adjustment';
+                amount.textContent = formatSar(Number(item.amount) || 0);
+                row.append(name, amount);
+                container.insertBefore(row, totalRow);
+            });
+            document.getElementById(totalId).textContent = formatSar(total);
+            return total;
+        };
+        const earningsTotal = addPayslipRows('payslipEarnings', earnings, 'payslipEarningsTotal', 9650);
+        const deductionsTotal = addPayslipRows('payslipDeductions', deductions, 'payslipDeductionsTotal', 1200);
+        document.getElementById('payslipNetTotal').textContent = formatSar(earningsTotal - deductionsTotal);
+    </script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

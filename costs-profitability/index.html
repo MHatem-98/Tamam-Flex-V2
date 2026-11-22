@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Costs Dashboard | Tamam Flex</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/flex-pages.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="flex-app costs-profitability-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid for-light"
+                                src="../assets/images/logo/logo_dark.png" alt="Tamam Flex"><img
+                                class="img-fluid for-dark" src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    </div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2"><h4 class="f-w-600">Welcome back!</h4></div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li><div class="mode"><i class="fa-solid fa-moon moon"></i></div></li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <div class="sidebar-wrapper" data-layout="stroke-svg">
+                <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    <div class="toggle-sidebar"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"></i></div>
+                </div>
+                <div class="logo-icon-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a></div>
+                <nav class="sidebar-main">
+                    <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                    <div id="sidebar-menu">
+                        <ul class="sidebar-links" id="simple-bar">
+                            <li class="back-btn"><a href="../index.html"><img class="img-fluid"
+                                        src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                                <div class="mobile-back text-end"><span>Back</span><i
+                                        class="fa-solid fa-angle-right ps-2"></i></div>
+                            </li>
+                            <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                            <li class="sidebar-list">
+                                <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                                    <i class="fa-solid fa-rocket stroke-icon"></i><i class="fa-solid fa-rocket fill-icon"></i>
+                                    <span>Setup</span>
+                                </a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../index.html">Dashboard</a></li>
+                                    <li><a href="../workers.html">Workers</a></li>
+                                    <li><a href="../tasks.html">Tasks</a></li>
+                                    <li><a href="../groups.html">Work Groups</a></li>
+                                    <li><a href="../contracts.html">Contracts</a></li>
+                                    <li><a href="../schedules.html">Work Schedules</a></li>
+                                    <li><a href="../payment-terms.html">Payment Terms</a></li>
+                                    <li><a href="../payroll-cycles.html">Payroll Cycles</a></li>
+                                    <li><a href="../roles.html">Roles</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list">
+                                <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                                    <i class="fa-solid fa-money-check-dollar stroke-icon"></i>
+                                    <i class="fa-solid fa-money-check-dollar fill-icon"></i><span>Payroll</span>
+                                </a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../payroll-periods.html">Payroll Periods</a></li>
+                                    <li><a href="../payroll-calculation.html">Payroll Calculation</a></li>
+                                    <li><a href="../payroll-details.html">Payroll Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list" data-costs-menu="true">
+                                <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                                    <i class="fa-solid fa-chart-pie stroke-icon"></i>
+                                    <i class="fa-solid fa-chart-pie fill-icon"></i>
+                                    <span>Costs &amp; Profitability</span>
+                                </a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="index.html">Cost overview</a></li>
+                                    <li><a href="cost-settings.html">Cost settings</a></li>
+                                    <li><a href="estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="comparative-reports.html">Comparative reports</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list">
+                                <a class="sidebar-link sidebar-title link-nav" href="../settings.html"
+                                    aria-label="Settings">
+                                    <i class="fa-solid fa-gear stroke-icon"></i><i class="fa-solid fa-gear fill-icon"></i>
+                                    <span>Settings</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </nav>
+            </div>
+            <main class="page-body">
+                <div class="container-fluid costs-dashboard-shell">
+                    <header class="costs-page-heading">
+                        <div class="costs-title-wrap">
+                            <span class="costs-title-icon"><i class="fa-solid fa-chart-line"></i></span>
+                            <div>
+                                <p>Costs &amp; Profitability</p>
+                                <h1>Smart Costs Dashboard</h1>
+                            </div>
+                        </div>
+                        <div class="costs-heading-meta">
+                            <span class="screen-count">Screen 1 of 7</span>
+                            <span class="sample-data"><i class="fa-solid fa-flask"></i>Sample design data</span>
+                        </div>
+                    </header>
+
+                    <section class="cost-summary-grid" aria-label="Cost and profitability summary">
+                        <article class="cost-summary-card summary-projects">
+                            <div class="summary-label"><span>Active projects</span><i class="fa-regular fa-folder-open"></i></div>
+                            <strong>3</strong>
+                        </article>
+                        <article class="cost-summary-card summary-budget">
+                            <div class="summary-label"><span>Approved budgets</span><i class="fa-regular fa-file-lines"></i></div>
+                            <strong>SAR 194,000</strong>
+                        </article>
+                        <article class="cost-summary-card summary-actual">
+                            <div class="summary-label"><span>Actual costs</span><i class="fa-solid fa-coins"></i></div>
+                            <strong>SAR 141,000</strong>
+                        </article>
+                        <article class="cost-summary-card summary-profit">
+                            <div class="summary-label"><span>Forecast profit</span><i class="fa-solid fa-chart-line"></i></div>
+                            <span class="estimate-badge">Early estimate</span>
+                            <strong>SAR 50,000</strong>
+                        </article>
+                    </section>
+
+                    <div class="costs-dashboard-grid">
+                        <section class="project-costs-card" aria-labelledby="projectCostsTitle">
+                            <div class="costs-card-heading">
+                                <div class="costs-card-title">
+                                    <span class="costs-card-icon"><i class="fa-regular fa-clipboard"></i></span>
+                                    <div>
+                                        <h2 id="projectCostsTitle">Project cost tracking</h2>
+                                        <p>Budget, actual costs, and forecast at completion</p>
+                                    </div>
+                                </div>
+                                <a class="cost-settings-link" href="cost-settings.html">
+                                    <i class="fa-solid fa-sliders"></i>Configure project costs
+                                </a>
+                            </div>
+                            <div class="costs-table-wrap">
+                                <table class="table project-costs-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Project</th>
+                                            <th scope="col">Contract value</th>
+                                            <th scope="col">Budget</th>
+                                            <th scope="col">Actual cost</th>
+                                            <th scope="col">Forecast at completion</th>
+                                            <th scope="col">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Air conditioning installation - Al Yasmeen</strong></td>
+                                            <td>SAR 120,000</td>
+                                            <td>SAR 95,000</td>
+                                            <td>SAR 72,000</td>
+                                            <td><strong>SAR 103,000</strong></td>
+                                            <td><span class="cost-status status-risk"><i class="fa-solid fa-triangle-exclamation"></i>Over budget</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Labor supply - Riyadh Exhibition</strong></td>
+                                            <td>SAR 80,000</td>
+                                            <td>SAR 60,000</td>
+                                            <td>SAR 38,000</td>
+                                            <td><strong>SAR 59,000</strong></td>
+                                            <td><span class="cost-status status-normal"><i class="fa-solid fa-circle-check"></i>On track</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Office building maintenance</strong></td>
+                                            <td>SAR 50,000</td>
+                                            <td>SAR 39,000</td>
+                                            <td>SAR 31,000</td>
+                                            <td><strong>SAR 38,000</strong></td>
+                                            <td><span class="cost-status status-normal"><i class="fa-solid fa-circle-check"></i>On track</span></td>
+                                        </tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <th scope="row">Total</th>
+                                            <th>SAR 250,000</th>
+                                            <th>SAR 194,000</th>
+                                            <th>SAR 141,000</th>
+                                            <th>SAR 200,000</th>
+                                            <th></th>
+                                        </tr>
+                                    </tfoot>
+                                </table>
+                            </div>
+                        </section>
+
+                        <aside class="cost-assistant-card" aria-labelledby="assistantTitle">
+                            <div class="assistant-heading">
+                                <span class="assistant-sparkle"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                                <div>
+                                    <p>Flex Cost</p>
+                                    <h2 id="assistantTitle">AI Assistant</h2>
+                                </div>
+                            </div>
+                            <div class="recommendation-label"><i class="fa-solid fa-circle-exclamation"></i>Recommendation - Needs review</div>
+                            <div class="recommendation-content">
+                                <h3>Al Yasmeen project may exceed its budget by <strong>SAR 8,000</strong>.</h3>
+                                <p>Based on the approved budget, actual costs, and forecast at completion.</p>
+                                <button class="overrun-details-button" id="showOverrunDetails" type="button"
+                                    aria-expanded="false" aria-controls="overrunDetails">
+                                    View overrun reasons<i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                                <div class="overrun-details" id="overrunDetails" hidden>
+                                    <strong>Forecast summary</strong>
+                                    <span>Approved budget: SAR 95,000</span>
+                                    <span>Forecast at completion: SAR 103,000</span>
+                                    <span class="overrun-amount">Expected overrun: SAR 8,000</span>
+                                </div>
+                            </div>
+                            <form class="assistant-question" id="assistantQuestionForm">
+                                <label class="visually-hidden" for="assistantQuestion">Ask about project costs</label>
+                                <input id="assistantQuestion" type="text" placeholder="Ask about any project cost...">
+                                <button type="submit" aria-label="Send question"><i class="fa-regular fa-paper-plane"></i></button>
+                            </form>
+                            <p class="assistant-response" id="assistantResponse" role="status" hidden></p>
+                        </aside>
+                    </div>
+                   
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="assets/js/app.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/scrollbar/simplebar.js"></script>
+    <script src="../assets/js/scrollbar/custom.js"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

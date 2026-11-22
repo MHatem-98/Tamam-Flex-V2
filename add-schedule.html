@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Tamam Flex connects skilled Saudi professionals with flexible work opportunities, enhancing employment efficiency and individual income. Join our platform to leverage experience, grow careers, and support economic development.">
+    <meta name="keywords"
+        content="Tamam Flex, flexible work Saudi Arabia, job opportunities, employment solutions, freelance jobs, workforce development, Saudi professionals, gig economy, career growth, remote work Saudi, income growth">
+    <meta name="author" content="Tamam Flex">
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <title>Dashboard | Tamam Flex</title>
+    <!-- Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <!-- Bootstrap css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- App css-->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
+    <!-- Responsive css-->
+    <!--   -->
+</head>
+
+<body class="flex-app contract-form-page schedule-form-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#" method="get">
+                    <div class="form-group w-100">
+                        <div class="Typeahead Typeahead--twitterUsers">
+                            <div class="u-posRelative"><input
+                                    class="demo-input Typeahead-input form-control-plaintext w-100" type="text"
+                                    placeholder="Search ..." name="q">
+                                <div class="spinner-border Typeahead-spinner" role="status"><span
+                                        class="visually-hidden">Loading...</span></div><i
+                                    class="fa-solid fa-xmark close-search" aria-hidden="true"></i>
+                            </div>
+                            <div class="Typeahead-menu"></div>
+                        </div>
+                    </div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="logo-light"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="logo-dark"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"
+                            aria-hidden="true"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"
+                                aria-hidden="true"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span class="text-truncate col-12">Here's what's
+                            happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input
+                                            class="w-100" type="search" placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li class="d-md-none d-block">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-show"><i
+                                            class="fa-solid fa-magnifying-glass" id="searchIcon" aria-hidden="true"></i>
+                                        <div id="searchInput"><input type="search" placeholder="Search"></div>
+                                    </span></div>
+                            </div>
+                        </li>
+                        <li class="onhover-dropdown"><i class="fa-solid fa-star" aria-hidden="true"></i></li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon" aria-hidden="true"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell" aria-hidden="true"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="middle fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                            <ul class="profile-dropdown onhover-show-div">
+                                <li><a href="index.html"><i class="fa-solid fa-user"></i><span>My Profile</span></a>
+                                </li>
+                                <li><a href="index.html"><i class="fa-solid fa-envelope"></i><span>Inbox</span></a></li>
+                                <li><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+                                </li>
+                                <li><a class="btn btn-pill btn-outline-primary btn-sm" href="index.html">Log Out</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid py-4 px-lg-4">
+                    <div class="mb-4"><a class="text-muted text-decoration-none small" href="schedules.html"><i
+                                class="fa-solid fa-arrow-left me-2"></i>Back to schedules</a>
+                        <h1 class="mb-1 mt-2" id="pageTitle">Add Work Schedule</h1>
+                        <p class="text-muted mb-0">Set working days and one or more shifts. Hours are calculated
+                            automatically.</p>
+                    </div>
+                    <form id="scheduleForm" novalidate>
+                        <div class="row g-4">
+                            <div class="col-xl-8">
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i
+                                                class="fa-regular fa-calendar text-primary me-2"></i>Schedule
+                                            information</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row g-3">
+                                            <div class="col-md-7"><label class="form-label" for="scheduleName">Schedule
+                                                    name <span class="text-danger">*</span></label><input
+                                                    class="form-control" id="scheduleName"
+                                                    placeholder="e.g. Exhibition Team Schedule" required>
+                                                <div class="invalid-feedback">Enter a schedule name.</div>
+                                            </div>
+                                            <div class="col-md-5"><label class="form-label" for="scheduleType">Schedule
+                                                    type <span class="text-danger">*</span></label><select
+                                                    class="form-select" id="scheduleType" required>
+                                                    <option>Fixed</option>
+                                                    <option>Flexible</option>
+                                                </select></div>
+                                            <div class="col-md-6"><label class="form-label" for="status">Initial
+                                                    status</label><select class="form-select" id="status">
+                                                    <option>Active</option>
+                                                    <option>Draft</option>
+                                                </select></div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div class="card-header bg-white">
+                                        <h4 class="mb-1"><i
+                                                class="fa-regular fa-calendar-check text-primary me-2"></i>Working days
+                                        </h4>
+                                        <p class="text-muted mb-0">Select every day this schedule applies.</p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="schedule-day-picker" id="dayPicker"><label><input type="checkbox"
+                                                    value="Sun"
+                                                    checked><span>Sun<small>Sunday</small></span></label><label><input
+                                                    type="checkbox" value="Mon"
+                                                    checked><span>Mon<small>Monday</small></span></label><label><input
+                                                    type="checkbox" value="Tue"
+                                                    checked><span>Tue<small>Tuesday</small></span></label><label><input
+                                                    type="checkbox" value="Wed"
+                                                    checked><span>Wed<small>Wednesday</small></span></label><label><input
+                                                    type="checkbox" value="Thu"
+                                                    checked><span>Thu<small>Thursday</small></span></label><label><input
+                                                    type="checkbox"
+                                                    value="Fri"><span>Fri<small>Friday</small></span></label><label><input
+                                                    type="checkbox"
+                                                    value="Sat"><span>Sat<small>Saturday</small></span></label></div>
+                                        <div class="text-danger small mt-2 d-none" id="dayError">Select at least one
+                                            working day.</div>
+                                    </div>
+                                </section>
+                                <section class="card mb-4">
+                                    <div
+                                        class="card-header bg-white d-flex justify-content-between align-items-center gap-3">
+                                        <div>
+                                            <h4 class="mb-1"><i class="fa-regular fa-clock text-primary me-2"></i>Sessions
+                                            </h4>
+                                            <p class="text-muted mb-0" id="sessionModeHelp">These sessions apply to every selected working day.</p>
+                                        </div><button class="btn btn-outline-primary btn-sm" id="addShift"
+                                            type="button"><i class="fa-solid fa-plus me-2"></i>Add session</button>
+                                    </div>
+                                    <div class="card-body">
+                                        <div id="fixedSessionBuilder">
+                                        <div class="alert alert-light border mb-3"><i class="fa-solid fa-link text-primary me-2"></i>Every selected working day uses the same sessions.</div>
+                                        <div class="table-responsive">
+                                            <table class="table schedule-builder-table align-middle">
+                                                <thead>
+                                                    <tr>
+                                                        <th>#</th>
+                                                        <th>Start time</th>
+                                                        <th>End time</th>
+                                                        <th>Break (min)</th>
+                                                        <th>Hours</th>
+                                                        <th></th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="shiftRows"></tbody>
+                                            </table>
+                                        </div>
+                                        </div>
+                                        <div class="flexible-schedule-builder" id="flexibleSessionBuilder" hidden></div>
+                                        <div class="alert alert-danger d-none" id="shiftError">Each shift needs a valid
+                                            end time after its start time, and every day needs at least one session.</div>
+                                        <div class="row g-3 mt-2">
+                                            <div class="col-md-6"><label class="form-label"
+                                                    for="notes">Notes</label><textarea class="form-control" id="notes"
+                                                    rows="3" placeholder="Optional schedule instructions"></textarea>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="hours-preview"><span>Average daily hours</span><strong
+                                                        id="dailyHours">0.0</strong><span>Working days</span><strong
+                                                        id="workingDays">5</strong><span>Total weekly
+                                                        hours</span><strong class="text-primary"
+                                                        id="weeklyHours">0.0</strong></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="card contract-save-card">
+                                    <div class="card-body">
+                                        <h4>Schedule summary</h4>
+                                        <p class="text-muted">The total updates whenever a day, time, or break changes.
+                                        </p>
+                                        <div class="schedule-live-summary">
+                                            <div><span>Days selected</span><strong id="summaryDays">Sun, Mon, Tue, Wed,
+                                                    Thu</strong></div>
+                                            <div><span>Number of sessions</span><strong id="summaryShifts">1</strong>
+                                            </div>
+                                            <div><span>Weekly total</span><strong id="summaryHours">0.0 hours</strong>
+                                            </div>
+                                        </div>
+                                        <hr><button class="btn btn-primary w-100 mb-2" type="submit"><i
+                                                class="fa-solid fa-check me-2"></i>Save schedule</button><a
+                                            class="btn btn-link text-muted w-100" href="schedules.html">Cancel</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast text-bg-success border-0" id="successToast">
+            <div class="d-flex">
+                <div class="toast-body"><i class="fa-solid fa-circle-check me-2"></i>Schedule saved successfully.</div>
+                <button class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/add-schedule-page.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Payroll Details | Tamam Flex</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/flex-pages.css">
+</head>
+
+<body class="flex-app contract-form-page payroll-details-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+       <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="index.html"><img class="img-fluid for-light"
+                                src="assets/images/logo/logo_dark.png" alt="Tamam Flex"><img class="img-fluid for-dark"
+                                src="assets/images/logo/logo.png" alt="Tamam Flex"></a></div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <!-- Page Sidebar Start-->
+      <div class="sidebar-wrapper" data-layout="stroke-svg">
+        <div class="logo-wrapper"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo.png"
+              alt=""></a>
+          <div class="toggle-sidebar"><i class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"
+              aria-hidden="true"></i></div>
+        </div>
+        <div class="logo-icon-wrapper"><a href="index.html"><img class="img-fluid"
+              src="assets/images/logo/logo-icon.png" alt=""></a></div>
+        <nav class="sidebar-main">
+          <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></div>
+          <div id="sidebar-menu">
+            <ul class="sidebar-links" id="simple-bar">
+                <li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                  <div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                </li>
+                <li class="sidebar-main-title"><div><h6>Workspace</h6></div></li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                    <i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i>
+                    <span>Setup</span>
+                  </a>
+                  <ul class="sidebar-submenu">
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="workers.html">Workers</a></li><li><a href="tasks.html">Tasks</a></li>
+                    <li><a href="groups.html">Work Groups</a></li>
+                    <li><a href="contracts.html">Contracts</a></li>
+                    <li><a href="schedules.html">Work Schedules</a></li>
+
+                    <li><a href="payment-terms.html">Payment Terms</a></li>
+                    <li><a href="payroll-cycles.html">Payroll Cycles</a></li>
+                    <li><a href="roles.html">Roles</a></li>
+                  </ul>
+                </li>
+                <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-details.html">Payroll Details</a></li></ul></li>
+                <li class="sidebar-list" data-costs-menu="true">
+                    <a class="sidebar-link sidebar-title" href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i>
+                        <span>Costs &amp; Profitability</span>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="costs-profitability/index.html">Cost overview</a></li>
+                                    <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
+                                    <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-list">
+                  <a class="sidebar-link sidebar-title link-nav" href="settings.html" aria-label="Settings">
+                    <i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i>
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </div>
+        </nav>
+      </div>
+      <!-- Page Sidebar Ends-->
+            <main class="page-body">
+                <div class="container-fluid py-4 px-lg-4">
+                    <div
+                        class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 mb-4">
+                        <div>
+                            <div class="payroll-details-breadcrumb">Payroll / Payroll Details</div>
+                            <h1 class="mb-1 mt-2">Payroll Details</h1>
+                            <p class="text-muted mb-0">Review employee salary details for the selected payroll period.
+                            </p>
+                        </div>
+
+                    </div>
+                    <section class="card mb-4">
+                        <div class="card-body">
+                            <div class="row g-3 align-items-end">
+                                <div class="col-lg-4"><label class="form-label" for="detailsPeriod">Payroll
+                                        period</label><select class="form-select" id="detailsPeriod">
+                                        <option>Period 1 - 10 Aug 2026 to 19 Aug 2026</option>
+                                        <option>Period 2 - 20 Aug 2026 to 29 Aug 2026</option>
+                                        <option>August settlement - 30 Aug 2026 to 31 Aug 2026</option>
+                                    </select></div>
+                                <div class="col-lg-5"><label class="form-label" for="employeeSearch">Search
+                                        employee</label>
+                                    <div class="input-group"><span class="input-group-text bg-white"><i
+                                                class="fa-solid fa-magnifying-glass text-muted"></i></span><input
+                                            class="form-control border-start-0" id="employeeSearch" type="search"
+                                            placeholder="Search by employee number or name"></div>
+                                </div>
+                                <div class="col-lg-3"><button class="btn btn-outline-success w-100" id="exportDetails"
+                                        type="button"><i class="fa-solid fa-file-excel me-2"></i>Export to
+                                        Excel</button></div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="card payroll-details-card">
+                        <div
+                            class="card-header bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <div>
+                                <h4 class="mb-1">Payroll Sheet Details</h4>
+                                <p class="text-muted mb-0" id="detailsSubtitle">Period 1 - 10 Aug 2026 to 19 Aug 2026
+                                </p>
+                            </div>
+
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle mb-0 payroll-details-table">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Employee number</th>
+                                        <th>Employee name</th>
+                                        <th>Gross salary</th>
+                                        <th>Additions</th>
+                                        <th>Deductions</th>
+                                        <th>Net salary</th>
+                                        <th>Status</th>
+                                        <th>View</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="detailsRows">
+                                    <tr>
+                                        <td>1</td>
+                                        <td><strong>EMP-001</strong></td>
+                                        <td>Ahmed Abdullah Mohammed</td>
+                                        <td>SAR 8,650.00</td>
+                                        <td>SAR 1,200.00</td>
+                                        <td>SAR 0.00</td>
+                                        <td><strong>SAR 9,850.00</strong></td>
+                                        <td><span class="payroll-detail-status is-paid">Paid</span></td>
+                                        <td><button class="payroll-view-button" type="button"
+                                                title="View employee details"><i class="fa-regular fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td><strong>EMP-002</strong></td>
+                                        <td>Salem Abdullah Al Harbi</td>
+                                        <td>SAR 7,950.00</td>
+                                        <td>SAR 950.00</td>
+                                        <td>SAR 0.00</td>
+                                        <td><strong>SAR 8,900.00</strong></td>
+                                        <td><span class="payroll-detail-status is-paid">Paid</span></td>
+                                        <td><button class="payroll-view-button" type="button"
+                                                title="View employee details"><i class="fa-regular fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td><strong>EMP-003</strong></td>
+                                        <td>Mohammed Fahad Al Otaibi</td>
+                                        <td>SAR 7,420.00</td>
+                                        <td>SAR 820.00</td>
+                                        <td>SAR 0.00</td>
+                                        <td><strong>SAR 8,240.00</strong></td>
+                                        <td><span class="payroll-detail-status is-paid">Paid</span></td>
+                                        <td><button class="payroll-view-button" type="button"
+                                                title="View employee details"><i class="fa-regular fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td><strong>EMP-004</strong></td>
+                                        <td>Fahad Saleh Al Qahtani</td>
+                                        <td>SAR 6,150.00</td>
+                                        <td>SAR 650.00</td>
+                                        <td>SAR 0.00</td>
+                                        <td><strong>SAR 6,800.00</strong></td>
+                                        <td><span class="payroll-detail-status is-paid">Paid</span></td>
+                                        <td><button class="payroll-view-button" type="button"
+                                                title="View employee details"><i class="fa-regular fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td><strong>EMP-005</strong></td>
+                                        <td>Omar Khalid Al Zahrani</td>
+                                        <td>SAR 6,300.00</td>
+                                        <td>SAR 700.00</td>
+                                        <td>SAR 0.00</td>
+                                        <td><strong>SAR 7,000.00</strong></td>
+                                        <td><span class="payroll-detail-status is-paid">Paid</span></td>
+                                        <td><button class="payroll-view-button" type="button"
+                                                title="View employee details"><i class="fa-regular fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="card-footer bg-white d-flex justify-content-between"><small class="text-muted"
+                                id="detailsFooter">Showing 5 employees</small><small class="text-muted">Updated
+                                today</small></div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast align-items-center text-bg-success border-0" id="detailsToast">
+            <div class="d-flex">
+                <div class="toast-body" id="detailsToastMessage">Payroll details exported successfully.</div><button
+                    class="btn-close btn-close-white me-2 m-auto" type="button" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const search = document.getElementById('employeeSearch');
+        const rows = [...document.querySelectorAll('#detailsRows tr')];
+        const count = document.getElementById('detailsCount');
+        const footer = document.getElementById('detailsFooter');
+        search.addEventListener('input', () => { const query = search.value.toLowerCase(); const visible = rows.filter(row => { const matches = row.textContent.toLowerCase().includes(query); row.hidden = !matches; return matches; }); if (count) count.textContent = `${visible.length} employee${visible.length === 1 ? '' : 's'}`; footer.textContent = `Showing ${visible.length} employee${visible.length === 1 ? '' : 's'}`; });
+        document.getElementById('detailsPeriod').addEventListener('change', event => { document.getElementById('detailsSubtitle').textContent = event.target.options[event.target.selectedIndex].text; });
+        document.getElementById('exportDetails').addEventListener('click', () => bootstrap.Toast.getOrCreateInstance(document.getElementById('detailsToast')).show());
+        document.querySelectorAll('.payroll-view-button').forEach(button => button.addEventListener('click', () => { const employeeNumber = button.closest('tr').children[1].textContent.trim(); location.href = `payroll-employee-details.html?employee=${encodeURIComponent(employeeNumber)}`; }));
+    </script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/scrollbar/simplebar.js"></script>
+    <script src="assets/js/scrollbar/custom.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>
