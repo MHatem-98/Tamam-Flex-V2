@@ -28,7 +28,11 @@
   <link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
   <!-- Responsive css-->
   <!--   -->
-</head>
+<style>
+.groups-page .group-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.groups-page .group-metric{min-height:98px;padding:15px;background:#fff;border:1px solid #dce5f1;border-radius:15px;box-shadow:0 2px 8px #304e710b;font-weight:600}.groups-page .group-metric i{float:right;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#e8f1ff;color:#126be7;font-size:21px}.groups-page .group-metric:nth-child(3) i{background:#ddf8e7;color:#08a745}.groups-page .group-metric:nth-child(4) i{background:#fff2da;color:#e59a00}.groups-page .group-metric:nth-child(5) i{background:#ffedf0;color:#ed4b56}.groups-page .group-metric strong{display:block;font-size:26px;color:#111b2d;margin-top:10px}.groups-page .group-filter-card{background:transparent;border:0;box-shadow:none}.groups-page .group-filter-card .card-body{padding:0}.groups-page .group-list-card,.groups-page .group-details-card{border:1px solid #dce5f1;border-radius:15px;overflow:hidden;box-shadow:0 2px 8px #304e710b}.groups-page .group-table thead{background:#eff4fb}.groups-page .group-table th{font-weight:700;color:#26364b}.groups-page .group-table tbody tr{cursor:pointer}.groups-page .group-table tbody tr.is-selected{background:#f2f7ff}.groups-page .group-details-card .card-header{border-bottom:1px solid #e5edf6}.groups-page .group-detail-tabs{border-radius:10px}.groups-page .group-summary{background:#f7faff;border:1px solid #e5edf6;border-radius:12px;padding:16px}@media(max-width:1100px){.groups-page .group-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.groups-page .group-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.groups-page .group-bottom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,1fr);gap:12px;align-items:start}.groups-page .linked-projects{border:1px solid #dce5f1;border-radius:15px;background:#fff;padding:18px;min-height:240px}.groups-page .linked-projects h4{margin:0 0 16px}.groups-page .linked-projects .empty-projects{padding:22px 8px;text-align:center;color:#69768a;background:#f7faff;border-radius:10px}.groups-page .group-table td,.groups-page .group-table th{padding:12px 14px}.groups-page .group-detail-tabs{display:flex;flex-wrap:wrap}.groups-page .group-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(max-width:1200px){.groups-page .group-bottom{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="assets/css/groups-reference.css"></head>
 
 <body class="flex-app">
   <div class="page-wrapper compact-wrapper" id="pageWrapper">
@@ -442,196 +446,14 @@
         </nav>
       </div>
       <!-- Page Sidebar Ends-->
-      <main class="page-body groups-page">
-        <div class="container-fluid py-4">
-          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 mb-4">
-            <div>
-              <h1 class="mb-1">Work Groups</h1>
-              <p class="text-muted mb-0">Manage teams, assignments, members, and default work settings.</p>
-            </div><a class="btn btn-primary px-4" href="add-group.html"><i class="fa-solid fa-plus me-2"></i>Add
-              Group</a>
-          </div>
-          <section class="card mb-4">
-            <div class="card-body">
-              <div class="row g-3 align-items-end">
-                <div class="col-lg-5"><label class="form-label" for="groupSearch">Search</label>
-                  <div class="input-group"><span class="input-group-text bg-white"><i
-                        class="fa-solid fa-magnifying-glass text-muted"></i></span><input
-                      class="form-control border-start-0" id="groupSearch" type="search"
-                      placeholder="Search by group, supervisor, or location"></div>
-                </div>
-                <div class="col-md"><label class="form-label" for="groupStatusFilter">Status</label><select
-                    class="form-select" id="groupStatusFilter">
-                    <option value="">All statuses</option>
-                    <option>Active</option>
-                    <option>Starting soon</option>
-                    <option>Draft</option>
-                  </select></div>
-                <div class="col-md"><label class="form-label" for="locationFilter">Location</label><select
-                    class="form-select" id="locationFilter">
-                    <option value="">All locations</option>
-                    <option>Riyadh</option>
-                    <option>Jeddah</option>
-                    <option>Dammam</option>
-                  </select></div>
-              </div>
-            </div>
-          </section>
-          <section class="card mb-4 group-list-card">
-            <div class="table-responsive">
-              <table class="table align-middle mb-0 group-table">
-                <thead>
-                  <tr>
-                    <th>Group</th>
-                    <th>Supervisor</th>
-                    <th>Location</th>
-                    <th>Start date</th>
-                    <th>End date</th>
-                    <th>Workers</th>
-                    <th>Status</th>
-                    <th></th>
-                  </tr>
-                </thead>
-                <tbody id="groupsTableBody"></tbody>
-              </table>
-            </div>
-            <div class="card-footer bg-white d-flex justify-content-between align-items-center"><small
-                class="text-muted" id="groupCount"></small><small class="text-muted"><i
-                  class="fa-regular fa-hand-pointer me-1"></i>Select a row to view details</small></div>
-          </section>
-          <section class="card group-details-card">
-            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-3">
-              <div><span class="text-uppercase text-muted detail-eyebrow">Group details</span>
-                <h4 class="mb-0 mt-1" id="detailGroupName"></h4>
-              </div>
-              <div class="d-flex gap-2"><button class="btn btn-outline-secondary btn-sm" id="addGroupWorker"
-                  type="button"><i class="fa-solid fa-user-plus me-2"></i>Add worker</button><a
-                  class="btn btn-outline-primary btn-sm" href="add-group.html"><i
-                    class="fa-regular fa-pen-to-square me-2"></i>Edit</a></div>
-            </div>
-            <div class="card-body">
-              <div class="group-summary mb-4">
-                <div><span>Group ID</span><strong id="detailGroupId"></strong></div>
-                <div><span>Status</span><strong id="detailGroupStatus"></strong></div>
-                <div><span>Group period</span><strong id="detailGroupPeriod"></strong></div>
-                <div><span>Assigned workers</span><strong id="detailWorkers"></strong></div>
-              </div>
-              <nav class="group-detail-tabs" aria-label="Group detail sections"><button class="is-active" type="button"
-                  data-group-tab="overview"><i
-                    class="fa-regular fa-rectangle-list"></i><span>Overview</span></button><button type="button"
-                  data-group-tab="workers"><i class="fa-solid fa-users"></i><span>Workers</span><b
-                    id="workersTabCount">0</b></button><button type="button" data-group-tab="periods"><i
-                    class="fa-regular fa-calendar-days"></i><span>Attendance periods</span><b
-                    id="periodsTabCount">0</b></button><button type="button" data-group-tab="payroll"><i
-                    class="fa-solid fa-money-check-dollar"></i><span>Payroll rules</span></button></nav>
-              <div class="group-tab-content">
-                <div class="group-tab-pane is-active" data-group-pane="overview">
-                  <div class="row g-4">
-                    <div class="col-xl-6">
-                      <div class="detail-section h-100">
-                        <h5><i class="fa-solid fa-people-group"></i>Group information</h5>
-                        <dl class="detail-list">
-                          <div>
-                            <dt>Description</dt>
-                            <dd id="detailDescription"></dd>
-                          </div>
-                          <div>
-                            <dt>Supervisor</dt>
-                            <dd id="detailSupervisor"></dd>
-                          </div>
-                          <div>
-                            <dt>Location</dt>
-                            <dd id="detailLocation"></dd>
-                          </div>
-                          <div>
-                            <dt>Work site</dt>
-                            <dd id="detailSite"></dd>
-                          </div>
-                        </dl>
-                      </div>
-                    </div>
-                    <div class="col-xl-6">
-                      <div class="detail-section h-100">
-                        <h5><i class="fa-regular fa-calendar"></i>Schedule & policies</h5>
-                        <dl class="detail-list">
-                          <div>
-                            <dt>Work schedule</dt>
-                            <dd id="detailSchedule"></dd>
-                          </div>
-                          <div>
-                            <dt>Attendance policy</dt>
-                            <dd id="detailAttendance"></dd>
-                          </div>
-                          <div>
-                            <dt>Payroll policy</dt>
-                            <dd id="detailPayroll"></dd>
-                          </div>
-                          <div>
-                            <dt>Default contract</dt>
-                            <dd id="detailContract"></dd>
-                          </div>
-                        </dl>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="group-tab-pane" data-group-pane="workers" hidden>
-                  <div class="detail-section group-workers-section">
-                    <h5><i class="fa-solid fa-users"></i>Group workers <span class="badge badge-light-primary ms-auto"
-                        id="detailWorkerCount"></span></h5>
-                    <div class="table-responsive">
-                      <table class="table group-detail-table group-workers-table align-middle mb-0">
-                        <thead>
-                          <tr>
-                            <th>#</th>
-                            <th>Worker</th>
-                            <th>From</th>
-                            <th>To</th>
-                            <th>Payment method</th>
-                            <th>Last rate</th>
-                            <th>Payroll cycle</th>
-                            <th>Cycle source</th>
-                            <th>Status</th>
-                            <th>Actions</th>
-                          </tr>
-                        </thead>
-                        <tbody id="detailGroupWorkersBody"></tbody>
-                      </table>
-                    </div><button class="btn btn-light-primary w-100 mt-3" id="exportGroupWorkers" type="button"><i
-                        class="fa-solid fa-download me-2"></i>Export workers list</button>
-                  </div>
-                </div>
-                <div class="group-tab-pane" data-group-pane="periods" hidden>
-                  <div class="detail-section group-periods-section">
-                    <h5><i class="fa-regular fa-calendar-days"></i>Attendance periods <span
-                        class="badge badge-light-primary ms-auto" id="detailPeriodCount"></span></h5>
-                    <div class="table-responsive">
-                      <table class="table group-detail-table align-middle mb-0">
-                        <thead>
-                          <tr>
-                            <th>#</th>
-                            <th>From</th>
-                            <th>To</th>
-                            <th>Days</th>
-                            <th>Attendance closing</th>
-                            <th>Payroll closure</th>
-                            <th>Status</th>
-                            <th>Actions</th>
-                          </tr>
-                        </thead>
-                        <tbody id="detailAttendancePeriodsBody"></tbody>
-                      </table>
-                    </div>
-                    <div class="group-table-note"><i class="fa-solid fa-circle-info"></i><span>Attendance periods and
-                        their closing dates are generated automatically from the group's attendance cycle.</span></div>
-                  </div>
-                </div>
-                <div class="group-tab-pane" id="groupPayrollRulesPane" data-group-pane="payroll" hidden></div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </main>
+      <main class="page-body groups-reference" dir="ltr">
+  <header class="gr-header"><div><h1><i class="fa-solid fa-users gr-heading-icon"></i>Group Management</h1><p>Add and manage worker groups, link projects, and define work periods and schedules.</p></div><div class="gr-actions"><button class="gr-btn" id="referenceExport" type="button"><i class="fa-solid fa-download me-1"></i> Export</button><a class="gr-btn primary" href="add-group.html"><i class="fa-solid fa-plus me-1"></i> Add group</a></div></header>
+  <section class="gr-metrics" aria-label="Group statistics"><div class="gr-metric"><i class="fa-solid fa-layer-group"></i>Total groups<strong>6</strong></div><div class="gr-metric"><i class="fa-solid fa-users"></i>Total workers<strong>87</strong></div><div class="gr-metric"><i class="fa-regular fa-circle-play"></i>Active groups<strong>4</strong></div><div class="gr-metric"><i class="fa-regular fa-circle-pause"></i>Paused groups<strong>1</strong></div><div class="gr-metric"><i class="fa-regular fa-calendar"></i>Completed groups<strong>2</strong></div></section>
+  <section class="gr-filters" aria-label="Filter groups"><input id="referenceSearch" type="search" placeholder="Search by group name" aria-label="Search by group name"><select id="referencePeriod" aria-label="Work period"><option value="">Period: All</option><option value="Aug">August</option><option value="Sep">September</option><option value="Oct">October</option></select><select id="referenceProject" aria-label="Project"><option value="">Project: All</option><option>Commercial Complex Development</option><option>Concrete Works</option><option>Steel Installation</option><option>Routine Maintenance</option><option>Exhibition Hall Setup</option></select><select id="referenceStatus" aria-label="Status"><option value="">Status: All</option><option>Active</option><option>Paused</option><option>Completed</option></select><button class="gr-btn" type="reset" onclick="document.querySelectorAll('.gr-filters input, .gr-filters select').forEach(e => { e.value = ''; e.dispatchEvent(new Event(e.tagName === 'INPUT' ? 'input' : 'change')); })"><i class="fa-solid fa-filter me-1"></i> Clear filters</button></section>
+  <section class="gr-panel gr-table-wrap p-0" aria-label="Groups list"><table class="gr-table"><thead><tr><th>#</th><th>Group name</th><th>Workers</th><th>Linked projects</th><th>Work period</th><th>Schedule</th><th>Status</th><th>Actions</th></tr></thead><tbody id="referenceGroups"></tbody></table></section>
+  <section class="gr-bottom"><article class="gr-panel"><h2><i class="fa-solid fa-circle-info"></i>Group details</h2><div class="gr-details"><div class="gr-summary"><h3 id="referenceName"></h3><span id="referenceStatusBadge" class="gr-chip"></span><p><i class="fa-solid fa-users text-primary me-2"></i><span id="referenceWorkers"></span></p><p><i class="fa-regular fa-calendar text-primary me-2"></i><span id="referenceDates"></span></p><p><i class="fa-regular fa-clock text-primary me-2"></i><span id="referenceSchedule"></span></p></div><div><nav class="gr-tabs" aria-label="Group details"><button class="active" type="button" data-tab="workers">Workers</button><button type="button" data-tab="schedule">Schedule</button><button type="button" data-tab="notes">Notes</button></nav><div id="referenceTabContent"></div></div></div></article><article class="gr-panel gr-projects"><div class="gr-panel-head"><h2><i class="fa-solid fa-link"></i>Linked projects</h2><button class="gr-btn primary" type="button" id="linkProjectToggle" aria-expanded="false"><i class="fa-solid fa-plus me-1"></i> Link project</button></div><form id="linkProjectForm" class="gr-link-form" hidden><label>Project <select id="linkProjectSelect" required><option value="">Choose a project</option><option>Commercial Complex Development</option><option>Concrete Works</option><option>Steel Installation</option><option>Routine Maintenance</option><option>Exhibition Hall Setup</option></select></label><label>Start date <input id="linkProjectStart" type="date" required></label><label>End date <input id="linkProjectEnd" type="date" required></label><button class="gr-btn primary" type="submit">Add</button></form><p class="gr-feedback" id="linkProjectFeedback" role="status"></p><div class="gr-project-table"><table class="gr-small-table"><thead><tr><th>Project</th><th>Start date</th><th>End date</th><th><span class="visually-hidden">Actions</span></th></tr></thead><tbody id="referenceLinks"></tbody></table></div></article></section>
+</main>
+
     </div>
   </div>
   <script src="assets/js/payroll-policy-store.js"></script>
@@ -657,12 +479,12 @@
   <script src="assets/js/chart/echart/esl.js"></script>
   <script src="assets/js/chart/echart/config.js"></script>
   <!-- calendar js-->
-  <script src="assets/js/dashboard/dashboard_3.js"></script>
+  
   <!-- Plugins JS Ends-->
   <!-- Theme js-->
   <script src="assets/js/script.js"></script>
-  <script src="assets/js/groups-page.js"></script>
-  <script src="assets/js/groups-payroll-page.js"></script>
+  <script src="assets/js/groups-reference.js"></script>
+  
 
 </body>
 

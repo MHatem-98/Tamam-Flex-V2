@@ -24,21 +24,19 @@
     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <!-- App css-->
   <link rel="stylesheet" type="text/css" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css"><link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/flex-pages.css">
   <!-- Responsive css-->
-</head>
+  <!--   -->
+<style>
+.dashboard{color:#111b2d;font:600 14px system-ui,sans-serif}.dashboard{max-width:1400px;margin:auto;padding:16px}.dashboard .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.heading{display:flex;align-items:center;gap:12px}.heading i{font-size:34px;color:#146be9}.dashboard h1{font-size:30px;margin:0}.dashboard p{color:#5d6b80;margin:4px 0}.date{background:white;border:1px solid #d5dfed;border-radius:12px;padding:13px 18px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.metric,.panel{border:1px solid #dce5f1;border-radius:15px;background:#fff;padding:15px;box-shadow:0 2px 8px #304e710b}.metric{min-height:105px}.metric i{float:right;font-size:25px;color:#1470e9}.metric strong{display:block;font-size:25px;margin-top:12px}.green{background:#effcf3}.yellow{background:#fff9eb}.blue{background:#eff7ff}.purple{background:#f7f1ff}.green i{color:#08a745}.yellow i{color:#eca900}.purple i{color:#9850dc}.grid{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:12px}.thirds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}.panel h2{font-size:19px;margin:0 0 14px}.panel h2 i{color:#146be9;margin-right:8px}.dashboard .row{display:grid;grid-template-columns:28px 1.5fr 1fr 1.2fr;gap:10px;align-items:center;border-top:1px solid #e7edf5;padding:10px 0}.dashboard .row.head{font-size:12px;color:#59677a;border:0}.progress{display:inline-block;width:70px;height:9px;background:#dce5ed;border-radius:10px;overflow:hidden;vertical-align:middle;margin-left:6px}.progress span{display:block;height:100%;background:#126be7;border-radius:10px}.progress .success{background:#05a945}.donut-wrap{display:flex;align-items:center;gap:20px}.donut{width:165px;height:165px;flex:none;border-radius:50%;background:conic-gradient(#1478eb 0 42%,#0aad4e 42% 70%,#ffad00 70% 88%,#a351e8 88%);display:grid;place-items:center}.donut div{width:108px;height:108px;border-radius:50%;background:white;display:grid;place-content:center;text-align:center;font-size:21px}.donut small{font-size:12px}.legend{flex:1}.legend div,.worker{display:flex;justify-content:space-between;padding:7px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}.status-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.status{text-align:center;padding:14px 5px;border-radius:10px}.status b{display:block;font-size:24px;margin-top:5px}.activity{border-top:1px solid #e7edf5;padding:12px 0;display:flex;justify-content:space-between;gap:10px}.activity small{color:#69768a;white-space:nowrap}.chart{height:175px;position:relative;padding:12px 0 25px 34px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 32px,#e9eef6 33px)}.chart svg{width:100%;height:100%;overflow:visible}.labels{display:flex;justify-content:space-between;font-size:12px}.axis{position:absolute;left:0;top:0;bottom:25px;display:flex;flex-direction:column;justify-content:space-between;font-size:10px}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.thirds{grid-template-columns:1fr 1fr}}@media(max-width:600px){.dashboard .header{align-items:flex-start;gap:12px;flex-direction:column}.metrics,.thirds{grid-template-columns:1fr 1fr}.dashboard .row{grid-template-columns:20px 1fr 1fr;font-size:12px}.dashboard .row>:last-child{display:none}.donut{width:130px;height:130px}.donut div{width:85px;height:85px;font-size:17px}}
+.dashboard .donut-wrap{display:block;min-height:210px}.dashboard .chart{height:auto;min-height:200px;padding:0;background:none}.dashboard .chart svg{width:auto;height:auto;overflow:hidden}
+.dashboard .metric{background:#fff}.dashboard .metric i{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-size:22px}.dashboard .metric.green i{background:#d9f5e2;color:#08a745}.dashboard .metric.yellow i{background:#fff1cd;color:#eca900}.dashboard .metric.blue i{background:#dceeff;color:#1470e9}.dashboard .metric.purple i{background:#edddfc;color:#9850dc}
+.dashboard{max-width:none;width:100%}.dashboard .status{background:transparent!important;border:1px solid #e4ebf3}.dashboard .status i{display:flex;width:36px;height:36px;margin:0 auto 6px;align-items:center;justify-content:center;border-radius:9px}.dashboard .status.status-green i{background:#d9f5e2;color:#08a745}.dashboard .status.status-red i{background:#ffeaed;color:#de4454}.dashboard .status.status-blue i{background:#dceeff;color:#1470e9}.dashboard .status.status-yellow i{background:#fff1cd;color:#eca900}
+.dashboard .activity-content{display:flex;align-items:center;gap:10px;min-width:0}.dashboard .activity-icon{color:#126be7;font-size:18px;flex:none}.dashboard .alert-indicator{width:10px;height:10px;border-radius:50%;flex:none}.dashboard .alert-indicator.critical{background:#ef4545}.dashboard .alert-indicator.warning{background:#f4a600}.dashboard .thirds:nth-of-type(4) .panel:nth-child(2) h2 i{color:#ef4545}
+</style></head>
 
 <body class="flex-app">
-  <div class="loader-wrapper">
-    <div class="loader">
-      <div class="loader4"></div>
-    </div>
-  </div>
-  <!-- loader ends-->
-  <!-- tap on top starts-->
-  <div class="tap-top"><i class="fa-solid fa-angles-up" aria-hidden="true"></i></div>
-  <!-- tap on tap ends-->
-  <!-- page-wrapper Start-->
   <div class="page-wrapper compact-wrapper" id="pageWrapper">
     <!-- Page Header Start-->
     <div class="page-header">
@@ -450,102 +448,23 @@
         </nav>
       </div>
       <!-- Page Sidebar Ends-->
-      <div class="page-body setup-dashboard operations-dashboard">
-        <div class="container-fluid py-4">
-          <div class="d-flex flex-column flex-xl-row align-items-xl-center justify-content-between gap-3 mb-4">
-            <div>
-              <h2 class="mb-1">Hello, Ahmed <i class="fa-solid fa-hand text-warning ms-1" aria-hidden="true"></i></h2>
-              <p class="text-muted mb-0">Here is a complete overview of today's workforce indicators.</p>
-            </div>
-            <div class="dashboard-date-controls d-flex flex-wrap align-items-center gap-2">
-              <label class="day-select input-group mb-0" for="dashboardDaySelect">
-                <span class="input-group-text bg-light"><i class="fa-regular fa-calendar text-info" aria-hidden="true"></i></span>
-                <select class="form-select" id="dashboardDaySelect" aria-label="Choose dashboard day">
-                  <option value="today">Today</option>
-                  <option value="yesterday">Yesterday</option>
-                  <option value="tomorrow">Tomorrow</option>
-                  <option value="custom">Custom date</option>
-                </select>
-              </label>
-              <div class="date-stepper input-group" role="group" aria-label="Dashboard date navigation">
-                <button class="btn btn-light border" id="dashboardPreviousDay" type="button" aria-label="Previous day"><i class="fa-solid fa-angle-left" aria-hidden="true"></i></button>
-                <input class="form-control text-center" id="dashboardDate" type="date" aria-label="Dashboard date">
-                <button class="btn btn-light border" id="dashboardNextDay" type="button" aria-label="Next day"><i class="fa-solid fa-angle-right" aria-hidden="true"></i></button>
-              </div>
-              <button class="btn btn-light border" id="dashboardRefresh" type="button" aria-label="Reset dashboard to today" title="Reset to today"><i class="fa-solid fa-rotate text-secondary" aria-hidden="true"></i></button>
-            </div>
-          </div>
-
-          <div class="row g-3 mb-3">
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-success text-success"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Active Groups</p><h3 class="mb-0">6</h3></div></div><small class="text-success d-block mt-3">2 groups starting soon</small></div></div></div>
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-info text-info"><i class="fa-solid fa-user" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Active Workers</p><h3 class="mb-0">86</h3></div></div><small class="text-muted d-block mt-3">Across 6 groups</small></div></div></div>
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-success text-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Present Today</p><h3 class="mb-0">79</h3></div></div><small class="text-success d-block mt-3">91.9% of scheduled</small></div></div></div>
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-danger text-danger"><i class="fa-solid fa-user-xmark" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Absent Today</p><h3 class="mb-0">4</h3></div></div><small class="text-muted d-block mt-3">4 absence records</small></div></div></div>
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-warning text-warning"><i class="fa-solid fa-clock" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Late Today</p><h3 class="mb-0">3</h3></div></div><small class="text-success d-block mt-3">3.5% of scheduled</small></div></div></div>
-            <div class="col-xxl-2 col-xl-4 col-md-6"><div class="card metric-card h-100 mb-0"><div class="card-body"><div class="d-flex align-items-center gap-3"><div class="setup-icon bg-light-danger text-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i></div><div><p class="text-muted mb-1">Needs Attention</p><h3 class="mb-0">7</h3></div></div><small class="text-danger d-block mt-3">7 items require review</small></div></div></div>
-          </div>
-
-          <div class="row g-3 mb-3 operations-main-grid">
-            <div class="col-xl-5">
-              <div class="card h-100 mb-0"><div class="card-header card-no-border d-flex align-items-center justify-content-between"><h4 class="mb-0">Current Groups</h4><a class="text-primary" href="groups.html">View all <i class="fa-solid fa-arrow-right ms-1 text-info" aria-hidden="true"></i></a></div><div class="card-body pt-0"><div class="table-responsive"><table class="table table-hover align-middle mb-0 operations-table"><thead><tr><th>Group</th><th>Period</th><th>Workers</th><th>Present</th><th>Status</th><th></th></tr></thead><tbody>
-                <tr><td><div class="d-flex align-items-center gap-2"><span class="setup-icon setup-icon-xs bg-light-success text-success"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span><strong>Riyadh Exhibition</strong></div></td><td>10-25 Aug</td><td>20</td><td>18 / 20</td><td><span class="badge badge-light-success">Active</span></td><td><a class="btn btn-sm btn-outline-primary" href="groups.html">View</a></td></tr>
-                <tr><td><div class="d-flex align-items-center gap-2"><span class="setup-icon setup-icon-xs bg-light-info text-info"><i class="fa-solid fa-warehouse" aria-hidden="true"></i></span><strong>Warehouse Team</strong></div></td><td>19-30 Aug</td><td>30</td><td>27 / 30</td><td><span class="badge badge-light-success">Active</span></td><td><a class="btn btn-sm btn-outline-primary" href="groups.html">View</a></td></tr>
-                <tr><td><div class="d-flex align-items-center gap-2"><span class="setup-icon setup-icon-xs bg-light-secondary text-secondary"><i class="fa-solid fa-users" aria-hidden="true"></i></span><strong>Events Team</strong></div></td><td>22-27 Aug</td><td>15</td><td>14 / 15</td><td><span class="badge badge-light-warning">Starts soon</span></td><td><a class="btn btn-sm btn-outline-primary" href="groups.html">View</a></td></tr>
-              </tbody></table></div></div></div>
-            </div>
-
-            <div class="col-xl-3">
-              <div class="card h-100 mb-0"><div class="card-header card-no-border"><h4 class="mb-0">Needs Attention</h4></div><div class="card-body pt-0"><div class="list-group list-group-flush compact-list">
-                <a class="list-group-item list-group-item-action d-flex align-items-center gap-3 px-0" href="attendance-policies.html"><span class="setup-icon setup-icon-xs bg-light-danger text-danger"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i></span><span class="flex-grow-1"><strong>3</strong><small class="d-block text-muted">Missing check-outs</small></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-                <a class="list-group-item list-group-item-action d-flex align-items-center gap-3 px-0" href="contracts.html"><span class="setup-icon setup-icon-xs bg-light-warning text-warning"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span><span class="flex-grow-1"><strong>2</strong><small class="d-block text-muted">Contracts expire in 3 days</small></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-                <a class="list-group-item list-group-item-action d-flex align-items-center gap-3 px-0" href="workers.html"><span class="setup-icon setup-icon-xs bg-light-info text-info"><i class="fa-solid fa-user-clock" aria-hidden="true"></i></span><span class="flex-grow-1"><strong>2</strong><small class="d-block text-muted">Overtime approvals</small></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-                <a class="list-group-item list-group-item-action d-flex align-items-center gap-3 px-0" href="attendance-policies.html"><span class="setup-icon setup-icon-xs bg-light-secondary text-secondary"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span><span class="flex-grow-1"><strong>0</strong><small class="d-block text-muted">Pending leave requests</small></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-              </div></div></div>
-            </div>
-
-            <div class="col-xl-4">
-              <div class="card h-100 mb-0"><div class="card-header card-no-border payroll-card-header d-flex align-items-center flex-nowrap gap-2"><span class="setup-icon setup-icon-xs bg-light-success text-success"><i class="fa-solid fa-money-bill-wave lh-1" aria-hidden="true"></i></span><h4 class="mb-0 d-flex align-items-center">Payroll-Ready Periods</h4></div><div class="card-body pt-0"><div class="list-group compact-list">
-                <a class="list-group-item list-group-item-action d-flex align-items-center justify-content-between" href="payroll-policies.html"><span><strong>Riyadh Exhibition</strong><small class="d-block text-muted">10-19 August &middot; 10 days</small><span class="badge badge-light-success mt-1">Ready for review</span></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-                <a class="list-group-item list-group-item-action d-flex align-items-center justify-content-between" href="payroll-policies.html"><span><strong>Warehouse Team</strong><small class="d-block text-muted">19-28 August &middot; 10 days</small><span class="badge badge-light-success mt-1">Ready for review</span></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-                <a class="list-group-item list-group-item-action d-flex align-items-center justify-content-between" href="payroll-policies.html"><span><strong>Exhibition Supervisor</strong><small class="d-block text-muted">01-10 August &middot; 10 days</small><span class="badge badge-light-success mt-1">Ready for review</span></span><i class="fa-solid fa-angle-right text-muted" aria-hidden="true"></i></a>
-              </div><a class="d-inline-block mt-3 text-primary" href="payroll-policies.html">View all periods <i class="fa-solid fa-arrow-right ms-1 text-success" aria-hidden="true"></i></a></div></div>
-            </div>
-          </div>
-
-          <div class="row g-3">
-            <div class="col-xl-3 col-md-6"><div class="card h-100 mb-0"><div class="card-header card-no-border"><h4 class="mb-0">Today's Attendance</h4></div><div class="card-body pt-0 text-center"><div class="attendance-donut mx-auto mb-3"><div><strong>79</strong><small>Present</small></div></div><div class="d-flex justify-content-center gap-3 small mb-3"><span><i class="fa-solid fa-circle text-success me-1" aria-hidden="true"></i>79 Present</span><span><i class="fa-solid fa-circle text-danger me-1" aria-hidden="true"></i>4 Absent</span><span><i class="fa-solid fa-circle text-warning me-1" aria-hidden="true"></i>3 Late</span></div><div class="bg-light-success text-success rounded-3 p-2"><small>Attendance Rate</small><strong class="d-block fs-5">91.9%</strong></div></div></div></div>
-
-            <div class="col-xl-3 col-md-6"><div class="card h-100 mb-0"><div class="card-header card-no-border d-flex align-items-center gap-2"><h4 class="mb-0">Upcoming Shifts</h4><i class="fa-regular fa-calendar text-success" aria-hidden="true"></i></div><div class="card-body pt-0"><div class="list-group list-group-flush compact-list"><div class="list-group-item px-0"><strong>Riyadh Exhibition</strong><small class="d-block text-muted">20-29 August &middot; 10 days</small></div><div class="list-group-item px-0"><strong>Warehouse Team</strong><small class="d-block text-muted">19-28 August &middot; 10 days</small></div><div class="list-group-item px-0"><strong>Exhibition Supervisor</strong><small class="d-block text-muted">31 August &middot; 1 day</small></div></div><a class="d-inline-block mt-3 text-primary" href="schedules.html">View all shifts <i class="fa-solid fa-arrow-right ms-1 text-success" aria-hidden="true"></i></a></div></div></div>
-
-            <div class="col-xl-3 col-md-6"><div class="card h-100 mb-0"><div class="card-header card-no-border d-flex align-items-center gap-2"><h4 class="mb-0">Setup Status</h4><i class="fa-solid fa-gear text-info" aria-hidden="true"></i></div><div class="card-body pt-0"><ul class="list-group list-group-flush compact-list"><li class="list-group-item d-flex justify-content-between px-0"><span>Work schedules</span><span class="text-success">Complete <i class="fa-solid fa-check" aria-hidden="true"></i></span></li><li class="list-group-item d-flex justify-content-between px-0"><span>Roles and permissions</span><span class="text-success">Complete <i class="fa-solid fa-check" aria-hidden="true"></i></span></li><li class="list-group-item d-flex justify-content-between px-0"><span>Payment methods</span><span class="text-success">Complete <i class="fa-solid fa-check" aria-hidden="true"></i></span></li><li class="list-group-item d-flex justify-content-between px-0"><span>Attendance policies</span><span class="text-success">Complete <i class="fa-solid fa-check" aria-hidden="true"></i></span></li><li class="list-group-item d-flex justify-content-between px-0"><span>Incomplete contracts</span><span class="text-warning">2 need completion <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i></span></li></ul></div></div></div>
-
-            <div class="col-xl-3 col-md-6"><div class="card h-100 mb-0"><div class="card-header card-no-border d-flex align-items-center gap-2"><h4 class="mb-0">Quick Actions</h4><i class="fa-solid fa-bolt text-warning" aria-hidden="true"></i></div><div class="card-body pt-0"><div class="row g-2 quick-action-grid"><div class="col-6"><a class="btn btn-light border w-100 h-100" href="workers.html"><i class="fa-solid fa-fingerprint text-success d-block mb-2" aria-hidden="true"></i>Manual check-in</a></div><div class="col-6"><a class="btn btn-light border w-100 h-100" href="workers.html"><i class="fa-solid fa-plane-departure text-info d-block mb-2" aria-hidden="true"></i>Leave request</a></div><div class="col-6"><a class="btn btn-light border w-100 h-100" href="attendance-policies.html"><i class="fa-regular fa-clock text-secondary d-block mb-2" aria-hidden="true"></i>Add overtime</a></div><div class="col-6"><a class="btn btn-light border w-100 h-100" href="index.html"><i class="fa-solid fa-chart-column text-success d-block mb-2" aria-hidden="true"></i>Daily report</a></div><div class="col-6"><a class="btn btn-light border w-100 h-100" href="groups.html"><i class="fa-solid fa-user-group text-info d-block mb-2" aria-hidden="true"></i>Create group</a></div><div class="col-6"><a class="btn btn-light border w-100 h-100" href="workers.html"><i class="fa-solid fa-user-plus text-success d-block mb-2" aria-hidden="true"></i>Add worker</a></div></div><a class="d-inline-block mt-3 text-primary" href="workers.html">View all actions <i class="fa-solid fa-arrow-right ms-1 text-info" aria-hidden="true"></i></a></div></div></div>
-          </div>
-        </div>
-      </div>      <!-- footer start-->
-      <footer class="footer">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col-md-12 footer-copyright text-center">
-              <p class="mb-0">Copyright 2026 © Tamam Flex</p>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <main class="page-body dashboard-page"><div class="dashboard">
+<header class="header"><div class="heading"><i class="fa-solid fa-table-cells-large"></i><div><h1>Dashboard</h1><p>A quick overview of your projects, tasks and temporary workforce</p></div></div><div class="date"><i class="fa-regular fa-calendar"></i> &nbsp; October 1 – December 31, 2026</div></header>
+<section class="metrics"><article class="metric green"><i class="fa-regular fa-folder"></i>Total projects<strong>4</strong></article><article class="metric yellow"><i class="fa-solid fa-users"></i>Total groups<strong>6</strong></article><article class="metric blue"><i class="fa-solid fa-users"></i>Total workers<strong>87</strong></article><article class="metric green"><i class="fa-solid fa-bullseye"></i>Overall completion<strong>68%</strong><span class="progress"><span class="success" style="width:68%"></span></span></article><article class="metric blue"><i class="fa-solid fa-layer-group"></i>Approved budget<strong>480,000 <small>SAR</small></strong></article><article class="metric purple"><i class="fa-solid fa-coins"></i>Actual cost<strong>312,800 <small>SAR</small></strong></article></section>
+<section class="grid"><article class="panel"><h2><i class="fa-regular fa-folder"></i>Current projects (4)</h2><div class="row head"><span>#</span><span>Project</span><span>Completion</span><span>Cost / Budget</span></div><div class="row"><span>1</span><span>Commercial complex development</span><span>78% <span class="progress"><span class="success" style="width:78%"></span></span></span><span>312,800 / 480,000 SAR</span></div><div class="row"><span>2</span><span>Concrete works</span><span>56% <span class="progress"><span style="width:56%"></span></span></span><span>186,400 / 240,000 SAR</span></div><div class="row"><span>3</span><span>Routine maintenance</span><span>42% <span class="progress"><span style="width:42%"></span></span></span><span>156,000 / 180,000 SAR</span></div><div class="row"><span>4</span><span>Exhibition hall setup</span><span>100% <span class="progress"><span class="success" style="width:100%"></span></span></span><span>84,000 / 84,000 SAR</span></div></article><article class="panel"><h2><i class="fa-solid fa-chart-pie"></i>Cost by project</h2><div class="donut-wrap"><div class="donut" role="img" aria-label="Cost distribution: 42, 28, 18 and 12 percent"><div>312,800<small>SAR</small></div></div><div class="legend"><div><span><i class="dot" style="background:#1478eb"></i>Commercial complex</span><b>42%</b></div><div><span><i class="dot" style="background:#0aad4e"></i>Concrete works</span><b>28%</b></div><div><span><i class="dot" style="background:#ffad00"></i>Maintenance</span><b>18%</b></div><div><span><i class="dot" style="background:#a351e8"></i>Other works</span><b>12%</b></div></div></div></article></section>
+<section class="thirds"><article class="panel"><h2><i class="fa-solid fa-users"></i>Groups (6)</h2><div class="status-grid"><div class="status green">Active<b>4</b></div><div class="status" style="background:#fff0f2">Paused<b>1</b></div><div class="status blue">Completed<b>1</b></div></div></article><article class="panel"><h2><i class="fa-regular fa-calendar"></i>Tasks (12)</h2><div class="status-grid"><div class="status green">Completed<b>5</b></div><div class="status blue">In progress<b>4</b></div><div class="status yellow">Overdue<b>3</b></div></div></article><article class="panel"><h2><i class="fa-solid fa-users"></i>Workforce indicators</h2><div class="worker"><span>Present now</span><b style="color:#09a743">72</b></div><div class="worker"><span>Absent</span><b style="color:#ec4545">5</b></div><div class="worker"><span>On leave</span><b style="color:#ee9b00">3</b></div><div class="worker"><span>Total hours today</span><b>568 hours</b></div></article></section>
+<section class="thirds"><article class="panel"><h2><i class="fa-regular fa-clock"></i>Recent activity</h2><div class="activity"><span>Commercial complex progress updated to 78%</span><small>30 minutes ago</small></div><div class="activity"><span>Task added: Interior painting</span><small>1 hour ago</small></div><div class="activity"><span>Concrete group linked to project</span><small>2 hours ago</small></div></article><article class="panel"><h2><i class="fa-regular fa-bell"></i>Alerts (3)</h2><div class="activity"><span>Overdue task: Steel installation</span><small>5 hours ago</small></div><div class="activity"><span>Worker shortage: Plumbing group (2 workers)</span><small>8 hours ago</small></div><div class="activity"><span>Cost approval required: Foundation pouring</span><small>1 day ago</small></div></article><article class="panel"><h2><i class="fa-solid fa-chart-line"></i>Completion trend</h2><div class="chart"><div class="axis"><span>100%</span><span>80%</span><span>60%</span><span>40%</span><span>20%</span><span>0%</span></div><svg viewBox="0 0 300 140" preserveAspectRatio="none" role="img" aria-label="Completion: October 28%, November 56%, December 68%"><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#2588ee" stop-opacity=".35"/><stop offset="1" stop-color="#2588ee" stop-opacity=".02"/></linearGradient></defs><path d="M5 101 L150 62 L295 45 L295 140 L5 140Z" fill="url(#fill)"/><path d="M5 101 L150 62 L295 45" fill="none" stroke="#126be7" stroke-width="3"/><g fill="white" stroke="#126be7" stroke-width="3"><circle cx="5" cy="101" r="5"/><circle cx="150" cy="62" r="5"/><circle cx="295" cy="45" r="5"/></g><g font-size="13" font-weight="bold"><text x="5" y="87">28%</text><text x="137" y="48">56%</text><text x="270" y="31">68%</text></g></svg><div class="labels"><span>October</span><span>November</span><span>December</span></div></div></article></section>
+</div></main>
     </div>
   </div>
-  <!-- latest jquery-->
-    <script src="assets/js/backend-charts.js"></script>
-    <script>
-      // Replace this object with the attendance API response, or call
-      // TamamCharts.loadAttendance('/api/dashboard/attendance').
-      TamamCharts.renderAttendance({ present: 79, absent: 4, late: 3 });
-    </script>
-    <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/payroll-policy-store.js"></script>
+  <script src="assets/js/jquery.min.js"></script>
   <!-- Bootstrap js-->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     crossorigin="anonymous"></script>
+  <!-- feather icon js-->
+
   <!-- scrollbar js-->
   <script src="assets/js/scrollbar/simplebar.js"></script>
   <script src="assets/js/scrollbar/custom.js"></script>
@@ -556,11 +475,10 @@
   <script src="assets/js/slick/slick.min.js"></script>
   <script src="assets/js/slick/slick.js"></script>
   <script src="assets/js/header-slick.js"></script>
-  <!-- Plugins JS Ends-->
-  <script src="assets/js/dashboard-date.js"></script>
-    <script src="assets/js/center-items.js"></script>
-    <!-- Theme js-->
+  <!-- Theme js-->
   <script src="assets/js/script.js"></script>
+<script src="assets/js/chart/apex-chart/apex-chart.js"></script>
+<script src="assets/js/dashboard-data.js"></script>
 
 </body>
 

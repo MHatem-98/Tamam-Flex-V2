@@ -30,6 +30,7 @@
     <!--   -->
 </head>
 <link rel="stylesheet" href="assets/css/tasks-page.css">
+<link rel="stylesheet" href="assets/css/tasks-reference.css">
 
 <body class="flex-app tasks-page">
     <div class="page-wrapper compact-wrapper" id="pageWrapper">
@@ -182,11 +183,16 @@
                                     <li><a href="costs-profitability/index.html">Cost overview</a></li>
                                     <li><a href="costs-profitability/cost-settings.html">Cost settings</a></li>
                                     <li><a href="costs-profitability/estimated-budget.html">Estimated budget</a></li>
-                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost distribution</a></li>
-                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a></li>
-                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a></li>
-                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
-                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a></li>
+                                    <li><a href="costs-profitability/labor-cost-distribution.html">Labor cost
+                                            distribution</a></li>
+                                    <li><a href="costs-profitability/materials-expenses.html">Materials and expenses</a>
+                                    </li>
+                                    <li><a href="costs-profitability/project-cost-details.html">Project cost details</a>
+                                    </li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a>
+                                    </li>
+                                    <li><a href="costs-profitability/comparative-reports.html">Comparative reports</a>
+                                    </li>
                                 </ul>
                             </li>
                             <li class="sidebar-list">
@@ -210,27 +216,36 @@
                         <div>
                             <div class="tasks-eyebrow"><i class="fa-solid fa-house"></i> Workspace <i
                                     class="fa-solid fa-chevron-right"></i> Tasks</div>
-                            <h1 class="tasks-title"><i class="fa-regular fa-clipboard me-2"></i>Tasks</h1>
-                            <p class="tasks-subtitle">Track work, assignments, and progress across every location.</p>
-                        </div><a class="btn btn-primary new-task-btn" href="create-project.html"><i
-                                class="fa-solid fa-plus me-2"></i>Create project</a>
+                            <h1 class="tasks-title"><i class="fa-regular fa-clipboard me-2"></i>Task Management</h1>
+                            <p class="tasks-subtitle">Organize tasks and subtasks, link them to projects, and track
+                                progress.</p>
+                        </div><a class="btn btn-primary new-task-btn" href="add-task.html"><i
+                                class="fa-solid fa-plus me-2"></i>Add task</a>
                     </div>
-                    <section class="task-summary" aria-label="Task overview">
+                    <section class="task-summary" aria-label="Example task overview">
+                        <div class="summary-card summary-total"><span class="summary-icon"><i
+                                    class="fa-regular fa-folder"></i></span>
+                            <div><strong>4</strong><span>Projects</span></div>
+                        </div>
+                        <div class="summary-card summary-total"><span class="summary-icon"><i
+                                    class="fa-solid fa-list-check"></i></span>
+                            <div><strong>56</strong><span>Total subtasks</span></div>
+                        </div>
                         <div class="summary-card summary-total"><span class="summary-icon"><i
                                     class="fa-regular fa-clipboard"></i></span>
-                            <div><strong>18</strong><span>Total tasks</span></div>
+                            <div><strong>31</strong><span>Total tasks</span></div>
                         </div>
                         <div class="summary-card summary-active"><span class="summary-icon"><i
                                     class="fa-solid fa-play"></i></span>
-                            <div><strong>7</strong><span>In progress</span></div>
+                            <div><strong>9</strong><span>In progress</span></div>
                         </div>
                         <div class="summary-card summary-late"><span class="summary-icon"><i
                                     class="fa-regular fa-clock"></i></span>
-                            <div><strong>5</strong><span>Overdue</span></div>
+                            <div><strong>4</strong><span>Overdue</span></div>
                         </div>
                         <div class="summary-card summary-done"><span class="summary-icon"><i
                                     class="fa-solid fa-circle-check"></i></span>
-                            <div><strong>6</strong><span>Completed</span></div>
+                            <div><strong>18</strong><span>Completed</span></div>
                         </div>
                     </section>
                     <div class="tasks-filters">
@@ -252,533 +267,581 @@
                             <option value="riyadh">Riyadh Exhibition</option>
                             <option value="warehouse">Warehouse</option>
                         </select>
-                        <div class="filter-field"><i class="fa-regular fa-calendar"></i><input
-                                class="form-control filter-control" aria-label="Date"
-                                value="Thursday, October 10, 2026"></div>
+                        <button class="task-clear-filters" type="button" id="clearTaskFilters"><i
+                                class="fa-solid fa-filter me-1"></i> Clear filters</button>
                     </div>
-                    <section class="tasks-table-card">
-                        <div class="table-responsive">
-                            <table class="table tasks-reference-table align-middle">
-                                <thead>
-                                    <tr>
-                                        <th>#</th>
-                                        <th>Task</th>
-                                        <th>Group</th>
-                                        <th>Location</th>
-                                        <th>Interim Official</th>
-                                        <th>Workers</th>
-                                        <th class="text-center">Estimated time<br>(manager)</th>
-                                        <th class="text-center">Real-time <br>(supervisor)</th>
-                                        <th>Time variance</th>
-                                        <th>Progress</th>
-                                        <th>Status</th>
-                                        <th>Task images</th>
-                                        <th>Actions</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="tasksTableBody">
-                                    <tr data-group="riyadh" data-status="completed" data-type="riyadh">
-                                        <td class="task-no">1</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-orange"><i
-                                                        class="fa-solid fa-sign-hanging"></i></span><span
-                                                    class="task-name">Hang Curtains</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 3</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">OA</span><span
-                                                    class="avatar alt">RS</span><span class="avatar">MK</span><span
-                                                    class="worker-count">4</span></div>
-                                        </td>
-                                        <td class="time-cell"><span>Start <b>10/10/2026 08:00</b></span><span>End
-                                                <b>10/10/2026 10:00</b></span></td>
-                                        <td class="time-cell"><span>Start <b>10/10/2026 08:05</b></span><span>End
-                                                <b>10/10/2026 10:45</b></span></td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">100%</span>
-                                                <div class="task-progress"><span class="done" style="width:100%"></span>
+                    <div class="task-workspace">
+                        <aside class="task-project-tree" aria-label="Projects">
+                            <h2><i class="fa-regular fa-folder"></i> Projects (4)</h2>
+                            <details open>
+                                <summary><i class="fa-regular fa-folder"></i> Commercial complex development (12)
+                                </summary>
+                                <ul>
+                                    <li><i class="fa-regular fa-folder"></i> Concrete works (4)</li>
+                                    <li><i class="fa-regular fa-folder"></i> Steel installation (3)</li>
+                                    <li><i class="fa-regular fa-folder"></i> Routine maintenance (5)</li>
+                                </ul>
+                            </details>
+                            <details class="task-tree-project">
+                                <summary><i class="fa-regular fa-folder"></i> Exhibition hall setup (7)</summary>
+                                <p>No task breakdown available.</p>
+                            </details>
+                            <details class="task-tree-project">
+                                <summary><i class="fa-regular fa-folder"></i> Finishing works (6)</summary>
+                                <p>No task breakdown available.</p>
+                            </details>
+                            <details class="task-tree-project">
+                                <summary><i class="fa-regular fa-folder"></i> Systems installation (6)</summary>
+                                <p>No task breakdown available.</p>
+                            </details>
+                        </aside>
+                        <section class="tasks-table-card">
+                            <div class="table-responsive">
+                                <table class="table tasks-reference-table align-middle">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Task</th>
+                                            <th>Group</th>
+                                            <th>Location</th>
+                                            <th>Interim Official</th>
+                                            <th>Workers</th>
+                                            <th class="text-center">Estimated time<br>(manager)</th>
+                                            <th class="text-center">Real-time <br>(supervisor)</th>
+                                            <th>Time variance</th>
+                                            <th>Progress</th>
+                                            <th>Status</th>
+                                            <th>Task images</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="tasksTableBody">
+                                        <tr data-group="riyadh" data-status="completed" data-type="riyadh">
+                                            <td class="task-no">1</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-orange"><i
+                                                            class="fa-solid fa-sign-hanging"></i></span><span
+                                                        class="task-name">Hang Curtains</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 3</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">OA</span><span
+                                                        class="avatar alt">RS</span><span class="avatar">MK</span><span
+                                                        class="worker-count">4</span></div>
+                                            </td>
+                                            <td class="time-cell"><span>Start <b>10/10/2026 08:00</b></span><span>End
+                                                    <b>10/10/2026 10:00</b></span></td>
+                                            <td class="time-cell"><span>Start <b>10/10/2026 08:05</b></span><span>End
+                                                    <b>10/10/2026 10:45</b></span></td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">100%</span>
+                                                    <div class="task-progress"><span class="done"
+                                                            style="width:100%"></span>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="in-progress" data-type="riyadh">
-                                        <td class="task-no">2</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-blue"><i
-                                                        class="fa-solid fa-screwdriver-wrench"></i></span><span
-                                                    class="task-name">Install Barriers</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar alt">NA</span><span
-                                                    class="avatar">SA</span><span class="worker-count">3</span></div>
-                                        </td>
-                                        <td class="time-cell"><span>Start <b>10/10/2026 08:00</b></span><span>End
-                                                <b>10/10/2026 11:00</b></span></td>
-                                        <td class="time-cell"><span>Start <b>10/10/2026 09:15</b></span><span>End
-                                                <b>—</b></span></td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">65%</span>
-                                                <div class="task-progress"><span style="width:65%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-progress">In progress</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="warehouse" data-status="in-progress" data-type="warehouse">
-                                        <td class="task-no">3</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-purple"><i
-                                                        class="fa-solid fa-cube"></i></span><span
-                                                    class="task-name">Arrange and Fill the Platform</span></div>
-                                        </td>
-                                        <td class="task-group">Warehouse</td>
-                                        <td class="location"><i class="fa-regular fa-calendar"></i>Back Area</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar alt">SA</span>Sara Ali</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">HA</span><span
-                                                    class="avatar alt">MA</span><span class="worker-count">4</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 08:30</b>10/10 11:30</td>
-                                        <td class="time-cell"><b>10/10 09:40</b>—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">30%</span>
-                                                <div class="task-progress"><span style="width:30%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-progress">In progress</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="completed" data-type="riyadh">
-                                        <td class="task-no">4</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-green"><i
-                                                        class="fa-solid fa-broom-ball"></i></span><span
-                                                    class="task-name">Clean the Site</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 1</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">MH</span>Mohamed Hassan</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">OA</span><span
-                                                    class="avatar alt">RN</span><span class="worker-count">2</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 07:45</b>10/10 09:45</td>
-                                        <td class="time-cell"><b>10/10 07:50</b>10/10 09:30</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">100%</span>
-                                                <div class="task-progress"><span class="done" style="width:100%"></span>
+                                            </td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="in-progress" data-type="riyadh">
+                                            <td class="task-no">2</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-blue"><i
+                                                            class="fa-solid fa-screwdriver-wrench"></i></span><span
+                                                        class="task-name">Install Barriers</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar alt">NA</span><span
+                                                        class="avatar">SA</span><span class="worker-count">3</span>
                                                 </div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="warehouse" data-status="not-started" data-type="warehouse">
-                                        <td class="task-no">5</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-red"><i
-                                                        class="fa-solid fa-truck"></i></span><span
-                                                    class="task-name">Move Equipment</span></div>
-                                        </td>
-                                        <td class="task-group">Warehouse</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Warehouse</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">HA</span><span
-                                                    class="avatar alt">RM</span><span class="worker-count">3</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 09:00</b>10/10 12:00</td>
-                                        <td class="time-cell">—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">0%</span>
-                                                <div class="task-progress"><span style="width:0%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-not-started">Not started</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="overdue" data-type="riyadh">
-                                        <td class="task-no">6</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-purple"><i
-                                                        class="fa-regular fa-lightbulb"></i></span><span
-                                                    class="task-name">Install Lighting</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">HA</span><span
-                                                    class="avatar alt">RM</span><span class="worker-count">4</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 08:00</b>10/10 10:00</td>
-                                        <td class="time-cell"><b>10/10 08:50</b>—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">80%</span>
-                                                <div class="task-progress"><span style="width:80%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-overdue">Overdue</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="completed" data-type="riyadh">
-                                        <td class="task-no">7</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-blue"><i
-                                                        class="fa-solid fa-display"></i></span><span
-                                                    class="task-name">Inspect and Run Displays</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar alt">SA</span>Sara Ali</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">OA</span><span
-                                                    class="avatar alt">RN</span><span class="worker-count">2</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 08:00</b>10/10 10:30</td>
-                                        <td class="time-cell"><b>10/10 08:10</b>10/10 10:20</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">100%</span>
-                                                <div class="task-progress"><span class="done" style="width:100%"></span>
+                                            </td>
+                                            <td class="time-cell"><span>Start <b>10/10/2026 08:00</b></span><span>End
+                                                    <b>10/10/2026 11:00</b></span></td>
+                                            <td class="time-cell"><span>Start <b>10/10/2026 09:15</b></span><span>End
+                                                    <b>—</b></span></td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">65%</span>
+                                                    <div class="task-progress"><span style="width:65%"></span></div>
                                                 </div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="in-progress" data-type="riyadh">
-                                        <td class="task-no">8</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-red"><i
-                                                        class="fa-solid fa-truck-ramp-box"></i></span><span
-                                                    class="task-name">Install Direction Signs</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Entrance</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">MH</span>Mohamed Hussein</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">HA</span><span
-                                                    class="avatar alt">RM</span><span class="worker-count">2</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 08:30</b>10/10 11:30</td>
-                                        <td class="time-cell"><b>10/10 09:05</b>—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">70%</span>
-                                                <div class="task-progress"><span style="width:70%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-progress">In progress</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="riyadh" data-status="not-started" data-type="riyadh">
-                                        <td class="task-no">9</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-blue"><i
-                                                        class="fa-regular fa-clipboard"></i></span><span
-                                                    class="task-name">General Review</span></div>
-                                        </td>
-                                        <td class="task-group">Riyadh Exhibition</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>All Halls</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar">HA</span><span
-                                                    class="avatar alt">RM</span><span class="worker-count">4</span>
-                                            </div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 09:00</b>10/10 11:00</td>
-                                        <td class="time-cell">—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">0%</span>
-                                                <div class="task-progress"><span style="width:0%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-not-started">Not started</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="warehouse" data-status="not-started" data-type="warehouse">
-                                        <td class="task-no">10</td>
-                                        <td>
-                                            <div class="task-label"><span class="task-symbol symbol-blue"><i
-                                                        class="fa-regular fa-trash-can"></i></span><span
-                                                    class="task-name">Remove Waste</span></div>
-                                        </td>
-                                        <td class="task-group">Warehouse</td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Back Area</td>
-                                        <td>
-                                            <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
-                                        </td>
-                                        <td>
-                                            <div class="worker-stack"><span class="avatar alt">NA</span><span
-                                                    class="avatar">SA</span><span class="worker-count">2</span></div>
-                                        </td>
-                                        <td class="time-cell"><b>10/10 09:30</b>10/10 11:30</td>
-                                        <td class="time-cell">—</td>
-                                        <td>
-                                            <div class="progress-wrap"><span class="progress-value">0%</span>
-                                                <div class="task-progress"><span style="width:0%"></span></div>
-                                            </div>
-                                        </td>
-                                        <td><span class="status-badge status-not-started">Not started</span></td>
-                                        <td><button class="dots" aria-label="Task actions"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                            <table class="table tasks-table align-middle" aria-hidden="true">
-                                <thead>
-                                    <tr>
-                                        <th><input class="task-check" type="checkbox" aria-label="Select all tasks">
-                                        </th>
-                                        <th>Task Name</th>
-                                        <th>Group</th>
-                                        <th>Type</th>
-                                        <th>Assigned To</th>
-                                        <th>Start Date</th>
-                                        <th>Due Date</th>
-                                        <th>Status</th>
-                                        <th>Photos <i class="fa-solid fa-circle-info"></i></th>
-                                        <th>Priority</th>
-                                        <th>Location</th>
-                                        <th>Actions</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="tasksTableBodyLegacy">
-                                    <tr data-group="a" data-status="in-progress" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Clean Exhibition Hall</td>
-                                        <td>Group A</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">MA</span><span
-                                                        class="avatar">SK</span></div>12 Workers
-                                            </div>
-                                        </td>
-                                        <td>28/08/2026<br>08:00</td>
-                                        <td>28/08/2026<br>14:00</td>
-                                        <td><span class="status-badge status-progress">In Progress</span></td>
-                                        <td class="photos">8 / 12</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh Exhibition
-                                            Center</td>
-                                        <td><button class="dots" aria-label="More options"><i
-                                                    class="fa-solid fa-ellipsis-vertical"></i></button></td>
-                                    </tr>
-                                    <tr data-group="b" data-status="completed" data-type="group">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Set up Chairs</td>
-                                        <td>Group B</td>
-                                        <td><span class="type-badge type-group">Group</span></td>
-                                        <td>
-                                            <div class="assignee"><span class="avatar">MA</span>Mohamed Ali</div>
-                                        </td>
-                                        <td>28/08/2026<br>09:00</td>
-                                        <td>28/08/2026<br>11:00</td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td class="photos">5 / 5</td>
-                                        <td><span class="priority-badge priority-high">High</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh Exhibition
-                                            Center</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="c" data-status="not-started" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Garden Maintenance</td>
-                                        <td>Group C</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">AR</span><span
-                                                        class="avatar">SA</span></div>5 Workers
-                                            </div>
-                                        </td>
-                                        <td>28/08/2026<br>07:00</td>
-                                        <td>29/08/2026<br>16:00</td>
-                                        <td><span class="status-badge status-not-started">Not Started</span></td>
-                                        <td>0 / 5</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>North Garden Area
-                                        </td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="a" data-status="overdue" data-type="group">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Load Equipment</td>
-                                        <td>Group A</td>
-                                        <td><span class="type-badge type-group">Group</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">TK</span><span
-                                                        class="avatar">RM</span></div>Team (3)
-                                            </div>
-                                        </td>
-                                        <td>27/08/2026<br>10:00</td>
-                                        <td>27/08/2026<br>12:00</td>
-                                        <td><span class="status-badge status-overdue">Overdue</span></td>
-                                        <td class="photos">1 / 3</td>
-                                        <td><span class="priority-badge priority-high">High</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Loading Zone</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="d" data-status="in-progress" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Security Check</td>
-                                        <td>Group D</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee"><span class="avatar">AS</span>Ahmed Saeed</div>
-                                        </td>
-                                        <td>28/08/2026<br>08:00</td>
-                                        <td>28/08/2026<br>12:00</td>
-                                        <td><span class="status-badge status-progress">In Progress</span></td>
-                                        <td class="photos">6 / 8</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Main Entrance</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="e" data-status="not-started" data-type="group">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Floor Polishing</td>
-                                        <td>Group E</td>
-                                        <td><span class="type-badge type-group">Group</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">NN</span><span
-                                                        class="avatar">LA</span></div>8 Workers
-                                            </div>
-                                        </td>
-                                        <td>29/08/2026<br>08:00</td>
-                                        <td>29/08/2026<br>16:00</td>
-                                        <td><span class="status-badge status-not-started">Not Started</span></td>
-                                        <td>0 / 8</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Hall B</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="c" data-status="completed" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Waste Collection</td>
-                                        <td>Group C</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee"><span class="avatar">AH</span>Ali Hassan</div>
-                                        </td>
-                                        <td>28/08/2026<br>06:00</td>
-                                        <td>28/08/2026<br>10:00</td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td class="photos">5 / 5</td>
-                                        <td><span class="priority-badge priority-low">Low</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Outdoor Area</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="a" data-status="in-progress" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Window Cleaning</td>
-                                        <td>Group A</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">TR</span><span
-                                                        class="avatar">NR</span></div>4 Workers
-                                            </div>
-                                        </td>
-                                        <td>28/08/2026<br>08:00</td>
-                                        <td>28/08/2026<br>12:00</td>
-                                        <td><span class="status-badge status-progress">In Progress</span></td>
-                                        <td class="photos">2 / 4</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh Exhibition
-                                            Center</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="b" data-status="not-started" data-type="group">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">Install Signage</td>
-                                        <td>Group B</td>
-                                        <td><span class="type-badge type-group">Group</span></td>
-                                        <td>
-                                            <div class="assignee">
-                                                <div class="avatar-stack"><span class="avatar">MT</span><span
-                                                        class="avatar">FA</span></div>Team (2)
-                                            </div>
-                                        </td>
-                                        <td>30/08/2026<br>08:00</td>
-                                        <td>30/08/2026<br>16:00</td>
-                                        <td><span class="status-badge status-not-started">Not Started</span></td>
-                                        <td>0 / 2</td>
-                                        <td><span class="priority-badge priority-high">High</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Main Lobby</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                    <tr data-group="d" data-status="completed" data-type="individual">
-                                        <td><input class="task-check" type="checkbox"></td>
-                                        <td class="task-name">HVAC Inspection</td>
-                                        <td>Group D</td>
-                                        <td><span class="type-badge type-individual">Individual</span></td>
-                                        <td>
-                                            <div class="assignee"><span class="avatar">KA</span>Khalid Abdullah</div>
-                                        </td>
-                                        <td>28/08/2026<br>08:00</td>
-                                        <td>28/08/2026<br>13:00</td>
-                                        <td><span class="status-badge status-completed">Completed</span></td>
-                                        <td class="photos">3 / 3</td>
-                                        <td><span class="priority-badge priority-normal">Normal</span></td>
-                                        <td class="location"><i class="fa-solid fa-location-dot"></i>Technical Room</td>
-                                        <td><button class="dots"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </section>
+                                            </td>
+                                            <td><span class="status-badge status-progress">In progress</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="warehouse" data-status="in-progress" data-type="warehouse">
+                                            <td class="task-no">3</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-purple"><i
+                                                            class="fa-solid fa-cube"></i></span><span
+                                                        class="task-name">Arrange and Fill the Platform</span></div>
+                                            </td>
+                                            <td class="task-group">Warehouse</td>
+                                            <td class="location"><i class="fa-regular fa-calendar"></i>Back Area</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar alt">SA</span>Sara Ali</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">HA</span><span
+                                                        class="avatar alt">MA</span><span class="worker-count">4</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 08:30</b>10/10 11:30</td>
+                                            <td class="time-cell"><b>10/10 09:40</b>—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">30%</span>
+                                                    <div class="task-progress"><span style="width:30%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-progress">In progress</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="completed" data-type="riyadh">
+                                            <td class="task-no">4</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-green"><i
+                                                            class="fa-solid fa-broom-ball"></i></span><span
+                                                        class="task-name">Clean the Site</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 1</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">MH</span>Mohamed Hassan</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">OA</span><span
+                                                        class="avatar alt">RN</span><span class="worker-count">2</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 07:45</b>10/10 09:45</td>
+                                            <td class="time-cell"><b>10/10 07:50</b>10/10 09:30</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">100%</span>
+                                                    <div class="task-progress"><span class="done"
+                                                            style="width:100%"></span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="warehouse" data-status="not-started" data-type="warehouse">
+                                            <td class="task-no">5</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-red"><i
+                                                            class="fa-solid fa-truck"></i></span><span
+                                                        class="task-name">Move Equipment</span></div>
+                                            </td>
+                                            <td class="task-group">Warehouse</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Warehouse</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">HA</span><span
+                                                        class="avatar alt">RM</span><span class="worker-count">3</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 09:00</b>10/10 12:00</td>
+                                            <td class="time-cell">—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">0%</span>
+                                                    <div class="task-progress"><span style="width:0%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-not-started">Not started</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="overdue" data-type="riyadh">
+                                            <td class="task-no">6</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-purple"><i
+                                                            class="fa-regular fa-lightbulb"></i></span><span
+                                                        class="task-name">Install Lighting</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">HA</span><span
+                                                        class="avatar alt">RM</span><span class="worker-count">4</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 08:00</b>10/10 10:00</td>
+                                            <td class="time-cell"><b>10/10 08:50</b>—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">80%</span>
+                                                    <div class="task-progress"><span style="width:80%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-overdue">Overdue</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="completed" data-type="riyadh">
+                                            <td class="task-no">7</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-blue"><i
+                                                            class="fa-solid fa-display"></i></span><span
+                                                        class="task-name">Inspect and Run Displays</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall 2</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar alt">SA</span>Sara Ali</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">OA</span><span
+                                                        class="avatar alt">RN</span><span class="worker-count">2</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 08:00</b>10/10 10:30</td>
+                                            <td class="time-cell"><b>10/10 08:10</b>10/10 10:20</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">100%</span>
+                                                    <div class="task-progress"><span class="done"
+                                                            style="width:100%"></span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="in-progress" data-type="riyadh">
+                                            <td class="task-no">8</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-red"><i
+                                                            class="fa-solid fa-truck-ramp-box"></i></span><span
+                                                        class="task-name">Install Direction Signs</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Entrance</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">MH</span>Mohamed Hussein</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">HA</span><span
+                                                        class="avatar alt">RM</span><span class="worker-count">2</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 08:30</b>10/10 11:30</td>
+                                            <td class="time-cell"><b>10/10 09:05</b>—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">70%</span>
+                                                    <div class="task-progress"><span style="width:70%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-progress">In progress</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="riyadh" data-status="not-started" data-type="riyadh">
+                                            <td class="task-no">9</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-blue"><i
+                                                            class="fa-regular fa-clipboard"></i></span><span
+                                                        class="task-name">General Review</span></div>
+                                            </td>
+                                            <td class="task-group">Riyadh Exhibition</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>All Halls</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">AM</span>Ahmed Mohamed</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar">HA</span><span
+                                                        class="avatar alt">RM</span><span class="worker-count">4</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 09:00</b>10/10 11:00</td>
+                                            <td class="time-cell">—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">0%</span>
+                                                    <div class="task-progress"><span style="width:0%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-not-started">Not started</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="warehouse" data-status="not-started" data-type="warehouse">
+                                            <td class="task-no">10</td>
+                                            <td>
+                                                <div class="task-label"><span class="task-symbol symbol-blue"><i
+                                                            class="fa-regular fa-trash-can"></i></span><span
+                                                        class="task-name">Remove Waste</span></div>
+                                            </td>
+                                            <td class="task-group">Warehouse</td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Back Area</td>
+                                            <td>
+                                                <div class="manager"><span class="avatar">MK</span>Mahmoud Khaled</div>
+                                            </td>
+                                            <td>
+                                                <div class="worker-stack"><span class="avatar alt">NA</span><span
+                                                        class="avatar">SA</span><span class="worker-count">2</span>
+                                                </div>
+                                            </td>
+                                            <td class="time-cell"><b>10/10 09:30</b>10/10 11:30</td>
+                                            <td class="time-cell">—</td>
+                                            <td>
+                                                <div class="progress-wrap"><span class="progress-value">0%</span>
+                                                    <div class="task-progress"><span style="width:0%"></span></div>
+                                                </div>
+                                            </td>
+                                            <td><span class="status-badge status-not-started">Not started</span></td>
+                                            <td><button class="dots" aria-label="Task actions"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <table class="table tasks-table align-middle" aria-hidden="true">
+                                    <thead>
+                                        <tr>
+                                            <th><input class="task-check" type="checkbox" aria-label="Select all tasks">
+                                            </th>
+                                            <th>Task Name</th>
+                                            <th>Group</th>
+                                            <th>Type</th>
+                                            <th>Assigned To</th>
+                                            <th>Start Date</th>
+                                            <th>Due Date</th>
+                                            <th>Status</th>
+                                            <th>Photos <i class="fa-solid fa-circle-info"></i></th>
+                                            <th>Priority</th>
+                                            <th>Location</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="tasksTableBodyLegacy">
+                                        <tr data-group="a" data-status="in-progress" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Clean Exhibition Hall</td>
+                                            <td>Group A</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">MA</span><span
+                                                            class="avatar">SK</span></div>12 Workers
+                                                </div>
+                                            </td>
+                                            <td>28/08/2026<br>08:00</td>
+                                            <td>28/08/2026<br>14:00</td>
+                                            <td><span class="status-badge status-progress">In Progress</span></td>
+                                            <td class="photos">8 / 12</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh
+                                                Exhibition
+                                                Center</td>
+                                            <td><button class="dots" aria-label="More options"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                                        </tr>
+                                        <tr data-group="b" data-status="completed" data-type="group">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Set up Chairs</td>
+                                            <td>Group B</td>
+                                            <td><span class="type-badge type-group">Group</span></td>
+                                            <td>
+                                                <div class="assignee"><span class="avatar">MA</span>Mohamed Ali</div>
+                                            </td>
+                                            <td>28/08/2026<br>09:00</td>
+                                            <td>28/08/2026<br>11:00</td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td class="photos">5 / 5</td>
+                                            <td><span class="priority-badge priority-high">High</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh
+                                                Exhibition
+                                                Center</td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="c" data-status="not-started" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Garden Maintenance</td>
+                                            <td>Group C</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">AR</span><span
+                                                            class="avatar">SA</span></div>5 Workers
+                                                </div>
+                                            </td>
+                                            <td>28/08/2026<br>07:00</td>
+                                            <td>29/08/2026<br>16:00</td>
+                                            <td><span class="status-badge status-not-started">Not Started</span></td>
+                                            <td>0 / 5</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>North Garden
+                                                Area
+                                            </td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="a" data-status="overdue" data-type="group">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Load Equipment</td>
+                                            <td>Group A</td>
+                                            <td><span class="type-badge type-group">Group</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">TK</span><span
+                                                            class="avatar">RM</span></div>Team (3)
+                                                </div>
+                                            </td>
+                                            <td>27/08/2026<br>10:00</td>
+                                            <td>27/08/2026<br>12:00</td>
+                                            <td><span class="status-badge status-overdue">Overdue</span></td>
+                                            <td class="photos">1 / 3</td>
+                                            <td><span class="priority-badge priority-high">High</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Loading Zone
+                                            </td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="d" data-status="in-progress" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Security Check</td>
+                                            <td>Group D</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee"><span class="avatar">AS</span>Ahmed Saeed</div>
+                                            </td>
+                                            <td>28/08/2026<br>08:00</td>
+                                            <td>28/08/2026<br>12:00</td>
+                                            <td><span class="status-badge status-progress">In Progress</span></td>
+                                            <td class="photos">6 / 8</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Main Entrance
+                                            </td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="e" data-status="not-started" data-type="group">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Floor Polishing</td>
+                                            <td>Group E</td>
+                                            <td><span class="type-badge type-group">Group</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">NN</span><span
+                                                            class="avatar">LA</span></div>8 Workers
+                                                </div>
+                                            </td>
+                                            <td>29/08/2026<br>08:00</td>
+                                            <td>29/08/2026<br>16:00</td>
+                                            <td><span class="status-badge status-not-started">Not Started</span></td>
+                                            <td>0 / 8</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Hall B</td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="c" data-status="completed" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Waste Collection</td>
+                                            <td>Group C</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee"><span class="avatar">AH</span>Ali Hassan</div>
+                                            </td>
+                                            <td>28/08/2026<br>06:00</td>
+                                            <td>28/08/2026<br>10:00</td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td class="photos">5 / 5</td>
+                                            <td><span class="priority-badge priority-low">Low</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Outdoor Area
+                                            </td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="a" data-status="in-progress" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Window Cleaning</td>
+                                            <td>Group A</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">TR</span><span
+                                                            class="avatar">NR</span></div>4 Workers
+                                                </div>
+                                            </td>
+                                            <td>28/08/2026<br>08:00</td>
+                                            <td>28/08/2026<br>12:00</td>
+                                            <td><span class="status-badge status-progress">In Progress</span></td>
+                                            <td class="photos">2 / 4</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Riyadh
+                                                Exhibition
+                                                Center</td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="b" data-status="not-started" data-type="group">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">Install Signage</td>
+                                            <td>Group B</td>
+                                            <td><span class="type-badge type-group">Group</span></td>
+                                            <td>
+                                                <div class="assignee">
+                                                    <div class="avatar-stack"><span class="avatar">MT</span><span
+                                                            class="avatar">FA</span></div>Team (2)
+                                                </div>
+                                            </td>
+                                            <td>30/08/2026<br>08:00</td>
+                                            <td>30/08/2026<br>16:00</td>
+                                            <td><span class="status-badge status-not-started">Not Started</span></td>
+                                            <td>0 / 2</td>
+                                            <td><span class="priority-badge priority-high">High</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Main Lobby</td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr data-group="d" data-status="completed" data-type="individual">
+                                            <td><input class="task-check" type="checkbox"></td>
+                                            <td class="task-name">HVAC Inspection</td>
+                                            <td>Group D</td>
+                                            <td><span class="type-badge type-individual">Individual</span></td>
+                                            <td>
+                                                <div class="assignee"><span class="avatar">KA</span>Khalid Abdullah
+                                                </div>
+                                            </td>
+                                            <td>28/08/2026<br>08:00</td>
+                                            <td>28/08/2026<br>13:00</td>
+                                            <td><span class="status-badge status-completed">Completed</span></td>
+                                            <td class="photos">3 / 3</td>
+                                            <td><span class="priority-badge priority-normal">Normal</span></td>
+                                            <td class="location"><i class="fa-solid fa-location-dot"></i>Technical Room
+                                            </td>
+                                            <td><button class="dots"><i
+                                                        class="fa-solid fa-ellipsis-vertical"></i></button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </section>
+                    </div>
                     <div class="tasks-bottom"><span id="taskResultCount">Showing 1–10 of 18 tasks</span>
                         <div class="d-flex align-items-center gap-3"><span>Rows per page <select
                                     class="form-select form-select-sm d-inline-block ms-1" style="width:58px">
@@ -793,6 +856,94 @@
                             </ul>
                         </div>
                     </div>
+                    <section class="task-reference-details" aria-label="Example task overview">
+                        <div class="task-reference-tabs" role="tablist" aria-label="Task information"><button
+                                type="button" role="tab" id="task-tab-details" aria-selected="true"
+                                aria-controls="task-panel-details" data-task-tab="details">Task details</button><button
+                                type="button" role="tab" id="task-tab-workers" aria-selected="false"
+                                aria-controls="task-panel-workers" data-task-tab="workers" tabindex="-1">Workers &amp;
+                                assignments</button><button type="button" role="tab" id="task-tab-attachments"
+                                aria-selected="false" aria-controls="task-panel-attachments" data-task-tab="attachments"
+                                tabindex="-1">Attachments (3)</button><button type="button" role="tab"
+                                id="task-tab-activity" aria-selected="false" aria-controls="task-panel-activity"
+                                data-task-tab="activity" tabindex="-1">Activity log</button></div>
+                        <div class="task-reference-grid" id="task-panel-details" role="tabpanel"
+                            aria-labelledby="task-tab-details">
+                            <article class="task-reference-card task-reference-main">
+                                <h2><i class="fa-solid fa-layer-group"></i> Concrete works</h2>
+                                <div class="task-reference-main-body">
+                                    <div class="task-reference-chart" role="img" aria-label="Completion 78 percent">
+                                        <div id="taskCompletionChart" aria-hidden="true"></div>
+                                        <div class="task-chart-center" aria-hidden="true">
+                                            <strong>78%</strong><span>Completion</span></div>
+                                    </div>
+                                    <dl>
+                                        <div>
+                                            <dt>Project</dt>
+                                            <dd>Commercial complex development</dd>
+                                        </div>
+                                        <div>
+                                            <dt>Group</dt>
+                                            <dd>Concrete group</dd>
+                                        </div>
+                                        <div>
+                                            <dt>Supervisor</dt>
+                                            <dd>Khalid Al Najjar</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </article>
+                            <article class="task-reference-card">
+                                <h2><i class="fa-solid fa-layer-group"></i> Subtasks (3)</h2>
+                                <div class="task-reference-line"><span>Foundation
+                                        pouring</span><strong>100%</strong><span
+                                        class="task-ref-badge done">Completed</span></div>
+                                <div class="task-reference-line"><span>Column pouring</span><strong>70%</strong><span
+                                        class="task-ref-badge progress">In progress</span></div>
+                                <div class="task-reference-line"><span>Slab pouring</span><strong>40%</strong><span
+                                        class="task-ref-badge progress">In progress</span></div>
+                            </article>
+                            <article class="task-reference-card">
+                                <h2><i class="fa-regular fa-clock"></i> Latest updates</h2>
+                                <div class="task-reference-line">Foundation poured · Aug 14</div>
+                                <div class="task-reference-line">Work hours approved · Aug 13</div>
+                                <div class="task-reference-line">4 workers added · Aug 11</div>
+                            </article>
+                            <article class="task-reference-card">
+                                <h2><i class="fa-solid fa-coins"></i> Cost summary</h2>
+                                <div class="task-reference-line"><span>Estimated budget</span><strong>120,000
+                                        SAR</strong></div>
+                                <div class="task-reference-line"><span>Actual cost</span><strong>94,800 SAR</strong>
+                                </div>
+                                <div class="task-reference-line"><span>Variance</span><strong
+                                        class="text-success">−21%</strong></div>
+                            </article>
+                        </div>
+                        <div class="task-reference-card" id="task-panel-workers" role="tabpanel"
+                            aria-labelledby="task-tab-workers" hidden>
+                            <h2><i class="fa-solid fa-users"></i> Workers &amp; assignments</h2>
+                            <div class="task-reference-line"><span>Mohammed El Sayed</span><strong>Steel fixer</strong>
+                            </div>
+                            <div class="task-reference-line"><span>Khalid Al Najjar</span><strong>Supervisor</strong>
+                            </div>
+                            <div class="task-reference-line"><span>Sami Omran</span><strong>Formwork carpenter</strong>
+                            </div>
+                        </div>
+                        <div class="task-reference-card" id="task-panel-attachments" role="tabpanel"
+                            aria-labelledby="task-tab-attachments" hidden>
+                            <h2><i class="fa-solid fa-paperclip"></i> Attachments (3)</h2>
+                            <p class="text-muted">Example images from project assets</p>
+                            <div id="taskAttachmentGrid" class="task-attachment-grid"></div>
+                        </div>
+                        <div class="task-reference-card" id="task-panel-activity" role="tabpanel"
+                            aria-labelledby="task-tab-activity" hidden>
+                            <h2><i class="fa-regular fa-clock"></i> Activity log</h2>
+                            <div class="task-reference-line"><span>Foundation poured</span><strong>Aug 14</strong></div>
+                            <div class="task-reference-line"><span>Work hours approved</span><strong>Aug 13</strong>
+                            </div>
+                            <div class="task-reference-line"><span>4 workers added</span><strong>Aug 11</strong></div>
+                        </div>
+                    </section>
                 </div>
             </main>
         </div>
@@ -806,14 +957,11 @@
                     </div><button class="gallery-close" type="button" data-gallery-close aria-label="Close gallery"><i
                             class="fa-solid fa-xmark"></i></button>
                 </div>
-                <div class="task-gallery-grid">
-                    <div class="gallery-image gallery-blue"><i class="fa-solid fa-image"></i><span>Site overview</span>
-                    </div>
-                    <div class="gallery-image gallery-orange"><i class="fa-solid fa-camera"></i><span>Work in
-                            progress</span></div>
-                    <div class="gallery-image gallery-green"><i class="fa-solid fa-circle-check"></i><span>Completion
-                            evidence</span></div>
-                </div>
+                <div class="task-gallery-view"><button type="button" class="task-gallery-nav" data-gallery-prev
+                        aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button><img
+                        id="taskGalleryImage" alt=""><button type="button" class="task-gallery-nav" data-gallery-next
+                        aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button></div>
+                <p id="taskGalleryCaption" class="task-gallery-caption"></p>
             </div>
         </section>
 
@@ -824,7 +972,9 @@
         <script src="assets/js/config.js"></script>
         <script src="assets/js/sidebar-menu.js"></script>
         <script src="assets/js/script.js"></script>
+        <script src="assets/js/chart/apex-chart/apex-chart.js"></script>
         <script src="assets/js/tasks-page.js"></script>
+        <script src="assets/js/tasks-reference.js"></script>
 
 
 </body>

@@ -11,7 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const match = value.match(/(\d{2}):(\d{2})$/);
     return match ? Number(match[1]) * 60 + Number(match[2]) : null;
   };
-  const imageIcons = ['fa-sign-hanging', 'fa-screwdriver-wrench', 'fa-cube', 'fa-broom-ball', 'fa-truck', 'fa-lightbulb', 'fa-display', 'fa-truck-ramp-box', 'fa-clipboard', 'fa-trash-can'];
+  // Replace these project assets with the selected task's backend attachments.
+  const attachments = [{ src: 'costs-profitability/assets/images/transport-invoice.png', label: 'Transport invoice' }, { src: 'assets/images/logo/logo.png', label: 'Tamam Flex logo' }, { src: 'assets/images/logo/logo-rounded.png', label: 'Tamam Flex emblem' }];
   rows.forEach((row, index) => {
     const cells = row.querySelectorAll(':scope > td');
     const planned = [...cells[6].querySelectorAll('b')].map((item) => minutesFromTime(item.textContent));
@@ -24,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       variance = `<span class="variance ${state}">${sign}${Math.abs(difference)} min</span>`;
     }
     cells[7].insertAdjacentHTML('afterend', `<td>${variance}</td>`);
-    row.lastElementChild.insertAdjacentHTML('beforebegin', `<td><div class="task-image-stack" aria-label="${index % 3 + 1} task images"><button class="task-photo photo-${index % 4}" type="button" aria-label="Open task images"><i class="fa-solid ${imageIcons[index]}"></i></button><button class="task-photo photo-${(index + 1) % 4}" type="button" aria-label="Open task images"><i class="fa-regular fa-image"></i></button><button class="task-photo-count" type="button" aria-label="Open task images">+${index % 3 + 1}</button></div></td>`);
+    row.lastElementChild.insertAdjacentHTML('beforebegin', `<td><div class="task-image-stack" aria-label="3 example task images">${attachments.slice(0, 2).map((image, imageIndex) => `<button class="task-photo" type="button" data-image-index="${imageIndex}" aria-label="Open ${image.label}"><img src="${image.src}" alt=""></button>`).join('')}<button class="task-photo-count" type="button" data-image-index="2" aria-label="Open third task image">+1</button></div></td>`);
     const actionButton = row.querySelector('.dots');
     const taskName = row.querySelector('.task-name').textContent.trim();
     const menu = document.createElement('div');
@@ -33,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
     menu.setAttribute('aria-label', `${taskName} actions`);
     menu.dataset.taskName = taskName;
     menu.hidden = true;
-    menu.innerHTML = `<a class="task-action-item" role="menuitem" href="project-details.html"><i class="fa-regular fa-folder-open"></i><span>Project details</span></a><button class="task-action-item" role="menuitem" type="button" data-task-images><i class="fa-regular fa-images"></i><span>View task images</span></button>`;
+    menu.innerHTML = `<a class="task-action-item" role="menuitem" href="task-details.html"><i class="fa-regular fa-folder-open"></i><span>Task details</span></a><button class="task-action-item" role="menuitem" type="button" data-task-images><i class="fa-regular fa-images"></i><span>View task images</span></button>`;
     actionButton.type = 'button';
     actionButton.setAttribute('aria-label', `Actions for ${taskName}`);
     actionButton.setAttribute('aria-haspopup', 'menu');
@@ -44,14 +45,21 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   const gallery = document.querySelector('#taskGallery');
   const galleryTitle = document.querySelector('#taskGalleryTitle');
-  const closeGallery = () => { gallery.hidden = true; document.body.classList.remove('gallery-open'); };
-  const openGallery = (taskName, trigger) => {
+  let galleryIndex = 0, galleryTrigger = null;
+  const galleryImage = document.querySelector('#taskGalleryImage'), galleryCaption = document.querySelector('#taskGalleryCaption');
+  const showImage = () => { const image = attachments[galleryIndex]; galleryImage.src = image.src; galleryImage.alt = image.label; galleryCaption.textContent = `${image.label} · ${galleryIndex + 1} / ${attachments.length} · Example asset`; };
+  const closeGallery = () => { gallery.hidden = true; document.body.classList.remove('gallery-open'); galleryTrigger?.focus(); galleryTrigger = null; };
+  const openGallery = (taskName, trigger, index = 0) => {
     galleryTitle.textContent = `${taskName} — task images`;
+    galleryTrigger = trigger; galleryIndex = index; showImage();
     gallery.hidden = false;
     document.body.classList.add('gallery-open');
     gallery.querySelector('[data-gallery-close]').focus();
-    if (trigger) trigger.blur();
   };
+  gallery.querySelector('[data-gallery-prev]').addEventListener('click', () => { galleryIndex = (galleryIndex - 1 + attachments.length) % attachments.length; showImage(); });
+  gallery.querySelector('[data-gallery-next]').addEventListener('click', () => { galleryIndex = (galleryIndex + 1) % attachments.length; showImage(); });
+  const attachmentGrid = document.querySelector('#taskAttachmentGrid');
+  attachments.forEach((image, index) => { const button = document.createElement('button'); button.type = 'button'; button.className = 'task-attachment'; button.innerHTML = `<img src="${image.src}" alt=""><span>${image.label}</span>`; button.addEventListener('click', () => openGallery('Concrete works', button, index)); attachmentGrid.append(button); });
   const taskActionButtons = [...document.querySelectorAll('#tasksTableBody .dots')];
   const closeTaskMenus = () => {
     taskActionButtons.forEach((button) => {
@@ -110,24 +118,67 @@ document.addEventListener('DOMContentLoaded', () => {
     const trigger = event.target.closest('.task-photo, .task-photo-count');
     if (!trigger) return;
     const taskName = trigger.closest('tr').querySelector('.task-name').textContent;
-    openGallery(taskName, trigger);
+    openGallery(taskName, trigger, Number(trigger.dataset.imageIndex) || 0);
   });
   gallery.addEventListener('click', (event) => { if (event.target === gallery || event.target.closest('[data-gallery-close]')) closeGallery(); });
-  document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !gallery.hidden) closeGallery(); });
+  document.addEventListener('keydown', (event) => { if (gallery.hidden) return; if (event.key === 'Escape') closeGallery(); else if (event.key === 'ArrowLeft') gallery.querySelector('[data-gallery-prev]').click(); else if (event.key === 'ArrowRight') gallery.querySelector('[data-gallery-next]').click(); else if (event.key === 'Tab') { const controls = [...gallery.querySelectorAll('button')]; const first = controls[0], last = controls[controls.length - 1]; if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); } else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); } } });
   const search = document.querySelector('#taskSearch');
   const filters = [...document.querySelectorAll('[data-filter]')];
   const result = document.querySelector('#taskResultCount');
+  const exampleSubtasks = {
+    'Hang Curtains': [{ name: 'Prepare curtain rails', progress: 100, status: 'Completed', planned: ['08:00', '08:45'], actual: ['08:05', '08:50'] }, { name: 'Install curtains', progress: 100, status: 'Completed', planned: ['08:45', '10:00'], actual: ['08:50', '10:45'] }],
+    'Install Barriers': [{ name: 'Position barriers', progress: 100, status: 'Completed', planned: ['08:00', '09:30'], actual: ['09:15', '10:15'] }, { name: 'Secure barriers', progress: 30, status: 'In progress', planned: ['09:30', '11:00'], actual: ['10:15', '—'] }]
+  };
+  rows.forEach(row => {
+    const name = row.querySelector('.task-name').textContent.trim();
+    const subtasks = exampleSubtasks[name];
+    if (!subtasks) return;
+    const toggle = document.createElement('button');
+    toggle.type = 'button'; toggle.className = 'task-subtask-toggle'; toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', `Show subtasks for ${name}`);
+    toggle.innerHTML = '<i class="fa-solid fa-chevron-right" aria-hidden="true"></i>';
+    row.querySelector('.task-label').prepend(toggle);
+    row._subtasks = subtasks.map((subtask, index) => {
+      const child = row.cloneNode(true);
+      child.classList.add('task-subtask-row'); child.hidden = true;
+      child.querySelector('.task-subtask-toggle')?.remove();
+      child.querySelector('.task-no').textContent = `${row.querySelector('.task-no').textContent.trim()}.${index + 1}`;
+      child.querySelector('.task-name').textContent = subtask.name;
+      const cells = child.querySelectorAll(':scope > td');
+      [subtask.planned, subtask.actual].forEach((times, i) => { cells[6 + i].innerHTML = `<span>Start <b>${times[0]}</b></span><span>End <b>${times[1]}</b></span>`; });
+      cells[8].textContent = '—';
+      cells[9].innerHTML = `<div class="progress-wrap"><span class="progress-value">${subtask.progress}%</span><div class="task-progress"><span class="${subtask.progress === 100 ? 'done' : ''}" style="width:${subtask.progress}%"></span></div></div>`;
+      cells[10].innerHTML = `<span class="status-badge ${subtask.status === 'Completed' ? 'status-completed' : 'status-progress'}">${subtask.status}</span>`;
+      cells[11].textContent = '—'; cells[12].textContent = '—';
+      return child;
+    });
+    let anchor = row;
+    row._subtasks.forEach(child => { anchor.after(child); anchor = child; });
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') !== 'true';
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} subtasks for ${name}`);
+      row._subtasks.forEach(child => { child.hidden = !open || row.hidden; });
+    });
+  });
   const update = () => {
     const term = search.value.trim().toLowerCase();
     let count = 0;
     rows.forEach((row) => {
       const matchesText = row.textContent.toLowerCase().includes(term);
       const matchesFilters = filters.every((filter) => !filter.value || row.dataset[filter.dataset.filter] === filter.value);
-      row.hidden = !(matchesText && matchesFilters);
+      row.hidden = !(matchesText && matchesFilters) || count >= 5;
       if (!row.hidden) count += 1;
+      if (row._subtasks) row._subtasks.forEach(child => { child.hidden = row.hidden || row.querySelector('.task-subtask-toggle').getAttribute('aria-expanded') !== 'true'; });
     });
     result.textContent = `Showing ${count} of ${rows.length} tasks`;
   };
   search.addEventListener('input', update);
   filters.forEach((filter) => filter.addEventListener('change', update));
+  document.querySelector('#clearTaskFilters')?.addEventListener('click', () => {
+    search.value = '';
+    filters.forEach(filter => { filter.value = ''; });
+    update();
+  });
+  update();
 });

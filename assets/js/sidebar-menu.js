@@ -10,6 +10,42 @@
     sharedSidebar.innerHTML = `<ul class="sidebar-links" id="simple-bar"><li class="back-btn"><a href="index.html"><img class="img-fluid" src="assets/images/logo/logo-icon.png" alt="Tamam Flex"></a><div class="mobile-back text-end"><span>Back</span><i class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div></li><li class="sidebar-main-title"><div><h6>Workspace</h6></div></li><li class="sidebar-list"><a class="sidebar-link sidebar-title ${setup.includes(page) ? "active" : ""}" href="javascript:void(0)"><i class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-rocket fill-icon" aria-hidden="true"></i><span>Setup</span></a><ul class="sidebar-submenu"><li><a class="${active("index.html")}" href="index.html">Dashboard</a></li><li><a class="${active("workers.html",["worker-details.html","add-worker.html"])}" href="workers.html">Workers</a></li><li><a class="${active("groups.html",["add-group.html"])}" href="groups.html">Work Groups</a></li><li><a class="${active("contracts.html",["add-contract.html"])}" href="contracts.html">Contracts</a></li><li><a class="${active("schedules.html",["add-schedule.html"])}" href="schedules.html">Work Schedules</a></li><li><a class="${active("payment-terms.html",["add-payment-term.html"])}" href="payment-terms.html">Payment Terms</a></li><li><a class="${active("payroll-cycles.html",["add-payroll-cycle.html"])}" href="payroll-cycles.html">Payroll Cycles</a></li><li><a class="${active("roles.html",["add-role.html"])}" href="roles.html">Roles</a></li></ul></li><li class="sidebar-list"><a class="sidebar-link sidebar-title ${payroll.includes(page) ? "active" : ""}" href="javascript:void(0)"><i class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-money-check-dollar fill-icon" aria-hidden="true"></i><span>Payroll</span></a><ul class="sidebar-submenu"><li><a class="${active("payroll-periods.html",["add-payroll-period.html"])}" href="payroll-periods.html">Payroll Periods</a></li><li><a class="${active("payroll-calculation.html")}" href="payroll-calculation.html">Payroll Calculation</a></li><li><a class="${active("payroll-details.html",["payroll-employee-details.html"])}" href="payroll-details.html">Payroll Details</a></li></ul></li><li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav ${active("settings.html")}" href="settings.html" aria-label="Settings"><i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i><span>Settings</span></a></li></ul><div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>`;
   }
 
+  // Keep Tasks available in both the static and legacy-generated sidebars.
+  if (sharedSidebar) {
+    const dashboardLink = sharedSidebar.querySelector('.sidebar-submenu a[href="index.html"]');
+    if (dashboardLink && !sharedSidebar.querySelector('.sidebar-submenu a[href="projects.html"]')) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = 'projects.html';
+      link.textContent = 'Projects';
+      item.appendChild(link);
+      dashboardLink.parentElement.insertAdjacentElement('afterend', item);
+    }
+    if (['projects.html', 'add-project.html', 'create-project.html', 'project-details.html'].includes(window.location.pathname.split('/').pop())) {
+      const link = sharedSidebar.querySelector('.sidebar-submenu a[href="projects.html"]');
+      if (link) {
+        link.classList.add('active');
+        link.closest('.sidebar-submenu').previousElementSibling.classList.add('active');
+      }
+    }
+    const workers = sharedSidebar.querySelector('.sidebar-submenu a[href="workers.html"]');
+    if (workers && !sharedSidebar.querySelector('.sidebar-submenu a[href="tasks.html"]')) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = 'tasks.html';
+      link.textContent = 'Tasks';
+      item.appendChild(link);
+      workers.parentElement.insertAdjacentElement('afterend', item);
+    }
+    if (['tasks.html', 'add-task.html'].includes(window.location.pathname.split('/').pop())) {
+      const link = sharedSidebar.querySelector('.sidebar-submenu a[href="tasks.html"]');
+      if (link) {
+        link.classList.add('active');
+        link.closest('.sidebar-submenu').previousElementSibling.classList.add('active');
+      }
+    }
+  }
+
   $(".toggle-nav").click(function () {
     $("#sidebar-links .nav-menu").css("left", "0px");
   });

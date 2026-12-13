@@ -77,9 +77,14 @@
     window.dispatchEvent(new CustomEvent("tamam:group-selected", { detail: { group } }));
   }
   function render() {
+    document.getElementById("metricGroups").textContent = groups.length;
+    document.getElementById("metricWorkers").textContent = groups.reduce((sum, group) => sum + group.workers, 0);
+    document.getElementById("metricActive").textContent = groups.filter((group) => group.status === "Active").length;
+    document.getElementById("metricUpcoming").textContent = groups.filter((group) => group.status === "Starting soon").length;
+    document.getElementById("metricDraft").textContent = groups.filter((group) => group.status === "Draft").length;
     const query = search.value.toLowerCase();
     const list = groups.filter((group) => (!query || Object.values(group).join(" ").toLowerCase().includes(query)) && (!status.value || group.status === status.value) && (!locationFilter.value || group.location === locationFilter.value));
-    body.innerHTML = list.map((group) => `<tr tabindex="0" data-id="${group.id}"><td><strong>${group.name}</strong><small class="d-block text-muted">${group.id}</small></td><td>${group.supervisor}</td><td>${group.location}</td><td>${group.start}</td><td>${group.end}</td><td>${group.workers}</td><td><span class="badge ${groupBadge(group.status)}">${group.status}</span></td><td><i class="fa-solid fa-chevron-down text-muted"></i></td></tr>`).join("") || '<tr><td colspan="8" class="text-center text-muted py-5">No groups match these filters.</td></tr>';
+    body.innerHTML = list.map((group) => `<tr tabindex="0" data-id="${group.id}"><td><strong>${group.name}</strong><small class="d-block text-muted">${group.id}</small></td><td><strong>${group.workers}</strong></td><td><span class="badge badge-light-primary">${group.site}</span></td><td>${group.start} – ${group.end}</td><td><span class="badge badge-light-primary"><i class="fa-regular fa-calendar me-1"></i>${group.schedule}</span></td><td><span class="badge ${groupBadge(group.status)}">${group.status}</span></td><td><i class="fa-solid fa-chevron-down text-muted"></i></td></tr>`).join("") || '<tr><td colspan="7" class="text-center text-muted py-5">No groups match these filters.</td></tr>';
     document.getElementById("groupCount").textContent = `Showing ${list.length} of ${groups.length} groups`;
     body.querySelectorAll("[data-id]").forEach((row) => { const open = () => show(groups.find((group) => group.id === row.dataset.id)); row.addEventListener("click", open); row.addEventListener("keydown", (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(); } }); });
     if (list.length) show(list.includes(selectedGroup) ? selectedGroup : list[0]);
