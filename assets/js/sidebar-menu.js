@@ -12,6 +12,19 @@
 
   // Keep Tasks available in both the static and legacy-generated sidebars.
   if (sharedSidebar) {
+    const workerLink = sharedSidebar.querySelector('.sidebar-submenu a[href="workers.html"]');
+    if (workerLink && !sharedSidebar.querySelector('.sidebar-submenu a[href="present-absent.html"]')) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = 'present-absent.html';
+      link.textContent = 'Attendance';
+      item.appendChild(link);
+      workerLink.parentElement.insertAdjacentElement('afterend', item);
+    }
+    if (window.location.pathname.split('/').pop() === 'present-absent.html') {
+      const link = sharedSidebar.querySelector('.sidebar-submenu a[href="present-absent.html"]');
+      if (link) { link.classList.add('active'); link.closest('.sidebar-submenu').previousElementSibling.classList.add('active'); }
+    }
     const dashboardLink = sharedSidebar.querySelector('.sidebar-submenu a[href="index.html"]');
     if (dashboardLink && !sharedSidebar.querySelector('.sidebar-submenu a[href="projects.html"]')) {
       const item = document.createElement('li');
@@ -44,6 +57,20 @@
         link.closest('.sidebar-submenu').previousElementSibling.classList.add('active');
       }
     }
+  }
+
+  if (sharedSidebar) {
+    const currentPath = decodeURIComponent(window.location.pathname).replace(/\/$/, '/index.html').toLowerCase();
+    sharedSidebar.querySelectorAll('a[href]').forEach(link => {
+      if (!link.getAttribute('href').includes('.html')) return;
+      const isCurrent = decodeURIComponent(link.pathname).toLowerCase() === currentPath;
+      link.classList.toggle('active', isCurrent);
+      if (isCurrent) {
+        link.setAttribute('aria-current', 'page');
+        const submenu = link.closest('.sidebar-submenu');
+        if (submenu && submenu.previousElementSibling) submenu.previousElementSibling.classList.add('active');
+      } else link.removeAttribute('aria-current');
+    });
   }
 
   $(".toggle-nav").click(function () {

@@ -11,8 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const match = value.match(/(\d{2}):(\d{2})$/);
     return match ? Number(match[1]) * 60 + Number(match[2]) : null;
   };
-  // Replace these project assets with the selected task's backend attachments.
-  const attachments = [{ src: 'costs-profitability/assets/images/transport-invoice.png', label: 'Transport invoice' }, { src: 'assets/images/logo/logo.png', label: 'Tamam Flex logo' }, { src: 'assets/images/logo/logo-rounded.png', label: 'Tamam Flex emblem' }];
+  // Replace these shared project assets with the selected task's backend attachments when available.
+  const attachments = [{ src: 'assets/images/tasks/image%201.png', label: 'Task image 1' }, { src: 'assets/images/tasks/image%202.png', label: 'Task image 2' }, { src: 'assets/images/tasks/image%203.png', label: 'Task image 3' }, { src: 'assets/images/tasks/image%204.png', label: 'Task image 4' }];
   rows.forEach((row, index) => {
     const cells = row.querySelectorAll(':scope > td');
     const planned = [...cells[6].querySelectorAll('b')].map((item) => minutesFromTime(item.textContent));
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       variance = `<span class="variance ${state}">${sign}${Math.abs(difference)} min</span>`;
     }
     cells[7].insertAdjacentHTML('afterend', `<td>${variance}</td>`);
-    row.lastElementChild.insertAdjacentHTML('beforebegin', `<td><div class="task-image-stack" aria-label="3 example task images">${attachments.slice(0, 2).map((image, imageIndex) => `<button class="task-photo" type="button" data-image-index="${imageIndex}" aria-label="Open ${image.label}"><img src="${image.src}" alt=""></button>`).join('')}<button class="task-photo-count" type="button" data-image-index="2" aria-label="Open third task image">+1</button></div></td>`);
+    row.lastElementChild.insertAdjacentHTML('beforebegin', `<td><div class="task-image-stack" aria-label="4 task images">${attachments.slice(0, 2).map((image, imageIndex) => `<button class="task-photo" type="button" data-image-index="${imageIndex}" aria-label="Open ${image.label}"><img src="${image.src}" alt=""></button>`).join('')}<button class="task-photo-count" type="button" data-image-index="2" aria-label="Open more task images">+2</button></div></td>`);
     const actionButton = row.querySelector('.dots');
     const taskName = row.querySelector('.task-name').textContent.trim();
     const menu = document.createElement('div');
@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const galleryTitle = document.querySelector('#taskGalleryTitle');
   let galleryIndex = 0, galleryTrigger = null;
   const galleryImage = document.querySelector('#taskGalleryImage'), galleryCaption = document.querySelector('#taskGalleryCaption');
-  const showImage = () => { const image = attachments[galleryIndex]; galleryImage.src = image.src; galleryImage.alt = image.label; galleryCaption.textContent = `${image.label} · ${galleryIndex + 1} / ${attachments.length} · Example asset`; };
+  const showImage = () => { const image = attachments[galleryIndex]; galleryImage.src = image.src; galleryImage.alt = image.label; galleryCaption.textContent = `${image.label} · ${galleryIndex + 1} / ${attachments.length}`; };
   const closeGallery = () => { gallery.hidden = true; document.body.classList.remove('gallery-open'); galleryTrigger?.focus(); galleryTrigger = null; };
   const openGallery = (taskName, trigger, index = 0) => {
     galleryTitle.textContent = `${taskName} — task images`;
