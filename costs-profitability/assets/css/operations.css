@@ -1,0 +1,41 @@
+.ld-page .ld-metrics{grid-template-columns:repeat(5,minmax(0,1fr))}
+.ld-page .ld-metrics article>i{background:var(--wash);color:var(--tone);width:38px;height:38px;font-size:19px}
+.ld-metrics article strong{color:var(--tone)}
+.ld-metrics article>span{font-size:13px}
+.ops-grid{display:grid;grid-template-columns:minmax(305px,26%) minmax(0,1fr);gap:12px}
+.ops-grid>*{min-width:0;grid-template-columns:minmax(0,1fr)}
+.ld-tabs{border:0;gap:0}
+.ld-tabs button{min-width:190px;cursor:pointer}
+.ld-tabs [aria-pressed=true],.records [data-new=Add],#refreshCost{background:#1268ed;color:white;border-color:#1268ed}
+.records{scroll-margin-top:95px;padding:11px}
+.records header,.pair{display:flex;align-items:center;gap:8px}
+.records header{flex-wrap:wrap;margin-bottom:9px}
+.records h2{margin:0 auto 0 0}
+.records select,.records [data-new],dialog input,dialog select{padding:7px 10px;border:1px solid #d3dff0;border-radius:7px;background:white;font-size:13px}
+.records [data-new=Remove]{border-color:#ef6067;color:#dc303a}
+.ld-table{font-size:13px;font-variant-numeric:tabular-nums}
+.ld-table :is(th,td){padding:5px 7px}
+.ld-table tfoot{background:#edf1ff;text-align:center;color:#552699;font-weight:700}
+.ld-table tfoot td{text-align:center}
+#records0 tfoot,.positive,.flag{color:#057d35;background:#e4faeb}
+.flag{display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:600}
+.flag.remove{color:#ce2231;background:#ffe7eb}
+.flag.review,.total{color:#095cc6;background:#e8f2ff}
+.ld-row-actions button{border:none;font-size:14px}
+.ld-row-actions [data-delete]{color:#ed343e}
+.pair{padding:8px 6px;font-size:13px;border-bottom:1px solid #eef2fa;border-radius:5px}
+.pair b{margin-left:auto;font-size:15px}
+.pair i,#records1 tbody i:first-child{color:#1268ed}
+#records1 [data-delete] i:first-child{color:#ed343e}
+.ld-donut{width:132px;height:132px}
+.ld-center strong{font-size:17px}
+.ld-chart-layout li{flex-wrap:wrap}
+.ld-page>.ld-footer{margin-top:14px;justify-content:flex-start;align-items:center}
+#downloadOps i{color:green}
+#recordDialog{margin:auto;border:none;padding:22px;border-radius:14px;width:min(420px,94vw);color:#14223a}
+#recordDialog::backdrop{background:#10264765}
+#recordDialog h2{font-size:19px}
+#fields label{display:grid;gap:4px;margin-bottom:10px;font-size:13px}
+@media(max-width:1300px){.ld-page .ld-metrics{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.ld-page{padding:14px}}
+@media(max-width:1100px){.ops-grid{grid-template-columns:100%}.ld-side{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}}
+@media print{.sidebar-wrapper,.page-header,.ld-button,.ld-tabs,.records select,.ld-footer,.ld-table :is(th,td):last-child:not([colspan]){display:none!important}.page-body{margin:0!important}.ops-grid{display:block}.ld-scroll{overflow:visible}.ld-card{break-inside:avoid}.ld-table{white-space:normal}}

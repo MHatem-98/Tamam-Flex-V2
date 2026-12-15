@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Cost Calculation | Tamam Flex</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/flex-pages.css">
+    <link rel="stylesheet" href="assets/css/calculation.css">
+</head>
+
+<body class="flex-app costs-profitability-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid for-light"
+                                src="../assets/images/logo/logo_dark.png" alt="Tamam Flex"><img
+                                class="img-fluid for-dark" src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    </div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <div class="sidebar-wrapper" data-layout="stroke-svg">
+                <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    <div class="toggle-sidebar"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"></i></div>
+                </div>
+                <div class="logo-icon-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a></div>
+                <nav class="sidebar-main">
+                    <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                    <div id="sidebar-menu">
+                        <ul class="sidebar-links" id="simple-bar">
+                            <li class="back-btn"><a href="../index.html"><img class="img-fluid"
+                                        src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                                <div class="mobile-back text-end"><span>Back</span><i
+                                        class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                            </li>
+                            <li class="sidebar-main-title">
+                                <div>
+                                    <h6>Workspace</h6>
+                                </div>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-rocket fill-icon"
+                                        aria-hidden="true"></i><span>Workspace</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../index.html">Dashboard</a></li>
+                                    <li><a href="../projects.html">Projects</a></li>
+                                    <li><a href="../add-project.html">Add Project</a></li>
+                                    <li><a href="../project-details.html">Project Details</a></li>
+                                    <li><a href="../tasks.html">Tasks</a></li>
+                                    <li><a href="../add-task.html">Add Task</a></li>
+                                    <li><a href="../task-details.html">Task Details</a></li>
+                                    <li><a href="../create-project.html">Task Assignment</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-users stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-users fill-icon"
+                                        aria-hidden="true"></i><span>Workforce</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../workers.html">Workers</a></li>
+                                    <li><a href="../add-worker.html">Add Worker</a></li>
+                                    <li><a href="../worker-details.html">Worker Details</a></li>
+                                    <li><a href="../worker-time-distribution.html">Worker Time Distribution</a></li>
+                                    <li><a href="../present-absent.html">Attendance</a></li>
+                                    <li><a href="../groups.html">Work Groups</a></li>
+                                    <li><a href="../add-group.html">Add Group</a></li>
+                                    <li><a href="../schedules.html">Work Schedules</a></li>
+                                    <li><a href="../add-schedule.html">Add Schedule</a></li>
+                                    <li><a href="../attendance-policies.html">Attendance Policies</a></li>
+                                    <li><a href="../add-attendance-policy.html">Add Attendance Policy</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-file-contract stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-file-contract fill-icon"
+                                        aria-hidden="true"></i><span>Contracts &amp; Setup</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../contracts.html">Contracts</a></li>
+                                    <li><a href="../add-contract.html">Add Contract</a></li>
+                                    <li><a href="../payment-terms.html">Payment Terms</a></li>
+                                    <li><a href="../add-payment-term.html">Add Payment Term</a></li>
+                                    <li><a href="../roles.html">Roles</a></li>
+                                    <li><a href="../add-role.html">Add Role</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-money-check-dollar fill-icon"
+                                        aria-hidden="true"></i><span>Payroll</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../payroll-periods.html">Payroll Periods</a></li>
+                                    <li><a href="../add-payroll-period.html">Add Payroll Period</a></li>
+                                    <li><a href="../payroll-cycles.html">Payroll Cycles</a></li>
+                                    <li><a href="../add-payroll-cycle.html">Add Payroll Cycle</a></li>
+                                    <li><a href="../payroll-policies.html">Payroll Policies</a></li>
+                                    <li><a href="../add-payroll-policy.html">Add Payroll Policy</a></li>
+                                    <li><a href="../payroll-calculation.html">Payroll Calculation</a></li>
+                                    <li><a href="../payroll-review.html">Payroll Review</a></li>
+                                    <li><a href="../payroll-approval.html">Payroll Approval</a></li>
+                                    <li><a href="../payroll-details.html">Payroll Details</a></li>
+                                    <li><a href="../payroll-employee-details.html">Employee Payroll Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title"
+                                    href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon"
+                                        aria-hidden="true"></i><span>Costs &amp; Profitability</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../costs-profitability/index.html">Cost Overview</a></li>
+                                    <li><a href="../costs-profitability/project-cost-setup.html">Project Cost Setup</a>
+                                    </li>
+                                    <li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li>
+                                    <li><a href="../costs-profitability/project-cost-calculation.html">Project Cost
+                                            Calculation</a></li><li><a href="../costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="../costs-profitability/operating-expenses.html">Operating Expenses &amp; Invoices</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav"
+                                    href="../settings.html"><i class="fa-solid fa-gear stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon"
+                                        aria-hidden="true"></i><span>Settings</span></a></li>
+                        </ul>
+
+                        <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </nav>
+            </div>
+            <main class="page-body calc-page" dir="ltr">
+                <header class="cc-header">
+                    <div>
+                        <h1><i class="fa-solid fa-calculator"></i> Project Cost Calculation</h1>
+                        <p>Calculate labor, materials, transport, and the proposed selling price.</p>
+                    </div><div><a class="cc-button" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back</a> <a class="cc-button" href="labor-cost-distribution.html">Labor distribution <i class="fa-solid fa-arrow-right"></i></a></div>
+                </header>
+                <section class="cc-project">
+                    <div><img src="../assets/images/tasks/image%201.png" alt="Project"><span><strong>Commercial Complex
+                                Development</strong><small>PRJ-014 · In progress</small></span></div>
+                    <div><i class="fa-regular fa-calendar"></i><span>Period<strong>Aug 10 – Dec 25, 2026</strong></span>
+                    </div>
+                    <div><i class="fa-regular fa-user"></i><span>Client<strong>Riyadh Development
+                                Company</strong></span></div>
+                </section>
+                <nav class="cc-nav"><a class="active" href="#calculationSettings"><i class="fa-solid fa-gear"></i>
+                        Calculation settings</a><a href="#calculationSettings">Calculation inputs</a><a
+                        href="#taskCostDetails">Cost details</a><a href="#estimatedCostSummary">Cost summary</a></nav>
+                <section class="cc-settings" id="calculationSettings"><label><span class="cc-setting-title"><i
+                                class="fa-regular fa-file-lines"></i> Contract type</span><select id="ccContract">
+                            <option>Mixed (labor + materials)</option>
+                            <option>Labor only</option>
+                            <option>Materials only</option>
+                        </select></label><label><span class="cc-setting-title"><i class="fa-solid fa-bullseye"></i>
+                            Target profit (%)</span><span class="cc-stepper"><button type="button" id="ccProfitDown"
+                                aria-label="Decrease profit">−</button><input id="ccProfit" type="number" value="15"
+                                min="0" max="100" step="0.5" aria-label="Target profit percentage"><span
+                                class="cc-percent-symbol">%</span><button type="button" id="ccProfitUp"
+                                aria-label="Increase profit">+</button></span></label>
+                    <fieldset>
+                        <legend><i class="fa-solid fa-truck"></i> Transport treatment</legend><label><input type="radio"
+                                name="ccTransport" value="included" checked> Include with materials</label><label><input
+                                type="radio" name="ccTransport" value="separate"> Calculate separately</label>
+                    </fieldset>
+                    <div class="cc-percentages"><span class="cc-setting-title"><i class="fa-solid fa-sitemap"></i>
+                            Supervision &amp; administration</span><label><span>Field supervision</span><span class="cc-rate-input"><input type="number"
+                                id="ccSupervision" min="0" max="100" step="0.5" value="5" aria-label="Field supervision percentage"><span aria-hidden="true">%</span></span></label><label><span>General
+                            administration</span><span class="cc-rate-input"><input type="number" id="ccAdministration" min="0" max="100" step="0.5"
+                                value="3" aria-label="General administration percentage"><span aria-hidden="true">%</span></span></label></div><label><span class="cc-setting-title"><i
+                                class="fa-solid fa-users"></i> Labor allocation</span><select id="ccAllocation">
+                            <option>By execution hours</option>
+                            <option>By worker count</option>
+                        </select></label>
+                </section>
+                <div class="cc-layout">
+                    <aside class="cc-panel" id="estimatedCostSummary">
+                        <h2><i class="fa-solid fa-layer-group"></i> Estimated cost summary</h2>
+                        <div class="cc-line"><span>Labor cost</span><strong id="ccLabor">74,000 SAR</strong></div>
+                        <div class="cc-line"><span>Materials cost</span><strong id="ccMaterials">88,000 SAR</strong>
+                        </div>
+                        <div class="cc-line"><span>Transport cost</span><strong id="ccTransportTotal">18,000
+                                SAR</strong></div>
+                        <div class="cc-line cc-blue"><span>Direct costs</span><strong id="ccDirect">180,000 SAR</strong>
+                        </div>
+                        <div class="cc-line"><span>Field supervision</span><strong id="ccSupervisionTotal">9,000
+                                SAR</strong></div>
+                        <div class="cc-line"><span>General administration</span><strong id="ccAdministrationTotal">5,400
+                                SAR</strong></div>
+                        <div class="cc-line cc-blue"><span>Total cost</span><strong id="ccTotal">194,400 SAR</strong>
+                        </div>
+                        <div class="cc-line"><span>Profit markup</span><strong id="ccProfitTotal">29,160 SAR</strong>
+                        </div>
+                        <div class="cc-line cc-green"><span>Proposed selling price</span><strong id="ccPrice">223,560
+                                SAR</strong></div>
+                    </aside>
+                    <div class="cc-main">
+                        <section class="cc-panel" id="taskCostDetails">
+                            <div class="cc-panel-head">
+                                <h2><i class="fa-solid fa-list"></i> Task cost details</h2>
+                                <div class="cc-table-tools"><label class="cc-toggle"><input type="checkbox"
+                                            id="ccShowMaterials" role="switch" checked><span>Show material
+                                            details</span></label><label class="cc-view-label"><span>View
+                                            by</span><select id="ccViewMode">
+                                            <option value="all">Tasks and subtasks</option>
+                                            <option value="parents">Tasks only</option>
+                                        </select></label><button type="button" class="cc-button primary"
+                                        id="ccAddItem"><i class="fa-solid fa-plus"></i> Add item</button></div>
+                            </div>
+                            <div class="cc-scroll">
+                                <table class="cc-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Task / subtask</th>
+                                            <th>Labor (SAR)</th>
+                                            <th class="cc-material">Materials (SAR)</th>
+                                            <th>Transport (SAR)</th>
+                                            <th>Total (SAR)</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="cc-parent">
+                                            <td><button type="button" class="cc-expand" aria-expanded="true"
+                                                    data-group="ccConcrete"><i
+                                                        class="fa-solid fa-chevron-down"></i><span
+                                                        class="visually-hidden">Toggle concrete subtasks</span></button>
+                                                Concrete works</td>
+                                            <td>30,000</td>
+                                            <td class="cc-material">42,000</td>
+                                            <td>8,000</td>
+                                            <td>80,000</td>
+                                            <td>—</td>
+                                        </tr>
+                                        <tr data-parent="ccConcrete">
+                                            <td>1.1 &nbsp; Foundation pouring</td>
+                                            <td>18,000</td>
+                                            <td class="cc-material">26,000</td>
+                                            <td>4,000</td>
+                                            <td>48,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Foundation pouring"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Foundation pouring"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                        <tr data-parent="ccConcrete">
+                                            <td>1.2 &nbsp; Column pouring</td>
+                                            <td>12,000</td>
+                                            <td class="cc-material">16,000</td>
+                                            <td>4,000</td>
+                                            <td>32,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Column pouring"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Column pouring"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                        <tr class="cc-parent">
+                                            <td><button type="button" class="cc-expand" aria-expanded="true"
+                                                    data-group="ccSteel"><i class="fa-solid fa-chevron-down"></i><span
+                                                        class="visually-hidden">Toggle steel subtasks</span></button>
+                                                Steel structure</td>
+                                            <td>26,000</td>
+                                            <td class="cc-material">28,000</td>
+                                            <td>6,000</td>
+                                            <td>60,000</td>
+                                            <td>—</td>
+                                        </tr>
+                                        <tr data-parent="ccSteel">
+                                            <td>2.1 &nbsp; Structure installation</td>
+                                            <td>15,000</td>
+                                            <td class="cc-material">18,000</td>
+                                            <td>3,000</td>
+                                            <td>36,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Structure installation"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Structure installation"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                        <tr data-parent="ccSteel">
+                                            <td>2.2 &nbsp; Steel materials</td>
+                                            <td>11,000</td>
+                                            <td class="cc-material">10,000</td>
+                                            <td>3,000</td>
+                                            <td>24,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Steel materials"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Steel materials"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                        <tr class="cc-parent">
+                                            <td><button type="button" class="cc-expand" aria-expanded="true"
+                                                    data-group="ccFinish"><i class="fa-solid fa-chevron-down"></i><span
+                                                        class="visually-hidden">Toggle finishing
+                                                        subtasks</span></button> Finishing works</td>
+                                            <td>18,000</td>
+                                            <td class="cc-material">18,000</td>
+                                            <td>4,000</td>
+                                            <td>40,000</td>
+                                            <td>—</td>
+                                        </tr>
+                                        <tr data-parent="ccFinish">
+                                            <td>3.1 &nbsp; Painting works</td>
+                                            <td>10,000</td>
+                                            <td class="cc-material">10,000</td>
+                                            <td>2,000</td>
+                                            <td>22,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Painting works"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Painting works"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                        <tr data-parent="ccFinish">
+                                            <td>3.2 &nbsp; Painting materials</td>
+                                            <td>8,000</td>
+                                            <td class="cc-material">8,000</td>
+                                            <td>2,000</td>
+                                            <td>18,000</td>
+                                            <td class="cc-row-actions"><button type="button" data-edit-cost aria-label="Edit Painting materials"><i class="fa-regular fa-pen-to-square"></i></button><button type="button" data-delete-cost aria-label="Delete Painting materials"><i class="fa-regular fa-trash-can"></i></button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div id="ccEditForm" class="cc-form" hidden><h3>Edit cost item</h3><div class="cc-form-grid"><label>Task name<input id="ccEditName"></label><label>Labor (SAR)<input id="ccEditLabor" type="number" min="0" step="0.01"></label><label>Materials (SAR)<input id="ccEditMaterials" type="number" min="0" step="0.01"></label><label>Transport (SAR)<input id="ccEditTransport" type="number" min="0" step="0.01"></label></div><button type="button" class="cc-button primary" id="ccApplyEdit">Save changes</button><button type="button" class="cc-button" id="ccCancelEdit">Cancel</button></div>
+                            <div id="ccItemForm" class="cc-form" hidden>
+                                <h3>Add cost item</h3>
+                                <div class="cc-form-grid"><label>Task name<input id="ccItemName"></label><label>Labor
+                                        (SAR)<input id="ccItemLabor" type="number" min="0"
+                                            value="0"></label><label>Materials (SAR)<input id="ccItemMaterials"
+                                            type="number" min="0" value="0"></label><label>Transport (SAR)<input
+                                            id="ccItemTransport" type="number" min="0" value="0"></label></div><button
+                                    type="button" class="cc-button primary" id="ccSaveItem">Add</button><button
+                                    type="button" class="cc-button" id="ccCancelItem">Cancel</button>
+                            </div>
+                        </section>
+                        <section class="cc-panel cc-adjustments">
+                            <div class="cc-panel-head">
+                                <div>
+                                    <h2><i class="fa-solid fa-arrow-right-arrow-left"></i> Material adjustments during
+                                        execution</h2>
+                                </div>
+                                <div><button type="button" class="cc-button cc-add-material"
+                                        data-adjustment="addition"><i class="fa-solid fa-plus"></i> Add
+                                        material</button><button type="button" class="cc-button cc-remove-material"
+                                        data-adjustment="removal"><i class="fa-solid fa-minus"></i> Remove
+                                        material</button></div>
+                            </div>
+                            <div class="cc-scroll">
+                                <table class="cc-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date</th>
+                                            <th>Description</th>
+                                            <th>Material</th>
+                                            <th>Quantity</th>
+                                            <th>Cost (SAR)</th>
+                                            <th>Effect</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="ccAdjustments">
+                                        <tr>
+                                            <td>Nov 20, 2026</td>
+                                            <td>Additional quantity</td>
+                                            <td>Reinforcing steel</td>
+                                            <td>5 tons</td>
+                                            <td class="cc-positive">+12,500</td>
+                                            <td><span class="cc-effect-badge increase"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Increase</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Dec 01, 2026</td>
+                                            <td>Unused quantity</td>
+                                            <td>Cement</td>
+                                            <td>200 bags</td>
+                                            <td class="cc-negative">−1,600</td>
+                                            <td><span class="cc-effect-badge decrease"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Decrease</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div id="ccAdjustmentForm" class="cc-form" hidden>
+                                <h3 id="ccAdjustmentTitle">Add material</h3>
+                                <div class="cc-form-grid"><label>Date<input type="date"
+                                            id="ccAdjustmentDate"></label><label>Description<input
+                                            id="ccAdjustmentDescription"></label><label>Material<input
+                                            id="ccAdjustmentMaterial"></label><label>Quantity<input
+                                            id="ccAdjustmentQuantity"></label><label>Amount (SAR)<input type="number"
+                                            min="0" id="ccAdjustmentAmount"></label></div><button type="button"
+                                    class="cc-button primary" id="ccSaveAdjustment">Add adjustment</button><button
+                                    type="button" class="cc-button" id="ccCancelAdjustment">Cancel</button>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+                <footer class="cc-footer"><button type="button" id="ccRecalculate" class="cc-button"><i
+                            class="fa-solid fa-rotate"></i> Recalculate</button><button type="button" id="ccSaveDraft"
+                        class="cc-button"><i class="fa-regular fa-floppy-disk"></i> Save draft</button><button
+                        type="button" class="cc-button primary" disabled title="Approval service is not connected"><i
+                            class="fa-solid fa-check"></i> Approve cost</button></footer>
+                <p id="ccFeedback" role="status" aria-live="polite"></p>
+            </main>
+
+
+
+
+        </div>
+    </div>
+    <script src="assets/js/calculation.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/scrollbar/simplebar.js"></script>
+    <script src="../assets/js/scrollbar/custom.js"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

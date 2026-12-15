@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Labor Cost Distribution | Tamam Flex</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/flex-pages.css">
+    <link rel="stylesheet" href="assets/css/labor.css">
+</head>
+
+<body class="flex-app costs-profitability-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid for-light"
+                                src="../assets/images/logo/logo_dark.png" alt="Tamam Flex"><img
+                                class="img-fluid for-dark" src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    </div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <div class="sidebar-wrapper" data-layout="stroke-svg">
+                <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    <div class="toggle-sidebar"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"></i></div>
+                </div>
+                <div class="logo-icon-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a></div>
+                <nav class="sidebar-main">
+                    <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                    <div id="sidebar-menu">
+                        <ul class="sidebar-links" id="simple-bar">
+                            <li class="back-btn"><a href="../index.html"><img class="img-fluid"
+                                        src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                                <div class="mobile-back text-end"><span>Back</span><i
+                                        class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                            </li>
+                            <li class="sidebar-main-title">
+                                <div>
+                                    <h6>Workspace</h6>
+                                </div>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-rocket fill-icon"
+                                        aria-hidden="true"></i><span>Workspace</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../index.html">Dashboard</a></li>
+                                    <li><a href="../projects.html">Projects</a></li>
+                                    <li><a href="../add-project.html">Add Project</a></li>
+                                    <li><a href="../project-details.html">Project Details</a></li>
+                                    <li><a href="../tasks.html">Tasks</a></li>
+                                    <li><a href="../add-task.html">Add Task</a></li>
+                                    <li><a href="../task-details.html">Task Details</a></li>
+                                    <li><a href="../create-project.html">Task Assignment</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-users stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-users fill-icon"
+                                        aria-hidden="true"></i><span>Workforce</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../workers.html">Workers</a></li>
+                                    <li><a href="../add-worker.html">Add Worker</a></li>
+                                    <li><a href="../worker-details.html">Worker Details</a></li>
+                                    <li><a href="../worker-time-distribution.html">Worker Time Distribution</a></li>
+                                    <li><a href="../present-absent.html">Attendance</a></li>
+                                    <li><a href="../groups.html">Work Groups</a></li>
+                                    <li><a href="../add-group.html">Add Group</a></li>
+                                    <li><a href="../schedules.html">Work Schedules</a></li>
+                                    <li><a href="../add-schedule.html">Add Schedule</a></li>
+                                    <li><a href="../attendance-policies.html">Attendance Policies</a></li>
+                                    <li><a href="../add-attendance-policy.html">Add Attendance Policy</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-file-contract stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-file-contract fill-icon"
+                                        aria-hidden="true"></i><span>Contracts &amp; Setup</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../contracts.html">Contracts</a></li>
+                                    <li><a href="../add-contract.html">Add Contract</a></li>
+                                    <li><a href="../payment-terms.html">Payment Terms</a></li>
+                                    <li><a href="../add-payment-term.html">Add Payment Term</a></li>
+                                    <li><a href="../roles.html">Roles</a></li>
+                                    <li><a href="../add-role.html">Add Role</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-money-check-dollar fill-icon"
+                                        aria-hidden="true"></i><span>Payroll</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../payroll-periods.html">Payroll Periods</a></li>
+                                    <li><a href="../add-payroll-period.html">Add Payroll Period</a></li>
+                                    <li><a href="../payroll-cycles.html">Payroll Cycles</a></li>
+                                    <li><a href="../add-payroll-cycle.html">Add Payroll Cycle</a></li>
+                                    <li><a href="../payroll-policies.html">Payroll Policies</a></li>
+                                    <li><a href="../add-payroll-policy.html">Add Payroll Policy</a></li>
+                                    <li><a href="../payroll-calculation.html">Payroll Calculation</a></li>
+                                    <li><a href="../payroll-review.html">Payroll Review</a></li>
+                                    <li><a href="../payroll-approval.html">Payroll Approval</a></li>
+                                    <li><a href="../payroll-details.html">Payroll Details</a></li>
+                                    <li><a href="../payroll-employee-details.html">Employee Payroll Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title"
+                                    href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon"
+                                        aria-hidden="true"></i><span>Costs &amp; Profitability</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../costs-profitability/index.html">Cost Overview</a></li>
+                                    <li><a href="../costs-profitability/project-cost-setup.html">Project Cost Setup</a>
+                                    </li>
+                                    <li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li>
+                                    <li><a href="../costs-profitability/project-cost-calculation.html">Project Cost
+                                            Calculation</a></li><li><a href="../costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="../costs-profitability/operating-expenses.html">Operating Expenses &amp; Invoices</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav"
+                                    href="../settings.html"><i class="fa-solid fa-gear stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon"
+                                        aria-hidden="true"></i><span>Settings</span></a></li>
+                        </ul>
+
+                        <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </nav>
+            </div>
+            <main class="page-body ld-page" dir="ltr"><header class="ld-header"><div><h1><i class="fa-solid fa-calculator"></i> Labor Cost Distribution</h1><p>Distribute labor hours across projects and tasks to calculate labor costs.</p></div><a class="ld-button" href="project-cost-calculation.html"><i class="fa-solid fa-arrow-left"></i> Back</a></header>
+<section class="ld-project"><div><i class="fa-regular fa-user"></i><span>Client<strong>Riyadh Development Company</strong></span></div><div><i class="fa-regular fa-calendar"></i><span>Period<strong>Aug 10 – Dec 25, 2026</strong></span></div><div><i class="fa-regular fa-circle-play"></i><span>Project status<strong class="ld-green">In progress</strong></span></div><div class="ld-project-name"><img src="../assets/images/tasks/image%201.png" alt="Project"><span>Commercial Complex Development<strong>PRJ-014</strong></span></div></section>
+<section class="ld-metrics"><article><i class="fa-solid fa-users"></i><span>Workers</span><strong>25 <small>workers</small></strong></article><article><i class="fa-regular fa-calendar-check"></i><span>Total attendance hours</span><strong>2,000 <small>hours</small></strong></article><article><i class="fa-regular fa-clock"></i><span>Allocated execution hours</span><strong>1,840 <small>hours</small></strong></article><article><i class="fa-solid fa-user-check"></i><span>Allocated labor cost</span><strong>110,000 <small>SAR</small></strong></article></section>
+<div class="ld-layout"><aside class="ld-side"><section class="ld-card"><h2><i class="fa-solid fa-gear"></i> Labor hour allocation rules</h2><fieldset><legend><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Allocation method</legend><label><input type="radio" name="allocationMethod" checked> Actual execution hours</label><label><input type="radio" name="allocationMethod"> Manual allocation (percentage or hours)</label><label><input type="radio" name="allocationMethod"> Automatic by assigned tasks</label></fieldset><fieldset><legend><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Allocation scope</legend><label><input type="checkbox" checked> Project level</label><label><input type="checkbox" checked> Task level</label><label><input type="checkbox" checked> Subtask level</label></fieldset></section><section class="ld-card ld-alert"><h2><i class="fa-solid fa-triangle-exclamation"></i> Unallocated hours</h2><strong>160 hours</strong><p>Out of 2,000 attendance hours (8.0%)</p><a class="ld-button" href="#laborDistributionTable">View hour details <i class="fa-solid fa-arrow-right"></i></a></section></aside>
+<div class="ld-main"><section class="ld-card"><nav class="ld-tabs" role="tablist" aria-label="Distribution view"><button type="button" role="tab" aria-selected="true" data-labor-tab="workers"><i class="fa-regular fa-user" aria-hidden="true"></i> By worker</button><button type="button" role="tab" aria-selected="false" data-labor-tab="tasks"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> By task</button><button type="button" role="tab" aria-selected="false" data-labor-tab="projects"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> By project</button></nav><div class="ld-filters"><label><span class="visually-hidden">Project</span><select id="ldProjectFilter"><option value="">All projects</option><option value="PRJ-014">PRJ-014</option><option value="PRJ-015">PRJ-015</option><option value="PRJ-016">PRJ-016</option></select></label><label><span class="visually-hidden">Task</span><select id="ldTaskFilter"><option value="">All tasks</option><option>Structure works</option><option>Foundation reinforcement</option><option>Interior painting</option><option>Exterior painting</option><option>Electrical wiring</option><option>Distribution boards</option></select></label><label><span class="visually-hidden">Group</span><select id="ldGroupFilter"><option value="">All groups</option><option>Structure</option><option>Painting</option><option>Electrical</option></select></label><button class="ld-button" type="button" id="ldClear"><i class="fa-solid fa-filter"></i> Clear filters</button></div><div id="ldWorkers" role="tabpanel"><div class="ld-scroll"><table class="ld-table" id="laborDistributionTable"><thead><tr><th>Worker</th><th>Group</th><th>Attendance (h)</th><th>Allocated (h)</th><th>Project / task</th><th>Cost (SAR)</th><th>Actions</th></tr></thead><tbody><tr class="ld-parent" data-group="Structure"><td><button type="button" class="ld-expand" data-group="worker1" aria-expanded="true" aria-label="Toggle Ali Hussein's allocations"><i class="fa-solid fa-chevron-down"></i></button> <i class="fa-regular fa-user" aria-hidden="true"></i> Ali Hussein</td><td><span class="ld-tag">Structure</span></td><td>80</td><td>80</td><td>—</td><td>4,800</td><td>—</td></tr><tr data-parent="worker1" data-group="Structure" data-project="PRJ-014" data-task="Structure works"><td></td><td></td><td>—</td><td>40</td><td>PRJ-014 / Structure works</td><td>2,400</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr><tr data-parent="worker1" data-group="Structure" data-project="PRJ-015" data-task="Foundation reinforcement"><td></td><td></td><td>—</td><td>40</td><td>PRJ-015 / Foundation reinforcement</td><td>2,400</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr><tr class="ld-parent" data-group="Painting"><td><button type="button" class="ld-expand" data-group="worker2" aria-expanded="true" aria-label="Toggle Mohammed Saeed's allocations"><i class="fa-solid fa-chevron-down"></i></button> <i class="fa-regular fa-user" aria-hidden="true"></i> Mohammed Saeed</td><td><span class="ld-tag">Painting</span></td><td>72</td><td>64</td><td>—</td><td>3,840</td><td>—</td></tr><tr data-parent="worker2" data-group="Painting" data-project="PRJ-014" data-task="Interior painting"><td></td><td></td><td>—</td><td>40</td><td>PRJ-014 / Interior painting</td><td>2,400</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr><tr data-parent="worker2" data-group="Painting" data-project="PRJ-014" data-task="Exterior painting"><td></td><td></td><td>—</td><td>24</td><td>PRJ-014 / Exterior painting</td><td>1,440</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr><tr class="ld-parent" data-group="Electrical"><td><button type="button" class="ld-expand" data-group="worker3" aria-expanded="true" aria-label="Toggle Khalid Ibrahim's allocations"><i class="fa-solid fa-chevron-down"></i></button> <i class="fa-regular fa-user" aria-hidden="true"></i> Khalid Ibrahim</td><td><span class="ld-tag">Electrical</span></td><td>80</td><td>56</td><td>—</td><td>4,480</td><td>—</td></tr><tr data-parent="worker3" data-group="Electrical" data-project="PRJ-014" data-task="Electrical wiring"><td></td><td></td><td>—</td><td>28</td><td>PRJ-014 / Electrical wiring</td><td>2,240</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr><tr data-parent="worker3" data-group="Electrical" data-project="PRJ-016" data-task="Distribution boards"><td></td><td></td><td>—</td><td>28</td><td>PRJ-016 / Distribution boards</td><td>2,240</td><td class="ld-row-actions"><button type="button" data-ld-edit aria-label="Edit allocation"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></button><button type="button" data-ld-delete aria-label="Delete allocation"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></button></td></tr></tbody></table></div><p id="ldEmpty" hidden>No allocations match the selected filters.</p><div class="ld-edit-form" id="ldEditForm" hidden><h3>Edit allocation</h3><div class="ld-edit-fields"><label>Allocated hours<input id="ldEditHours" type="number" min="0" step="0.1"></label><label>Labor cost (SAR)<input id="ldEditCost" type="number" min="0" step="0.01"></label></div><button type="button" class="ld-button primary" id="ldApplyEdit">Save changes</button> <button type="button" class="ld-button" id="ldCancelEdit">Cancel</button></div></div><div id="ldTasks" class="ld-tab-panel" role="tabpanel" hidden><table class="ld-table"><thead><tr><th>Task</th><th>Project</th><th>Hours</th><th>Cost (SAR)</th></tr></thead><tbody><tr><td>Structure works</td><td>PRJ-014</td><td>40</td><td>2,400</td></tr><tr><td>Interior painting</td><td>PRJ-014</td><td>40</td><td>2,400</td></tr><tr><td>Electrical wiring</td><td>PRJ-014</td><td>28</td><td>2,240</td></tr></tbody></table></div><div id="ldProjects" class="ld-tab-panel" role="tabpanel" hidden><table class="ld-table"><thead><tr><th>Project</th><th>Labor cost (SAR)</th><th>Share</th></tr></thead><tbody><tr><td>PRJ-014 and others</td><td>55,000</td><td>50.0%</td></tr><tr><td>PRJ-015</td><td>28,000</td><td>25.5%</td></tr><tr><td>PRJ-016</td><td>20,000</td><td>18.2%</td></tr><tr><td>Other</td><td>7,000</td><td>6.3%</td></tr></tbody></table></div></section>
+<div class="ld-bottom"><section class="ld-card"><h2><i class="fa-solid fa-bullseye"></i> Allocation totals</h2><div class="ld-totals"><div><span>Labor cost</span><strong>110,000 SAR</strong></div><div><span>Execution hours</span><strong>1,840 hours</strong></div><div><span>Allocation rate</span><strong>92.0%</strong></div></div></section><section class="ld-card"><h2><i class="fa-solid fa-chart-pie"></i> Labor cost by project</h2><div class="ld-chart-layout"><div class="ld-donut"><div id="ldDonut"></div><div class="ld-center"><strong>110,000</strong><span>SAR<br>Labor cost</span></div></div><ul><li><i style="background:#1268e8"></i>PRJ-014 and others <b>50.0%</b><strong>55,000</strong></li><li><i style="background:#a451e7"></i>PRJ-015 <b>25.5%</b><strong>28,000</strong></li><li><i style="background:#ffa500"></i>PRJ-016 <b>18.2%</b><strong>20,000</strong></li><li><i style="background:#08a843"></i>Other <b>6.3%</b><strong>7,000</strong></li></ul></div></section></div><footer class="ld-footer"><button type="button" class="ld-button" id="ldExport"><i class="fa-solid fa-download"></i> Export CSV</button><button type="button" class="ld-button" id="ldSave"><i class="fa-regular fa-floppy-disk"></i> Save draft</button><button type="button" class="ld-button primary" disabled title="Approval service is not connected"><i class="fa-regular fa-circle-check"></i> Approve allocation</button></footer><p id="ldFeedback" role="status" aria-live="polite"></p></div></div></main>
+
+
+
+
+
+        </div>
+    </div>
+    <script src="../assets/js/chart/apex-chart/apex-chart.js"></script><script src="assets/js/labor.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/scrollbar/simplebar.js"></script>
+    <script src="../assets/js/scrollbar/custom.js"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>

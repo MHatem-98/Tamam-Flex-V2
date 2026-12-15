@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Operating Expenses &amp; Invoices | Tamam Flex</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/flex-pages.css">
+    <link rel="stylesheet" href="assets/css/labor.css">
+    <link rel="stylesheet" href="assets/css/operations.css"></head>
+
+<body class="flex-app costs-profitability-page">
+    <div class="page-wrapper compact-wrapper" id="pageWrapper">
+        <div class="page-header">
+            <div class="header-wrapper row m-0">
+                <form class="form-inline search-full col" action="#">
+                    <div class="form-group w-100"><input class="form-control-plaintext w-100" type="search"
+                            placeholder="Search ..."></div>
+                </form>
+                <div class="header-logo-wrapper col-auto p-0">
+                    <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid for-light"
+                                src="../assets/images/logo/logo_dark.png" alt="Tamam Flex"><img
+                                class="img-fluid for-dark" src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    </div>
+                    <div class="toggle-sidebar" id="menuToggle"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle txt-secondary"></i></div>
+                </div>
+                <div class="left-header col-xxl-5 col-xl-6 col-lg-5 col-md-4 col-sm-3 p-0">
+                    <div><a class="toggle-sidebar" href="#"><i class="fa-solid fa-table-cells-large icli"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <h4 class="f-w-600">Welcome back!</h4>
+                        </div>
+                    </div>
+                    <div class="welcome-content d-xl-block d-none"><span>Here's what's happening today.</span></div>
+                </div>
+                <div class="nav-right col-xxl-7 col-xl-6 col-md-7 col-8 pull-right right-header p-0 ms-auto">
+                    <ul class="nav-menus">
+                        <li class="d-md-block d-none">
+                            <div class="form search-form mb-0">
+                                <div class="input-group"><span class="input-icon"><i
+                                            class="fa-solid fa-magnifying-glass"></i><input class="w-100" type="search"
+                                            placeholder="Search"></span></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mode"><i class="fa-solid fa-moon moon"></i></div>
+                        </li>
+                        <li class="onhover-dropdown notification-down">
+                            <div class="notification-box"><i class="fa-solid fa-bell"></i><span
+                                    class="badge rounded-pill badge-secondary">4</span></div>
+                        </li>
+                        <li class="profile-nav onhover-dropdown">
+                            <div class="media profile-media">
+                                <div class="media-body d-xxl-block d-none box-col-none">
+                                    <div class="d-flex align-items-center gap-2"><span>Alex Mora</span><i
+                                            class="fa-solid fa-angle-down"></i></div>
+                                    <p class="mb-0 font-roboto">Admin</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-body-wrapper">
+            <div class="sidebar-wrapper" data-layout="stroke-svg">
+                <div class="logo-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo.png" alt="Tamam Flex"></a>
+                    <div class="toggle-sidebar"><i
+                            class="fa-solid fa-bars status_toggle middle sidebar-toggle fs-3 txt-secondary"></i></div>
+                </div>
+                <div class="logo-icon-wrapper"><a href="../index.html"><img class="img-fluid"
+                            src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a></div>
+                <nav class="sidebar-main">
+                    <div class="left-arrow" id="left-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                    <div id="sidebar-menu">
+                        <ul class="sidebar-links" id="simple-bar">
+                            <li class="back-btn"><a href="../index.html"><img class="img-fluid"
+                                        src="../assets/images/logo/logo-icon.png" alt="Tamam Flex"></a>
+                                <div class="mobile-back text-end"><span>Back</span><i
+                                        class="fa-solid fa-angle-right ps-2" aria-hidden="true"></i></div>
+                            </li>
+                            <li class="sidebar-main-title">
+                                <div>
+                                    <h6>Workspace</h6>
+                                </div>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-rocket stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-rocket fill-icon"
+                                        aria-hidden="true"></i><span>Workspace</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../index.html">Dashboard</a></li>
+                                    <li><a href="../projects.html">Projects</a></li>
+                                    <li><a href="../add-project.html">Add Project</a></li>
+                                    <li><a href="../project-details.html">Project Details</a></li>
+                                    <li><a href="../tasks.html">Tasks</a></li>
+                                    <li><a href="../add-task.html">Add Task</a></li>
+                                    <li><a href="../task-details.html">Task Details</a></li>
+                                    <li><a href="../create-project.html">Task Assignment</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-users stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-users fill-icon"
+                                        aria-hidden="true"></i><span>Workforce</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../workers.html">Workers</a></li>
+                                    <li><a href="../add-worker.html">Add Worker</a></li>
+                                    <li><a href="../worker-details.html">Worker Details</a></li>
+                                    <li><a href="../worker-time-distribution.html">Worker Time Distribution</a></li>
+                                    <li><a href="../present-absent.html">Attendance</a></li>
+                                    <li><a href="../groups.html">Work Groups</a></li>
+                                    <li><a href="../add-group.html">Add Group</a></li>
+                                    <li><a href="../schedules.html">Work Schedules</a></li>
+                                    <li><a href="../add-schedule.html">Add Schedule</a></li>
+                                    <li><a href="../attendance-policies.html">Attendance Policies</a></li>
+                                    <li><a href="../add-attendance-policy.html">Add Attendance Policy</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-file-contract stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-file-contract fill-icon"
+                                        aria-hidden="true"></i><span>Contracts &amp; Setup</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../contracts.html">Contracts</a></li>
+                                    <li><a href="../add-contract.html">Add Contract</a></li>
+                                    <li><a href="../payment-terms.html">Payment Terms</a></li>
+                                    <li><a href="../add-payment-term.html">Add Payment Term</a></li>
+                                    <li><a href="../roles.html">Roles</a></li>
+                                    <li><a href="../add-role.html">Add Role</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i
+                                        class="fa-solid fa-money-check-dollar stroke-icon" aria-hidden="true"></i><i
+                                        class="fa-solid fa-money-check-dollar fill-icon"
+                                        aria-hidden="true"></i><span>Payroll</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../payroll-periods.html">Payroll Periods</a></li>
+                                    <li><a href="../add-payroll-period.html">Add Payroll Period</a></li>
+                                    <li><a href="../payroll-cycles.html">Payroll Cycles</a></li>
+                                    <li><a href="../add-payroll-cycle.html">Add Payroll Cycle</a></li>
+                                    <li><a href="../payroll-policies.html">Payroll Policies</a></li>
+                                    <li><a href="../add-payroll-policy.html">Add Payroll Policy</a></li>
+                                    <li><a href="../payroll-calculation.html">Payroll Calculation</a></li>
+                                    <li><a href="../payroll-review.html">Payroll Review</a></li>
+                                    <li><a href="../payroll-approval.html">Payroll Approval</a></li>
+                                    <li><a href="../payroll-details.html">Payroll Details</a></li>
+                                    <li><a href="../payroll-employee-details.html">Employee Payroll Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title"
+                                    href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon"
+                                        aria-hidden="true"></i><span>Costs &amp; Profitability</span></a>
+                                <ul class="sidebar-submenu">
+                                    <li><a href="../costs-profitability/index.html">Cost Overview</a></li>
+                                    <li><a href="../costs-profitability/project-cost-setup.html">Project Cost Setup</a>
+                                    </li>
+                                    <li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li>
+                                    <li><a href="../costs-profitability/project-cost-calculation.html">Project Cost
+                                            Calculation</a></li><li><a href="../costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="../costs-profitability/operating-expenses.html">Operating Expenses &amp; Invoices</a></li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav"
+                                    href="../settings.html"><i class="fa-solid fa-gear stroke-icon"
+                                        aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon"
+                                        aria-hidden="true"></i><span>Settings</span></a></li>
+                        </ul>
+
+                        <div class="right-arrow" id="right-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </nav>
+            </div>
+            <main class="page-body ld-page" dir="ltr"><header class="ld-header"><div><h1><i class="fa-solid fa-calculator"></i> Operating Expenses, Invoices &amp; Material Adjustments</h1><p>Track project expenses, invoices and material changes during execution.</p></div><a class="ld-button" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back</a></header>
+<section class="ld-project"><div><i class="fa-regular fa-user"></i><span>Client<strong>Riyadh Development Company</strong></span></div><div><i class="fa-regular fa-calendar"></i><span>Period<strong>Aug 10 – Dec 25, 2026</strong></span></div><div><i class="fa-regular fa-circle-play"></i><span>Project status<strong class="ld-green">In progress</strong></span></div><div class="ld-project-name"><img src="../assets/images/tasks/image%201.png" alt="Project"><span>Commercial Complex Development<strong>PRJ-014</strong></span></div></section>
+<section class="ld-metrics">
+<article style="--tone:#873bdd;--wash:#f2eaff"><i class="fa-solid fa-tags" aria-hidden="true"></i><span>Expected margin</span><strong><b id="metric0">15.0%</b></strong></article>
+<article style="--tone:#e6790b;--wash:#fff2df"><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i><span>Budget spent</span><strong><b id="metric1">92.8%</b></strong></article>
+<article style="--tone:#116bec;--wash:#e7f1ff"><i class="fa-solid fa-coins" aria-hidden="true"></i><span>Remaining budget</span><strong><b id="metric2">14,400</b> <small>SAR</small></strong></article>
+<article style="--tone:#059c47;--wash:#e4f9ed"><i class="fa-solid fa-bullseye" aria-hidden="true"></i><span>Estimated budget</span><strong><b id="metric3">200,000</b> <small>SAR</small></strong></article>
+<article style="--tone:#813bdc;--wash:#f2eaff"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Total actual cost</span><strong><b id="metric4">185,600</b> <small>SAR</small></strong></article>
+</section>
+<nav class="ld-tabs" aria-label="Jump to records"><button class="ld-button" data-jump="1" aria-pressed="false"><i class="fa-solid fa-coins" aria-hidden="true"></i> Operating expenses</button><button class="ld-button" data-jump="2" aria-pressed="false"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i> Invoices</button><button class="ld-button" data-jump="0" aria-pressed="true"><i class="fa-solid fa-cube" aria-hidden="true"></i> Material adjustments</button></nav>
+<div class="ops-grid"><aside class="ld-side">
+<section class="ld-card"><h2><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Actual cost summary</h2>
+<div class="pair"><i class="fa-solid fa-users" aria-hidden="true"></i>Labor<b>66,000 SAR</b></div>
+<div class="pair"><i class="fa-solid fa-cube" aria-hidden="true"></i>Materials<b id="materials">104,100 SAR</b></div>
+<div class="pair"><i class="fa-solid fa-truck" aria-hidden="true"></i>Transport<b id="transport">7,500 SAR</b></div><div class="pair"><i class="fa-solid fa-coins"></i>Other expenses<b id="other">8,000 SAR</b></div>
+<div class="pair total">Total actual cost<b id="actual">185,600 SAR</b></div></section>
+<section class="ld-card"><h2><i class="fa-solid fa-chart-pie" aria-hidden="true"></i>Actual cost distribution</h2>
+<div class="ld-chart-layout"><ul><li><i style="background:#1268ed"></i>Labor<b>35.6%</b></li><li><i style="background:#ffa400"></i>Materials<b>56.1%</b></li><li><i style="background:#ab44eb"></i>Transport<b>4.0%</b></li><li><i style="background:#00a648"></i>Other expenses<b>4.3%</b></li></ul>
+<div class="ld-donut"><div id="opsChart"></div><div class="ld-center"><strong id="centerCost">185,600</strong><span>SAR</span></div></div></div></section>
+<section class="ld-card"><h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i>Expected profitability</h2>
+<div class="pair total">Proposed price<b id="price">213,440 SAR</b></div>
+<div class="pair positive">Expected profit<b id="profit">27,840 SAR</b></div>
+<div class="pair positive">Profit margin<b>15.0%</b></div></section></aside>
+<div class="ld-main">
+<section id="records0" class="ld-card records" data-filter="2">
+<header><h2><i class="fa-solid fa-cube" aria-hidden="true"></i>Material adjustments</h2><select aria-label="Material"><option value="">All materials</option><option>Cement</option><option>Reinforcing steel</option></select>
+<button class="ld-button" data-new="Remove"><i class="fa-solid fa-circle-minus" aria-hidden="true"></i> Remove material</button><button class="ld-button" data-new="Add"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add material</button></header>
+<div class="ld-scroll"><table class="ld-table"><thead><tr><th>#</th><th>Date</th><th>Operation</th><th>Material</th><th>Quantity</th><th>Unit price</th><th>Value (SAR)</th><th>Reason</th><th>Actions</th></tr></thead><tbody>
+<tr><td>1</td><td>2026-11-20</td><td><span class="flag"><i class="fa-solid fa-plus" aria-hidden="true"></i>Add</span></td><td>Cement</td><td>100</td><td>120.00</td><td>12,000</td><td>Additional quantity</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>2</td><td>2026-11-24</td><td><span class="flag"><i class="fa-solid fa-circle-minus" aria-hidden="true"></i>Remove</span></td><td>Cement</td><td>20</td><td>120.00</td><td>−2,400</td><td>Unused quantity</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>3</td><td>2026-11-28</td><td><span class="flag"><i class="fa-solid fa-plus" aria-hidden="true"></i>Add</span></td><td>Reinforcing steel</td><td>150</td><td>50.00</td><td>7,500</td><td>Site change</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+</tbody><tfoot><tr><td colspan="9">Net material adjustment &nbsp; <b>17,100 SAR</b></td></tr></tfoot></table></div></section>
+<section id="records1" class="ld-card records" data-filter="1">
+<header><h2><i class="fa-solid fa-coins" aria-hidden="true"></i>Operating expenses</h2><select aria-label="Category"><option value="">All categories</option><option>Transport</option><option>Fuel</option><option>Maintenance</option></select>
+<button class="ld-button" data-new="Add"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add expense</button></header>
+<div class="ld-scroll"><table class="ld-table"><thead><tr><th>#</th><th>Date</th><th>Category</th><th>Description</th><th>Amount (SAR)</th><th>Project / task</th><th>Actions</th></tr></thead><tbody>
+<tr><td>1</td><td>2026-11-18</td><td>Transport</td><td>Delivery to site</td><td>3,500</td><td>PRJ-014 / Concrete works</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>2</td><td>2026-11-22</td><td>Fuel</td><td>Site equipment fuel</td><td>1,200</td><td>PRJ-014 / Site works</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>3</td><td>2026-11-23</td><td>Maintenance</td><td>Generator maintenance</td><td>2,800</td><td>PRJ-014 / General</td><td class="ld-row-actions"><button class="ld-button" aria-label="Edit record" data-open><i class="fa-solid fa-pencil" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+</tbody><tfoot><tr><td colspan="7">Total operating expenses &nbsp; <b>7,500 SAR</b></td></tr></tfoot></table></div></section>
+<section id="records2" class="ld-card records" data-filter="2">
+<header><h2><i class="fa-solid fa-file-invoice" aria-hidden="true"></i>Invoices</h2><select aria-label="Type"><option value="">All types</option><option>Materials</option><option>Transport</option><option>Services</option></select>
+<button class="ld-button" data-new="Add"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add invoice</button></header>
+<div class="ld-scroll"><table class="ld-table"><thead><tr><th>#</th><th>Invoice no.</th><th>Supplier</th><th>Type</th><th>Amount (SAR)</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+<tr><td>1</td><td>INV-1057</td><td>Building Materials Factory</td><td>Materials</td><td>12,000</td><td>2026-11-15</td><td><span class="flag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Approved</span></td><td class="ld-row-actions"><button class="ld-button" aria-label="View invoice" data-open><i class="fa-solid fa-eye" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>2</td><td>INV-1064</td><td>Express Transport</td><td>Transport</td><td>7,500</td><td>2026-11-26</td><td><span class="flag"><i class="fa-solid fa-clock" aria-hidden="true"></i>Under review</span></td><td class="ld-row-actions"><button class="ld-button" aria-label="View invoice" data-open><i class="fa-solid fa-eye" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+<tr><td>3</td><td>INV-1067</td><td>Equipment Maintenance Co.</td><td>Services</td><td>2,800</td><td>2026-11-28</td><td><span class="flag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Approved</span></td><td class="ld-row-actions"><button class="ld-button" aria-label="View invoice" data-open><i class="fa-solid fa-eye" aria-hidden="true"></i> </button><button class="ld-button" aria-label="Delete record" data-delete><i class="fa-solid fa-trash-can" aria-hidden="true"></i> </button></td></tr>
+</tbody></table></div></section>
+</div></div>
+<footer class="ld-footer"><button class="ld-button" id="refreshCost"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Update cost and profit</button><button class="ld-button" id="downloadOps"><i class="fa-solid fa-file-excel" aria-hidden="true"></i> Export CSV</button><button class="ld-button" id="reportOps"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Detailed report</button><output aria-live="polite"></output></footer>
+<dialog id="recordDialog"><form><h2></h2><div id="fields"></div><footer class="ld-footer"><button type="button" class="ld-button" data-close>Close</button><button class="ld-button primary" type="submit">Save</button></footer></form></dialog></main>
+
+
+
+
+
+        </div>
+    </div>
+    <script src="../assets/js/chart/apex-chart/apex-chart.js"></script><script src="assets/js/operations.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/scrollbar/simplebar.js"></script>
+    <script src="../assets/js/scrollbar/custom.js"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/sidebar-menu.js"></script>
+</body>
+
+</html>
