@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Estimated Budget | Tamam Flex</title>
+    <title>Project Budget | Tamam Flex</title>
     <link rel="icon" href="../assets/images/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,10 +15,10 @@
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/flex-pages.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/budget.css">
 </head>
 
-<body class="flex-app costs-profitability-page estimated-budget-page">
+<body class="flex-app costs-profitability-page">
     <div class="page-wrapper compact-wrapper" id="pageWrapper">
         <div class="page-header">
             <div class="header-wrapper row m-0">
@@ -95,7 +95,7 @@
     <li><a href="../payroll-periods.html">Payroll Periods</a></li><li><a href="../add-payroll-period.html">Add Payroll Period</a></li><li><a href="../payroll-cycles.html">Payroll Cycles</a></li><li><a href="../add-payroll-cycle.html">Add Payroll Cycle</a></li><li><a href="../payroll-policies.html">Payroll Policies</a></li><li><a href="../add-payroll-policy.html">Add Payroll Policy</a></li><li><a href="../payroll-calculation.html">Payroll Calculation</a></li><li><a href="../payroll-review.html">Payroll Review</a></li><li><a href="../payroll-approval.html">Payroll Approval</a></li><li><a href="../payroll-details.html">Payroll Details</a></li><li><a href="../payroll-employee-details.html">Employee Payroll Details</a></li>
   </ul></li>
   <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i><span>Costs &amp; Profitability</span></a><ul class="sidebar-submenu">
-    <li><a href="../costs-profitability/index.html">Cost Overview</a></li><li><a href="../costs-profitability/cost-settings.html">Cost Settings</a></li><li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="../costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="../costs-profitability/materials-expenses.html">Materials &amp; Expenses</a></li><li><a href="../costs-profitability/project-cost-details.html">Project Cost Details</a></li><li><a href="../costs-profitability/comparative-reports.html">Comparative Reports</a></li>
+    <li><a href="../costs-profitability/index.html">Cost Overview</a></li><li><a href="../costs-profitability/project-cost-setup.html">Project Cost Setup</a></li><li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="../costs-profitability/project-cost-calculation.html">Project Cost Calculation</a></li>
   </ul></li>
   <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav" href="../settings.html"><i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i><span>Settings</span></a></li>
 </ul>
@@ -104,154 +104,19 @@
                     </div>
                 </nav>
             </div>
-            <main class="page-body">
-                <div class="container-fluid costs-dashboard-shell">
-                    <header class="costs-page-heading">
-                        <div class="costs-title-wrap">
-                            <span class="costs-title-icon"><i class="fa-solid fa-layer-group"></i></span>
-                            <div>
-                                <p>Costs &amp; Profitability</p>
-                                <h1>Estimated Budget Setup</h1>
-                            </div>
-                        </div>
-                    </header>
+            <main class="page-body budget-page" dir="ltr"><header class="bp-header"><div><h1><i class="fa-solid fa-layer-group"></i> Project Budget Setup</h1><p>Review project costs by task and the approved baseline budget.</p></div><div class="bp-actions"><a href="project-cost-setup.html" class="bp-button"><i class="fa-solid fa-arrow-left"></i> Back</a><a href="project-cost-calculation.html" class="bp-button primary">Cost calculation <i class="fa-solid fa-arrow-right"></i></a></div></header>
+<section class="bp-project"><div><i class="fa-regular fa-building"></i><span>Project<strong>Commercial Complex Development</strong></span></div><div><i class="fa-regular fa-clipboard"></i><span>Project code<strong>PRJ-014</strong></span></div><div><i class="fa-solid fa-lock"></i><span>Budget status<strong class="bp-green">Approved (locked)</strong></span></div><div><i class="fa-regular fa-calendar"></i><span>Approval date<strong>Nov 20, 2026</strong></span></div></section>
+<div class="bp-layout"><aside class="bp-aside"><section class="bp-card"><h2><i class="fa-solid fa-chart-pie"></i> Baseline budget distribution</h2><div class="bp-chart"><div id="budgetDonut"></div><div class="bp-chart-center"><strong>240,000</strong><span>SAR<br>Total budget</span></div></div><ul class="bp-legend"><li><i style="background:#1684e8"></i>Labor <strong>120,000 SAR</strong><b>50.0%</b></li><li><i style="background:#ffa500"></i>Materials + transport <strong>105,000 SAR</strong><b>43.8%</b></li><li hidden><i style="background:#a451e7"></i>Transport <strong>15,000 SAR</strong><b>6.3%</b></li><li><i style="background:#1ab444"></i>Indirect <strong>15,000 SAR</strong><b>6.3%</b></li></ul></section><section class="bp-card"><div class="bp-transport"><label class="bp-switch-row" for="combineTransport"><span class="bp-switch"><input type="checkbox" id="combineTransport" role="switch" checked><span class="bp-switch-track"></span></span><strong>Combine transport with materials for display only</strong></label><p>Materials and transport are shown together in reports while transport remains separate in the data and is counted only once.</p></div></section></aside>
+<div class="bp-main"><section class="bp-metrics"><article><i class="fa-solid fa-calculator"></i><span>Contract value</span><strong>300,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-layer-group"></i><span>Approved baseline budget <i class="fa-solid fa-lock"></i></span><strong>240,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-chart-column"></i><span>Estimated profit</span><strong>60,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-bullseye"></i><span>Estimated profit margin</span><strong class="bp-green">20.0%</strong><small>Target minimum: 15%</small></article></section>
+<section class="bp-card"><div class="bp-section-head"><h2><i class="fa-solid fa-list"></i> Budget details by task</h2><a class="bp-button" href="#budgetSummary"><i class="fa-solid fa-chart-column"></i> Cost summary</a></div><div class="bp-scroll"><table class="bp-table"><thead><tr><th>Task / subtask</th><th>Labor (SAR)</th><th>Materials (SAR)</th><th>Transport (SAR)</th><th>Total cost (SAR)</th></tr></thead><tbody><tr class="bp-parent" data-group="concrete"><td><button class="bp-expand" aria-expanded="true" aria-controls="budgetConcrete"><i class="fa-solid fa-chevron-down"></i><span class="visually-hidden">Toggle concrete subtasks</span></button> <i class="fa-regular fa-folder"></i> Concrete works</td><td>60,000</td><td>50,000</td><td>8,000</td><td>118,000</td></tr><tr class="bp-child" data-parent="budgetConcrete"><td>1.1 &nbsp; Foundation pouring</td><td>36,000</td><td>30,000</td><td>4,000</td><td>70,000</td></tr><tr class="bp-child" data-parent="budgetConcrete"><td>1.2 &nbsp; Column pouring</td><td>24,000</td><td>20,000</td><td>4,000</td><td>48,000</td></tr><tr class="bp-parent"><td><i class="fa-regular fa-folder"></i> Steel works</td><td>35,000</td><td>25,000</td><td>4,000</td><td>64,000</td></tr><tr class="bp-parent"><td><i class="fa-regular fa-folder"></i> Finishing works</td><td>25,000</td><td>15,000</td><td>3,000</td><td>43,000</td></tr><tr class="bp-total" id="budgetSummary"><th>Direct costs</th><th>120,000</th><th>90,000</th><th>15,000</th><th>225,000</th></tr><tr><th>Indirect costs</th><td>—</td><td>—</td><td>—</td><th>15,000</th></tr><tr class="bp-baseline"><th colspan="4">Approved baseline budget</th><th>240,000</th></tr></tbody></table></div></section>
+<section class="bp-card"><div class="bp-section-head"><div><h2><i class="fa-solid fa-arrow-right-arrow-left"></i> Material adjustments during execution</h2><p>Adjustments affect actual costs and forecasts; the approved baseline remains unchanged.</p></div><div class="bp-actions"><button class="bp-button" type="button" id="returnMaterial"><i class="fa-solid fa-rotate-left"></i> Return material</button><button class="bp-button green" type="button" id="addMaterialAdjustment"><i class="fa-solid fa-plus"></i> Add material</button></div></div><div class="bp-scroll"><table class="bp-table"><thead><tr><th>#</th><th>Date</th><th>Type</th><th>Description</th><th>Quantity</th><th>Adjustment (SAR)</th><th>Effect</th></tr></thead><tbody id="budgetAdjustments"><tr><td>1</td><td>Dec 02, 2026</td><td><span class="bp-badge add">Addition</span></td><td>Additional reinforcing steel</td><td>5 tons</td><td class="bp-green">+12,000</td><td>Increases actual cost and forecast</td></tr><tr><td>2</td><td>Dec 05, 2026</td><td><span class="bp-badge returned">Return</span></td><td>Unused cement returned</td><td>200 bags</td><td class="bp-red">−2,000</td><td>Reduces actual cost and forecast</td></tr></tbody></table></div><div id="budgetAdjustmentForm" class="bp-adjustment-form" hidden><h3 id="budgetAdjustmentTitle">Add material</h3><div class="bp-form-grid"><label>Date<input type="date" id="adjustmentDate"></label><label>Description<input type="text" id="adjustmentDescription"></label><label>Quantity<input type="text" id="adjustmentQuantity" placeholder="e.g. 5 tons"></label><label>Amount (SAR)<input type="number" id="adjustmentAmount" min="0" step="0.01"></label></div><div class="bp-actions"><button class="bp-button primary" type="button" id="saveAdjustment">Add adjustment</button><button class="bp-button" type="button" id="cancelAdjustment">Cancel</button></div><p id="budgetFeedback" role="status"></p></div></section></div></div>
+<footer class="bp-footer"><button class="bp-button" type="button" id="budgetSaveDraft"><i class="fa-regular fa-floppy-disk"></i> Save draft</button><button class="bp-button primary" type="button" disabled title="Approval service is not connected"><i class="fa-regular fa-paper-plane"></i> Send for approval</button></footer><p id="budgetDraftFeedback" role="status"></p></main>
 
-                    <section class="project-context-bar budget-context" aria-label="Project and budget details">
-                        <div class="project-context-name">
-                            <i class="fa-regular fa-folder-open"></i>
-                            <span><small>Project</small><strong>Air conditioning installation - Al Yasmeen</strong></span>
-                        </div>
-                        <span class="project-code">P-014</span>
-                        <span class="project-sync"><i class="fa-solid fa-circle-check"></i>Tasks imported from Tamam Flex</span>
-                        <span class="budget-context-total"><i class="fa-solid fa-circle-check"></i>Total budget: <strong>SAR 95,000</strong></span>
-                    </section>
 
-                    <div class="budget-page-grid">
-                        <section class="task-budget-card" aria-labelledby="taskBudgetTitle">
-                            <div class="budget-panel-heading">
-                                <div class="costs-card-title">
-                                    <span class="costs-card-icon"><i class="fa-solid fa-layer-group"></i></span>
-                                    <div><h2 id="taskBudgetTitle">Task budget</h2><p>Estimated cost by project task</p></div>
-                                </div>
-                                <span class="budget-task-count">3 main tasks</span>
-                            </div>
-                            <div class="budget-table-wrap">
-                                <table class="table task-budget-table">
-                                    <thead>
-                                        <tr>
-                                            <th scope="col">Project / task</th>
-                                            <th scope="col">Record type</th>
-                                            <th scope="col">Estimated budget</th>
-                                            <th scope="col">Action</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr class="budget-parent-row">
-                                            <td>
-                                                <div class="budget-task-name">
-                                                    <button class="task-expand-toggle" type="button" aria-expanded="true"
-                                                        aria-controls="subtasks-T01" aria-label="Collapse subtasks for T-01">
-                                                        <i class="fa-solid fa-chevron-down"></i>
-                                                    </button>
-                                                    <span class="budget-task-code">T-01</span>
-                                                    <strong>Air conditioning installation - first floor</strong>
-                                                </div>
-                                            </td>
-                                            <td><span class="budget-record-type record-group">Main task - subtask group</span></td>
-                                            <td><strong>SAR 40,000</strong></td>
-                                            <td><button class="estimate-row-action" type="button" data-action="view" data-task="T-01">View</button></td>
-                                        </tr>
-                                    </tbody>
-                                    <tbody id="subtasks-T01">
-                                        <tr class="budget-subtask-row">
-                                            <td><div class="budget-task-name subtask-name"><span class="subtask-indent"></span><span class="budget-task-code">T-01.1</span><strong>Pipe installation</strong></div></td>
-                                            <td><span class="budget-record-type record-subtask">Subtask</span></td>
-                                            <td>SAR 18,000</td>
-                                            <td><button class="estimate-row-action" type="button" data-action="edit" data-task="T-01.1">Edit</button></td>
-                                        </tr>
-                                        <tr class="budget-subtask-row">
-                                            <td><div class="budget-task-name subtask-name"><span class="subtask-indent"></span><span class="budget-task-code">T-01.2</span><strong>Unit installation</strong></div></td>
-                                            <td><span class="budget-record-type record-subtask">Subtask</span></td>
-                                            <td>SAR 22,000</td>
-                                            <td><button class="estimate-row-action" type="button" data-action="edit" data-task="T-01.2">Edit</button></td>
-                                        </tr>
-                                    </tbody>
-                                    <tbody>
-                                        <tr class="budget-parent-row">
-                                            <td><div class="budget-task-name"><span class="task-toggle-spacer"></span><span class="budget-task-code">T-02</span><strong>Air conditioning installation - second floor</strong></div></td>
-                                            <td><span class="budget-record-type record-main">Main task - no subtasks</span></td>
-                                            <td><strong>SAR 35,000</strong></td>
-                                            <td><button class="estimate-row-action" type="button" data-action="edit" data-task="T-02">Edit</button></td>
-                                        </tr>
-                                    </tbody>
-                                    <tbody>
-                                        <tr class="budget-parent-row">
-                                            <td><div class="budget-task-name"><span class="task-toggle-spacer"></span><span class="budget-task-code">T-03</span><strong>Testing and handover</strong></div></td>
-                                            <td><span class="budget-record-type record-main">Main task - no subtasks</span></td>
-                                            <td><strong>SAR 12,000</strong></td>
-                                            <td><button class="estimate-row-action" type="button" data-action="edit" data-task="T-03">Edit</button></td>
-                                        </tr>
-                                    </tbody>
-                                    <tfoot>
-                                        <tr><th scope="row" colspan="2">Total direct costs</th><th>SAR 87,000</th><th></th></tr>
-                                    </tfoot>
-                                </table>
-                            </div>
-                            <div class="budget-table-footer">
-                                <button class="add-estimate-item" id="addEstimateItem" type="button"><i class="fa-solid fa-plus"></i>Add estimate item</button>
-                            </div>
-                            <p class="budget-action-status" id="budgetActionStatus" role="status" hidden></p>
-                        </section>
 
-                        <div class="budget-summary-column">
-                            <section class="cost-item-summary-card" aria-labelledby="costItemSummaryTitle">
-                                <div class="budget-panel-heading summary-panel-heading">
-                                    <div class="costs-card-title">
-                                        <span class="costs-card-icon"><i class="fa-solid fa-coins"></i></span>
-                                        <div><h2 id="costItemSummaryTitle">Cost item summary</h2></div>
-                                    </div>
-                                </div>
-                                <div class="cost-item-list">
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-people-group"></i>Labor</span><strong>SAR 50,000</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-cubes"></i>Materials</span><strong>SAR 25,000</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-gear"></i>Equipment</span><strong>SAR 8,000</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-truck"></i>Transport and services</span><strong>SAR 4,000</strong></div>
-                                    <div class="cost-item-row direct-cost-row"><span><i class="fa-solid fa-layer-group"></i>Direct costs</span><strong>SAR 87,000</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-percent"></i>Supervision (5%)</span><strong>SAR 4,350</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-percent"></i>Management (3%)</span><strong>SAR 2,610</strong></div>
-                                    <div class="cost-item-row"><span><i class="fa-solid fa-shield-halved"></i>Contingency reserve</span><strong>SAR 1,040</strong></div>
-                                </div>
-                                <div class="total-budget-row"><span>Total estimated budget</span><strong>SAR 95,000</strong><i class="fa-solid fa-coins"></i></div>
-                            </section>
-
-                            <aside class="setup-assistant-card budget-ai-card" aria-labelledby="budgetAssistantTitle">
-                                <div class="setup-assistant-heading">
-                                    <span class="assistant-sparkle"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
-                                    <div><p>Flex Cost</p><h2 id="budgetAssistantTitle">AI Estimate Assistant</h2></div>
-                                </div>
-                                <p class="setup-assistant-copy">Compare budget items with similar projects when enough approved data is available.</p>
-                                <div class="assistant-approval-note"><i class="fa-solid fa-circle-exclamation"></i>Suggestion needs review.</div>
-                                <button class="analyze-policy-button" id="compareSimilarProjects" type="button">
-                                    <i class="fa-solid fa-right-left"></i>Compare with similar projects<i class="fa-solid fa-chevron-right"></i>
-                                </button>
-                                <p class="policy-analysis-response" id="budgetComparisonResponse" role="status" hidden></p>
-                            </aside>
-                        </div>
-                    </div>
-
-                    <footer class="cost-setup-footer budget-page-footer">
-                        <div class="cost-setup-actions">
-                            <a class="setup-cancel-button" href="cost-settings.html"><i class="fa-solid fa-chevron-left"></i>Back</a>
-                            <button class="setup-next-button" id="submitBudgetForApproval" type="button">Send for approval<i class="fa-solid fa-paper-plane"></i></button>
-                            <button class="setup-save-button" id="saveEstimatedBudget" type="button">Save budget<i class="fa-regular fa-floppy-disk"></i></button>
-                        </div>
-                        <p class="budget-footer-status" id="budgetFooterStatus" role="status" hidden></p>
-                    </footer>
-                </div>
-            </main>
         </div>
     </div>
-    <script src="assets/js/estimated-budget.js"></script>
+    <script src="../assets/js/chart/apex-chart/apex-chart.js"></script><script src="assets/js/budget.js"></script>
     <script src="../assets/js/jquery.min.js"></script>
     <script src="../assets/js/scrollbar/simplebar.js"></script>
     <script src="../assets/js/scrollbar/custom.js"></script>

@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/flex-pages.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
 </head>
 
 <body class="flex-app costs-profitability-page">
@@ -95,7 +95,7 @@
     <li><a href="../payroll-periods.html">Payroll Periods</a></li><li><a href="../add-payroll-period.html">Add Payroll Period</a></li><li><a href="../payroll-cycles.html">Payroll Cycles</a></li><li><a href="../add-payroll-cycle.html">Add Payroll Cycle</a></li><li><a href="../payroll-policies.html">Payroll Policies</a></li><li><a href="../add-payroll-policy.html">Add Payroll Policy</a></li><li><a href="../payroll-calculation.html">Payroll Calculation</a></li><li><a href="../payroll-review.html">Payroll Review</a></li><li><a href="../payroll-approval.html">Payroll Approval</a></li><li><a href="../payroll-details.html">Payroll Details</a></li><li><a href="../payroll-employee-details.html">Employee Payroll Details</a></li>
   </ul></li>
   <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i><span>Costs &amp; Profitability</span></a><ul class="sidebar-submenu">
-    <li><a href="../costs-profitability/index.html">Cost Overview</a></li><li><a href="../costs-profitability/cost-settings.html">Cost Settings</a></li><li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="../costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="../costs-profitability/materials-expenses.html">Materials &amp; Expenses</a></li><li><a href="../costs-profitability/project-cost-details.html">Project Cost Details</a></li><li><a href="../costs-profitability/comparative-reports.html">Comparative Reports</a></li>
+    <li><a href="../costs-profitability/index.html">Cost Overview</a></li><li><a href="../costs-profitability/project-cost-setup.html">Project Cost Setup</a></li><li><a href="../costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="../costs-profitability/project-cost-calculation.html">Project Cost Calculation</a></li>
   </ul></li>
   <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav" href="../settings.html"><i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i><span>Settings</span></a></li>
 </ul>
@@ -104,145 +104,15 @@
                     </div>
                 </nav>
             </div>
-            <main class="page-body">
-                <div class="container-fluid costs-dashboard-shell">
-                    <header class="costs-page-heading">
-                        <div class="costs-title-wrap">
-                            <span class="costs-title-icon"><i class="fa-solid fa-chart-line"></i></span>
-                            <div>
-                                <p>Costs &amp; Profitability</p>
-                                <h1>Smart Costs Dashboard</h1>
-                            </div>
-                        </div>
-                        <div class="costs-heading-meta">
-                            <span class="screen-count">Screen 1 of 7</span>
-                            <span class="sample-data"><i class="fa-solid fa-flask"></i>Sample design data</span>
-                        </div>
-                    </header>
+            <main class="page-body cost-dashboard" dir="ltr"><header class="cost-header"><div><h1><i class="fa-solid fa-chart-pie"></i> Costs &amp; Profitability</h1><p>Track project costs, budgets, and profitability.</p></div><div class="cost-actions"><a href="project-cost-setup.html" class="cost-button"><i class="fa-solid fa-calculator"></i> Set up project costs</a><a href="../project-details.html" class="cost-button">View project details <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#costProfitability" class="cost-button"><i class="fa-solid fa-chart-column"></i> Profitability report</a><button type="button" class="cost-button primary" id="costExport"><i class="fa-solid fa-download"></i> Export</button></div></header>
+<section class="cost-metrics" aria-label="Cost overview"><article><i class="fa-regular fa-file-lines purple"></i><span>Contract value</span><strong>250,000 <small>SAR</small></strong></article><article><i class="fa-regular fa-clipboard blue"></i><span>Approved budgets</span><strong>200,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-layer-group red"></i><span>Actual cost</span><strong>133,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-bullseye blue"></i><span>Forecast at completion</span><strong>200,000 <small>SAR</small></strong></article><article><i class="fa-solid fa-sack-dollar green"></i><span>Expected profit</span><strong>50,000 <small>SAR</small></strong></article></section>
+<section class="cost-panel cost-table-panel" id="costProfitability"><h2><i class="fa-solid fa-chart-column"></i> Project profitability</h2><div class="cost-table-scroll"><table class="cost-table"><thead><tr><th>#</th><th>Project</th><th>Contract value</th><th>Approved budget</th><th>Actual cost</th><th>Forecast at completion</th><th>Expected profit</th><th>Profit margin</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td><img src="../assets/images/tasks/image%201.png" alt=""><strong>Project A</strong></td><td>120,000</td><td>95,000</td><td>72,000</td><td>103,000</td><td class="cost-positive">17,000</td><td class="cost-positive">14.2%</td><td><span class="cost-badge review"><i class="fa-solid fa-triangle-exclamation"></i> Under review</span></td></tr><tr><td>2</td><td><img src="../assets/images/tasks/image%202.png" alt=""><strong>Project B</strong></td><td>80,000</td><td>65,000</td><td>41,000</td><td>59,000</td><td class="cost-positive">21,000</td><td class="cost-positive">26.3%</td><td><span class="cost-badge ontrack"><i class="fa-regular fa-circle-check"></i> On track</span></td></tr><tr><td>3</td><td><img src="../assets/images/tasks/image%203.png" alt=""><strong>Project C</strong></td><td>50,000</td><td>40,000</td><td>20,000</td><td>38,000</td><td class="cost-positive">12,000</td><td class="cost-positive">24.0%</td><td><span class="cost-badge ontrack"><i class="fa-regular fa-circle-check"></i> On track</span></td></tr></tbody></table></div><p class="cost-currency">Amounts in SAR</p></section>
+<section class="cost-bottom"><article class="cost-panel"><h2><i class="fa-solid fa-layer-group"></i> Cost distribution</h2><div class="cost-donut-layout"><div class="cost-donut"><div id="costDonut"></div><div class="cost-donut-center"><strong>133,000</strong><span>SAR<br>Actual cost</span></div></div><ul class="cost-legend"><li><i style="background:#1268e8"></i><span>Labor</span><b>44%</b><strong>58,520</strong></li><li><i style="background:#0eaa48"></i><span>Materials</span><b>30%</b><strong>39,900</strong></li><li><i style="background:#ffad00"></i><span>Equipment</span><b>15%</b><strong>19,950</strong></li><li><i style="background:#a95bee"></i><span>Transport</span><b>11%</b><strong>14,630</strong></li></ul></div></article><article class="cost-panel cost-ai"><h2><i class="fa-solid fa-wand-magic-sparkles purple-text"></i> <span>TAMAM AI</span> Alerts</h2><div class="cost-alert"><i class="fa-solid fa-triangle-exclamation"></i><div><strong>Project A is forecast to exceed its budget by 8,000 SAR.</strong><p>Forecast: 103,000 SAR compared with an approved budget of 95,000 SAR.</p><p>Review remaining work and the causes of the increase.</p></div></div><form class="cost-ai-form" id="costAiForm"><label class="visually-hidden" for="costAiQuestion">Ask about project costs</label><input id="costAiQuestion" type="text" placeholder="Why did Project A's cost increase?"><button type="submit" aria-label="Submit question"><i class="fa-regular fa-paper-plane"></i></button></form><div class="cost-ai-shortcuts"><button type="button" data-cost-insight="variance"><i class="fa-solid fa-arrow-trend-up"></i> Analyze variance</button><button type="button" data-cost-insight="compare"><i class="fa-solid fa-layer-group"></i> Compare items</button><button type="button" data-cost-insight="recommend"><i class="fa-regular fa-lightbulb"></i> Recommendations</button></div><p id="costAiResponse" class="cost-ai-response" role="status" hidden></p></article><article class="cost-panel"><h2><i class="fa-solid fa-chart-column"></i> Budget vs. forecast</h2><div id="costBar" aria-label="Approved budget and forecast by project"></div></article></section>
+</main>
 
-                    <section class="cost-summary-grid" aria-label="Cost and profitability summary">
-                        <article class="cost-summary-card summary-projects">
-                            <div class="summary-label"><span>Active projects</span><i class="fa-regular fa-folder-open"></i></div>
-                            <strong>3</strong>
-                        </article>
-                        <article class="cost-summary-card summary-budget">
-                            <div class="summary-label"><span>Approved budgets</span><i class="fa-regular fa-file-lines"></i></div>
-                            <strong>SAR 194,000</strong>
-                        </article>
-                        <article class="cost-summary-card summary-actual">
-                            <div class="summary-label"><span>Actual costs</span><i class="fa-solid fa-coins"></i></div>
-                            <strong>SAR 141,000</strong>
-                        </article>
-                        <article class="cost-summary-card summary-profit">
-                            <div class="summary-label"><span>Forecast profit</span><i class="fa-solid fa-chart-line"></i></div>
-                            <span class="estimate-badge">Early estimate</span>
-                            <strong>SAR 50,000</strong>
-                        </article>
-                    </section>
-
-                    <div class="costs-dashboard-grid">
-                        <section class="project-costs-card" aria-labelledby="projectCostsTitle">
-                            <div class="costs-card-heading">
-                                <div class="costs-card-title">
-                                    <span class="costs-card-icon"><i class="fa-regular fa-clipboard"></i></span>
-                                    <div>
-                                        <h2 id="projectCostsTitle">Project cost tracking</h2>
-                                        <p>Budget, actual costs, and forecast at completion</p>
-                                    </div>
-                                </div>
-                                <a class="cost-settings-link" href="cost-settings.html">
-                                    <i class="fa-solid fa-sliders"></i>Configure project costs
-                                </a>
-                            </div>
-                            <div class="costs-table-wrap">
-                                <table class="table project-costs-table">
-                                    <thead>
-                                        <tr>
-                                            <th scope="col">Project</th>
-                                            <th scope="col">Contract value</th>
-                                            <th scope="col">Budget</th>
-                                            <th scope="col">Actual cost</th>
-                                            <th scope="col">Forecast at completion</th>
-                                            <th scope="col">Status</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td><strong>Air conditioning installation - Al Yasmeen</strong></td>
-                                            <td>SAR 120,000</td>
-                                            <td>SAR 95,000</td>
-                                            <td>SAR 72,000</td>
-                                            <td><strong>SAR 103,000</strong></td>
-                                            <td><span class="cost-status status-risk"><i class="fa-solid fa-triangle-exclamation"></i>Over budget</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td><strong>Labor supply - Riyadh Exhibition</strong></td>
-                                            <td>SAR 80,000</td>
-                                            <td>SAR 60,000</td>
-                                            <td>SAR 38,000</td>
-                                            <td><strong>SAR 59,000</strong></td>
-                                            <td><span class="cost-status status-normal"><i class="fa-solid fa-circle-check"></i>On track</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td><strong>Office building maintenance</strong></td>
-                                            <td>SAR 50,000</td>
-                                            <td>SAR 39,000</td>
-                                            <td>SAR 31,000</td>
-                                            <td><strong>SAR 38,000</strong></td>
-                                            <td><span class="cost-status status-normal"><i class="fa-solid fa-circle-check"></i>On track</span></td>
-                                        </tr>
-                                    </tbody>
-                                    <tfoot>
-                                        <tr>
-                                            <th scope="row">Total</th>
-                                            <th>SAR 250,000</th>
-                                            <th>SAR 194,000</th>
-                                            <th>SAR 141,000</th>
-                                            <th>SAR 200,000</th>
-                                            <th></th>
-                                        </tr>
-                                    </tfoot>
-                                </table>
-                            </div>
-                        </section>
-
-                        <aside class="cost-assistant-card" aria-labelledby="assistantTitle">
-                            <div class="assistant-heading">
-                                <span class="assistant-sparkle"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
-                                <div>
-                                    <p>Flex Cost</p>
-                                    <h2 id="assistantTitle">AI Assistant</h2>
-                                </div>
-                            </div>
-                            <div class="recommendation-label"><i class="fa-solid fa-circle-exclamation"></i>Recommendation - Needs review</div>
-                            <div class="recommendation-content">
-                                <h3>Al Yasmeen project may exceed its budget by <strong>SAR 8,000</strong>.</h3>
-                                <p>Based on the approved budget, actual costs, and forecast at completion.</p>
-                                <button class="overrun-details-button" id="showOverrunDetails" type="button"
-                                    aria-expanded="false" aria-controls="overrunDetails">
-                                    View overrun reasons<i class="fa-solid fa-chevron-right"></i>
-                                </button>
-                                <div class="overrun-details" id="overrunDetails" hidden>
-                                    <strong>Forecast summary</strong>
-                                    <span>Approved budget: SAR 95,000</span>
-                                    <span>Forecast at completion: SAR 103,000</span>
-                                    <span class="overrun-amount">Expected overrun: SAR 8,000</span>
-                                </div>
-                            </div>
-                            <form class="assistant-question" id="assistantQuestionForm">
-                                <label class="visually-hidden" for="assistantQuestion">Ask about project costs</label>
-                                <input id="assistantQuestion" type="text" placeholder="Ask about any project cost...">
-                                <button type="submit" aria-label="Send question"><i class="fa-regular fa-paper-plane"></i></button>
-                            </form>
-                            <p class="assistant-response" id="assistantResponse" role="status" hidden></p>
-                        </aside>
-                    </div>
-                   
-                </div>
-            </main>
         </div>
     </div>
-    <script src="assets/js/app.js"></script>
+    <script src="../assets/js/chart/apex-chart/apex-chart.js"></script><script src="assets/js/dashboard.js"></script>
     <script src="../assets/js/jquery.min.js"></script>
     <script src="../assets/js/scrollbar/simplebar.js"></script>
     <script src="../assets/js/scrollbar/custom.js"></script>

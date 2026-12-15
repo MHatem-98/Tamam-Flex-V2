@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
@@ -19,7 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
     <!-- Bootstrap css-->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
@@ -30,7 +30,7 @@
     <!-- Responsive css-->
     <!--   -->
 </head>
-<link rel="stylesheet" href="assets/css/add-task-page.css">
+<link rel="stylesheet" href="assets/css/add-task-wizard.css">
 
 <body class="flex-app add-task-page group-form-page">
     <div class="page-wrapper compact-wrapper" id="pageWrapper">
@@ -149,7 +149,7 @@
     <li><a href="payroll-periods.html">Payroll Periods</a></li><li><a href="add-payroll-period.html">Add Payroll Period</a></li><li><a href="payroll-cycles.html">Payroll Cycles</a></li><li><a href="add-payroll-cycle.html">Add Payroll Cycle</a></li><li><a href="payroll-policies.html">Payroll Policies</a></li><li><a href="add-payroll-policy.html">Add Payroll Policy</a></li><li><a href="payroll-calculation.html">Payroll Calculation</a></li><li><a href="payroll-review.html">Payroll Review</a></li><li><a href="payroll-approval.html">Payroll Approval</a></li><li><a href="payroll-details.html">Payroll Details</a></li><li><a href="payroll-employee-details.html">Employee Payroll Details</a></li>
   </ul></li>
   <li class="sidebar-list" data-costs-menu="true"><a class="sidebar-link sidebar-title" href="javascript:void(0)"><i class="fa-solid fa-chart-pie stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-chart-pie fill-icon" aria-hidden="true"></i><span>Costs &amp; Profitability</span></a><ul class="sidebar-submenu">
-    <li><a href="costs-profitability/index.html">Cost Overview</a></li><li><a href="costs-profitability/cost-settings.html">Cost Settings</a></li><li><a href="costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="costs-profitability/labor-cost-distribution.html">Labor Cost Distribution</a></li><li><a href="costs-profitability/materials-expenses.html">Materials &amp; Expenses</a></li><li><a href="costs-profitability/project-cost-details.html">Project Cost Details</a></li><li><a href="costs-profitability/comparative-reports.html">Comparative Reports</a></li>
+    <li><a href="costs-profitability/index.html">Cost Overview</a></li><li><a href="costs-profitability/project-cost-setup.html">Project Cost Setup</a></li><li><a href="costs-profitability/estimated-budget.html">Estimated Budget</a></li><li><a href="costs-profitability/project-cost-calculation.html">Project Cost Calculation</a></li>
   </ul></li>
   <li class="sidebar-list"><a class="sidebar-link sidebar-title link-nav" href="settings.html"><i class="fa-solid fa-gear stroke-icon" aria-hidden="true"></i><i class="fa-solid fa-gear fill-icon" aria-hidden="true"></i><span>Settings</span></a></li>
 </ul>
@@ -160,101 +160,20 @@
                 </nav>
             </div>
             <!-- Page Sidebar Ends-->
-            <main class="page-body">
-                <div class="container-fluid add-task-container">
-                    <a class="back-to-tasks" href="tasks.html"><i class="fa-solid fa-arrow-left"></i>Back to Tasks</a>
-                    <h1 class="add-task-title">Create New Task</h1>
-                    <p class="add-task-lead">Define the task details and assign it to workers or a group</p>
-                    <nav class="group-wizard task-wizard mb-4" aria-label="Create task progress"><button
-                            class="is-active" type="button" data-task-step="0"><span>1</span><strong>Basic
-                                Information</strong></button><button type="button"
-                            data-task-step="1"><span>2</span><strong>Assignment</strong></button><button type="button"
-                            data-task-step="2"><span>3</span><strong>Task Timing &amp; Location</strong></button><button
-                            type="button" data-task-step="3"><span>4</span><strong>Review &amp; Create</strong></button></nav>
-                    <div class="row g-3" id="taskStepOne">
-                        <div class="col-xl-7">
-                            <section class="task-form-card">
-                                <h2 class="task-card-heading">Basic Information</h2>
-                                <div class="mb-3"><label class="form-label" for="taskName">Task Name <span
-                                            class="task-required">*</span></label><input class="form-control"
-                                        id="taskName" value="Manufacture and Install Curtains"></div>
-                                <div class="mb-3"><label class="form-label" for="taskDescription">Description <span
-                                            class="task-required">*</span></label><textarea class="form-control"
-                                        id="taskDescription">Prepare, sew, and install curtains for the client's villa (living room, bedrooms and reception). Includes measuring, stitching, mounting brackets and final installation. Ensure quality and client satisfaction.</textarea>
-                                    <div class="char-count" id="descriptionCount">184/500</div>
-                                </div>
+            <main class="page-body"><div class="at-shell"><a class="at-back-link" href="tasks.html"><i class="fa-solid fa-arrow-left"></i> Back to Tasks</a><h1>Create New Task</h1><p class="at-lead">Define the task details and assign it to workers or a group.</p><nav class="at-steps" aria-label="Task creation progress"><button type="button" data-step="0" class="active"><span>1</span><b>Basic Information</b></button><button type="button" data-step="1"><span>2</span><b>Assignment</b></button><button type="button" data-step="2"><span>3</span><b>Schedule &amp; Location</b></button><button type="button" data-step="3"><span>4</span><b>Sub Tasks</b></button><button type="button" data-step="4"><span>5</span><b>Review &amp; Create</b></button></nav>
+<form id="atForm"><div class="at-layout"><div class="at-main"><section class="at-card at-step" data-panel="0"><h2>Basic Information</h2><label><span>Task Name <em>*</em></span><input name="name" id="atName" required maxlength="100"></label><label><span>Description</span><textarea name="description" id="atDescription" maxlength="500" rows="4"></textarea><small id="atCount">0/500</small></label><label><span>Priority <em>*</em></span><select name="priority" id="atPriority"><option>Normal</option><option>High</option><option>Low</option></select></label><label><span>Status <em>*</em></span><select name="status" id="atStatus"><option>Pending</option><option>In progress</option><option>Completed</option></select></label><label><span>Related Group</span><select name="group" id="atGroup"><option value="">— No group —</option><option>Concrete Group</option><option>Finishing Group</option><option>Maintenance Group</option></select></label><div class="at-upload-field"><span>Task Image / File</span><label class="at-upload" for="atImage"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i><span><strong id="atImageLabel">Upload task image</strong><small>PNG, JPG, WEBP or PDF up to 5 MB</small></span></label><input type="file" id="atImage" accept="image/png,image/jpeg,image/webp,application/pdf" class="at-file-input"></div><label class="at-check at-evidence"><input type="checkbox" name="evidence"> <span>Attach Evidence<small>Require evidence when completing this task.</small></span></label></section>
+<section class="at-card at-step" data-panel="1" hidden><h2><i class="fa-solid fa-users"></i> Assign Workers</h2><p>Select workers to assign to this task. <span class="at-selected-count" id="atSelectedCount">0 selected</span></p><label>Search workers<input type="search" id="atWorkerSearch" placeholder="Search workers..."></label><label>Job<select id="atJob"><option value="">All jobs</option><option>Steel fixer</option><option>Carpenter</option><option>Technician</option></select></label><label class="at-check"><input type="checkbox" id="atAssignAll"> Assign all / Unassign all</label><div id="atWorkerList"><label class="at-worker" data-job="Steel fixer"><input type="checkbox" name="workers" value="Mohammed El Sayed"><span class="at-worker-avatar">M</span><span><strong>Mohammed El Sayed</strong><small>Steel fixer · Available</small></span></label><label class="at-worker" data-job="Carpenter"><input type="checkbox" name="workers" value="Sami Omran"><span class="at-worker-avatar">S</span><span><strong>Sami Omran</strong><small>Carpenter · Available</small></span></label><label class="at-worker" data-job="Technician"><input type="checkbox" name="workers" value="Amr Fouad"><span class="at-worker-avatar">A</span><span><strong>Amr Fouad</strong><small>Technician · Available</small></span></label></div></section>
+<section class="at-step" data-panel="2" hidden><div class="at-card"><h2><i class="fa-regular fa-calendar"></i> Schedule</h2><p>Set the task start and end dates.</p><div class="at-two"><label>Start Date <em>*</em><input type="date" id="atStart" name="start"></label><label>End Date <em>*</em><input type="date" id="atEnd" name="end"></label></div></div><div class="at-card"><h2><i class="fa-regular fa-clock"></i> Time</h2><p>Optionally set start and end times.</p><div class="at-two"><label>Start Time<input type="time" name="startTime"></label><label>End Time<input type="time" name="endTime"></label></div></div><div class="at-card"><h2><i class="fa-solid fa-location-dot"></i> Location</h2><fieldset><legend>Location Source</legend><label class="at-check"><input type="radio" name="locationSource" value="group" checked> Use group location</label><label class="at-check"><input type="radio" name="locationSource" value="custom"> Custom location</label></fieldset><label>Location Notes<textarea name="location" id="atLocation" rows="3"></textarea></label><div class="at-map" id="atMap" aria-label="Location map"></div><small>Click the map to choose a location.</small></div></section>
+<section class="at-card at-step" data-panel="3" hidden><h2><i class="fa-solid fa-diagram-project"></i> Sub Tasks</h2><p>Add subtasks within the parent task dates.</p><button type="button" class="at-secondary" id="atAddSubtask"><i class="fa-solid fa-plus"></i> Add Sub Task</button><p class="at-info" id="atSubtaskRange">Select task dates to set the subtask window.</p><div id="atSubtasks"></div><template id="atSubtaskTemplate"><article class="at-subtask"><div class="at-subtask-head"><strong>Sub Task</strong><button type="button" data-remove aria-label="Remove subtask"><i class="fa-regular fa-trash-can"></i></button></div><div class="at-two"><label>Name <em>*</em><input name="subtaskName" required></label><label>Priority<select name="subtaskPriority"><option>Normal</option><option>High</option><option>Low</option></select></label></div><label>Description<textarea name="subtaskDescription" rows="2"></textarea></label><div class="at-two"><label>Start Date<input type="date" name="subtaskStart"></label><label>End Date<input type="date" name="subtaskEnd"></label></div><label>Status<select name="subtaskStatus"><option>Pending</option><option>In progress</option><option>Completed</option></select></label><label>Assign Workers<select name="subtaskWorkers" multiple size="3"></select><small>Select from workers assigned to the parent task.</small></label><label>Supervisor<select name="subtaskSupervisor"><option value="">No supervisor</option></select></label></article></template></section>
+<section class="at-card at-step" data-panel="4" hidden><h2><i class="fa-regular fa-eye"></i> Review</h2><p>Confirm the task details before saving.</p><dl class="at-review"><div><dt>Task Name</dt><dd id="atReviewName">—</dd></div><div><dt>Priority</dt><dd id="atReviewPriority">—</dd></div><div><dt>Status</dt><dd id="atReviewStatus">—</dd></div><div><dt>Group</dt><dd id="atReviewGroup">—</dd></div><div><dt>Start Date</dt><dd id="atReviewStart">—</dd></div><div><dt>End Date</dt><dd id="atReviewEnd">—</dd></div><div><dt>Assigned Workers</dt><dd id="atReviewWorkers">—</dd></div><div><dt>Sub Tasks</dt><dd id="atReviewSubtasks">—</dd></div></dl></section></div>
+<aside class="at-card at-preview" id="atPreview"><h2>Task Preview</h2><div class="at-preview-box"><div class="at-preview-top"><img id="atPreviewImage" src="assets/images/tasks/image%201.png" alt="Task preview"><div><strong id="atPreviewName">Task Name</strong><span id="atPreviewPriority" class="at-badge">Normal Priority</span></div></div><p><i class="fa-solid fa-users"></i> Group <span id="atPreviewGroup">—</span></p><p><i class="fa-regular fa-file-lines"></i> Description <span id="atPreviewDescription">—</span></p></div><div class="at-info"><i class="fa-solid fa-circle-info"></i> <strong>Next Step</strong><span id="atNextHint">Continue to assign workers.</span></div></aside><aside class="at-card at-create" id="atCreate" hidden><button class="at-primary" type="submit"><i class="fa-solid fa-check"></i> Create New Task</button><a href="tasks.html">Cancel</a></aside></div><div class="at-actions"><button class="at-secondary" type="button" id="atBack"><i class="fa-solid fa-arrow-left"></i> Back</button><span id="atProgress">Step 1 of 5</span><button class="at-primary" type="button" id="atNext">Next <i class="fa-solid fa-arrow-right"></i></button></div><p id="atFeedback" role="status" aria-live="polite"></p></form></div></main>
 
-                                <div class="mb-3"><label class="form-label" for="priority">Priority <span
-                                            class="task-required">*</span></label><select class="form-select"
-                                        id="priority">
-                                        <option>High</option>
-                                        <option>Normal</option>
-                                        <option>Low</option>
-                                    </select></div>
-                                <div class="mb-3"><label class="form-label" for="relatedGroup">Related Group <span
-                                            class="task-required">*</span></label>
-                                    <div class="group-select"><img class="group-thumb"
-                                            src="assets/images/dashboard/1.png" onerror="this.style.display='none'"
-                                            alt=""><select class="form-select" id="relatedGroup">
-                                            <option>Group B - Installation Team</option>
-                                            <option>Group A - Exhibition Team</option>
-                                        </select></div>
-                                </div>
-                                <div><label class="form-label" for="taskImage">Task Image</label><label
-                                        class="task-image-input" for="taskImage"><i
-                                            class="fa-solid fa-cloud-arrow-up"></i><span><strong>Upload task
-                                                image</strong><small>PNG, JPG, or WEBP up to 5 MB</small></span><input
-                                            id="taskImage" type="file" accept="image/png,image/jpeg,image/webp"
-                                            hidden></label></div>
-                            </section>
-                        </div>
-                        <div class="col-xl-5">
-                            <aside class="task-preview-card">
-                                <h2 class="task-card-heading">Task Preview</h2>
-                                <div class="preview-box">
-                                    <div class="preview-top"><img class="preview-photo" id="previewImage"
-                                            src="assets/images/dashboard/1.png"
-                                            onerror="this.style.background='#e4edf7';this.removeAttribute('src')"
-                                            alt="">
-                                        <div>
-                                            <h3 class="preview-name" id="previewName">Manufacture and Install Curtains
-                                            </h3><span class="preview-badge high" id="previewPriority">High
-                                                Priority</span>
-                                        </div>
-                                    </div>
 
-                                    <div class="preview-detail"><i class="fa-solid fa-users"></i><span>Group</span>
-                                        <p>Group B - Installation Team</p>
-                                    </div>
-                                    <div class="preview-detail"><i
-                                            class="fa-regular fa-file-lines"></i><span>Description</span>
-                                        <p id="previewDescription">Prepare, sew, and install curtains for the client's
-                                            villa (living room, bedrooms and reception). Includes measuring, stitching,
-                                            mounting brackets and final installation.</p>
-                                    </div>
-                                </div>
-                                <div class="next-note"><i class="fa-solid fa-circle-info"></i>
-                                    <div><strong>Next Step</strong>Click “Next” to assign workers and define their
-                                        individual tasks.</div>
-                                </div>
-                            </aside>
-                        </div>
-                    </div>
-                    <section class="task-form-card task-wizard-stage" id="taskWizardStage" hidden aria-live="polite">
-                    </section>
-                    <div class="group-wizard-actions add-task-actions"><button class="btn btn-outline-secondary"
-                            id="taskWizardBack" type="button"><i
-                                class="fa-solid fa-arrow-left me-2"></i>Back</button><small class="text-muted ms-auto"
-                            id="taskWizardProgress">Step 1 of 4</small><button class="btn btn-primary"
-                            id="taskWizardNext" type="button">Next<i class="fa-solid fa-arrow-right ms-2"></i></button>
-                    </div>
-                </div>
-            </main>
         </div>
     </div>
     <script src="assets/js/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="assets/vendor/leaflet/leaflet.js"></script>
     <script src="assets/js/scrollbar/simplebar.js"></script>
     <script src="assets/js/scrollbar/custom.js"></script>
     <script src="assets/js/config.js"></script>
@@ -263,7 +182,7 @@
     <script src="assets/js/slick/slick.js"></script>
     <script src="assets/js/header-slick.js"></script>
     <script src="assets/js/script.js"></script>
-    <script src="assets/js/add-task-page.js"></script>
+    <script src="assets/js/add-task-wizard.js"></script>
 </body>
 
 </html>
