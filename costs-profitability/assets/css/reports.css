@@ -30,6 +30,7 @@
 #performance tbody tr:last-child :is(td:nth-child(6),td:nth-child(7),b){color:#cc182e}
 #performance tr:last-child b{background:#ffe7e9}
 #insights{background:linear-gradient(130deg,#fff,#f6f1ff)}
+#insights div i{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;padding:0;line-height:1}
 #insights b{background:#e7dcff;color:#6020d6}
 #insights div,.rmix>div:first-child div{display:flex;align-items:center;gap:9px;padding:10px 0;border-top:1px solid #e7eafa;font-weight:600;font-size:12px}
 .rmix{display:grid;grid-template-columns:1fr 46%;align-items:center;gap:6px}
